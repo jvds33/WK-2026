@@ -58,8 +58,10 @@ def pick(naam, rol, waarom):
 adviezen = (
     pick("J. Kimmich", "VER", "Hoogste EV van het hele veld. Verdediger (64/goal) met aanvallersodds: 2.70 tegen Curaçao — standaardsituaties &amp; mogelijk penalty's bij een monsterscore.")
     + pick("A. Grimaldo", "VER", "Vrijetrappenspecialist van Spanje, verdediger in Scorito. Drie haalbare duels, nergens boven 5.80.")
-    + pick("K. Havertz", "MID", "Speelt in werkelijkheid spits, maar staat als míddenvelder (32/goal) in Scorito. 1.55 tegen Curaçao is de laagste scoringsodd van een niet-aanvaller op het hele WK. (Alternatief: F. Wirtz, vrijwel gelijke EV.)")
+    + pick("K. Havertz", "MID", "Speelt in werkelijkheid spits, maar staat als míddenvelder (32/goal) in Scorito. 1.55 tegen Curaçao is de laagste scoringsodd van een niet-aanvaller op het hele WK.")
+    + pick("F. Wirtz", "MID", "Vrijwel dezelfde EV als Havertz; samen dek je Duitslands open-spel-goals breed af, Kimmich pakt de standaardsituaties. VI: “van Wirtz en Musiala hangt het af.”")
     + pick("K. De Bruyne", "MID", "Spreiding buiten Duitsland: stabiel 2.55–2.90 in alle drie de duels (Egypte e.a.), penaltynemer België.")
+    + pick("D. Alaba", "VER", "Derde verdediger erbij nu het kan: vrije trappen én corners bij Oostenrijk, opener tegen Jordanië voor 3.70.")
 )
 swaps = (
     pick("V. van Dijk", "VER", "&#x1F399;&#xFE0F; D&eacute; VI-tip: “kan wel eens vijf goals maken uit standaardsituaties.” Odds (8.5–9.5) zijn fors, maar één kopgoal = 64 punten. Ruil voor De Bruyne als je VI zwaar weegt.")
@@ -111,7 +113,7 @@ nav.mini a{{background:#fff;border:1px solid var(--line);border-radius:99px;padd
 </style></head><body>
 <header><h1>⚽ WK 2026 · Topscorers-hulp <span style="font-weight:400">— groepsfase</span></h1>
 <a href="wk2026-invulhulp.html">← naar de invulhulp (uitslagen)</a>
-<span class="deadline">⏰ deadline 21:00 — kies <b>4</b> topscorers</span></header>
+<span class="deadline">⏰ deadline 21:00 — kies <b>6</b> topscorers</span></header>
 <main>
 
 <div class="kaart">
@@ -120,7 +122,7 @@ nav.mini a{{background:#fff;border:1px solid var(--line);border-radius:99px;padd
 <div class="regel"><b style="color:#147b45">64</b>verdediger (en keeper*) per goal</div>
 <div class="regel"><b style="color:#1d6fa5">32</b>middenvelder per goal</div>
 <div class="regel"><b style="color:#b45309">16</b>aanvaller per goal</div>
-<div class="regel"><b>4</b>picks, alleen voor de groepsfase</div>
+<div class="regel"><b>6</b>picks voor de groepsfase <span class="mut">(in de app geverifieerd; blog zei 4)</span></div>
 <div class="regel"><b>↻</b>elke knock-outronde kies je opnieuw (punten lopen op)</div>
 </div>
 <p class="voetnoot" style="margin-bottom:0">één verdedigersgoal = 4 aanvallersgoals · de positie ín Scorito telt, niet waar iemand écht speelt — dáár zit de winst. *keeper=64 is afgeleid, niet officieel bevestigd.</p>
@@ -139,11 +141,11 @@ nav.mini a{{background:#fff;border:1px solid var(--line);border-radius:99px;padd
 </div>
 
 <div class="kaart">
-<h2>✅ Advies: deze 4 (hoogste verwachte punten, met spreiding)</h2>
+<h2>✅ Advies: deze 6 (≈248 verwachte punten, 4 landen)</h2>
 <div class="picks">{adviezen}</div>
-<h2 style="margin-top:1rem">🔄 Bewuste alternatieven (VI-zwaar of minder Duitsland)</h2>
+<p class="voetnoot warn">⚠️ Bewuste keuze: 3× Duitsland (Kimmich/Havertz/Wirtz). Hoogste EV, maar als Duitsland na 2 duels door is dreigt rotatie in duel 3 — en hun goals overlappen deels. Wil je dat niet, of weeg je VI zwaarder: ruil Wirtz en/of Alaba tegen één van deze vier.</p>
+<h2 style="margin-top:1rem">🔄 Ruil-kandidaten (VI-zwaar of minder Duitsland)</h2>
 <div class="picks">{swaps}</div>
-<p class="voetnoot warn" style="margin-bottom:0">⚠️ Let op: Kimmich + Havertz/Wirtz = dubbel Duitsland. Maximale EV, maar als Duitsland na 2 duels al door is, dreigt rust/rotatie in duel 3. De alternatieven hieronder spreiden dat risico.</p>
 </div>
 
 <nav class="mini"><a href="#v">Verdedigers</a><a href="#m">Middenvelders</a><a href="#a">Aanvallers</a></nav>
