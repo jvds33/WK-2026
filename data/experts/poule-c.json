@@ -1,0 +1,212 @@
+{
+  "group": "C",
+  "group_forecast": {
+    "volgorde": ["Brazilië", "Marokko", "Schotland", "Haïti"],
+    "toelichting": "De Opta-supercomputer (25.000 simulaties, juni 2026) zet Brazilië bovenaan (60,2% groepswinst, 96,9% doorgang), gevolgd door Marokko (88,7% doorgang, 28,6% groepswinst) en Schotland (65,6% doorgang, vaak via plek 3). Haïti heeft met 15,8% de laagste doorgangskans van alle 48 WK-deelnemers. Bleacher Report, Sportscasting en het Nederlandse Pouletips.nl voorspellen exact dezelfde eindvolgorde: 1. Brazilië, 2. Marokko, 3. Schotland, 4. Haïti.",
+    "bronnen": [
+      "https://theanalyst.com/articles/world-cup-2026-group-c-predictions-preview",
+      "https://bleacherreport.com/articles/25435511-world-cup-2026-match-predictions-all-group-fixtures",
+      "https://www.sportscasting.com/news/world-cup-2026-group-c-odds-predictions/",
+      "https://pouletips.nl/wk-2026/groep-c/"
+    ]
+  },
+  "countries": {
+    "Brazilië": {
+      "samenvatting": "Topfavoriet in de poule (bookmakers -310/-350 voor groepswinst) met Carlo Ancelotti als eerste buitenlandse bondscoach ooit op een WK voor Brazilië. De 34-jarige Neymar zit in de selectie maar miste de oefenduels met een kuitblessure en is onzeker voor de opener; Vinícius Júnior is in topvorm en Raphinha (strafschoppen) wordt getipt als topscorer, met verder Casemiro, Bruno Guimarães en het 19-jarige toptalent Endrick. Kanttekening: de kwalificatie was matig (1,3 goals per duel, slechtste reeks in 30 jaar) en Opta geeft Brazilië 'slechts' 6,4% kans op de wereldtitel (6e van alle landen).",
+      "bronnen": [
+        "https://www.espn.com/soccer/story/_/id/48809277/neymar-makes-cut-brazil-announce-final-26-man-world-cup-squad",
+        "https://theanalyst.com/articles/world-cup-2026-group-c-predictions-preview",
+        "https://www.sportinglife.com/football/news/world-cup-2026-betting-tips-group-c-predictions-best-bets-and-preview/232186"
+      ]
+    },
+    "Marokko": {
+      "samenvatting": "Regerend Afrikaans kampioen en WK-halvefinalist van 2022, maar in maart 2026 vertrok bondscoach Walid Regragui en nam U20-wereldkampioencoach Mohamed Ouahbi over — door Sporting Life een 'late, flinke klap' genoemd. Achraf Hakimi (dijbeenblessure bij PSG eind april) is in de selectie opgenomen maar zijn fitheid voor de opener tegen Brazilië is hét vraagteken; Brahim Díaz leidt de aanval, WK-2022-helden En-Nesyri en Boufal vielen buiten de selectie. Bookmakers en Opta zien Marokko desondanks vrijwel zeker doorgaan als nummer 2.",
+      "bronnen": [
+        "https://www.espn.com/espn/story/_/id/48883710/achraf-hakimi-brahim-diaz-headline-morocco-squad-fifa-world-cup-youssef-en-nesyri-out",
+        "https://www.fourfourtwo.com/team/morocco-world-cup-2026-squad",
+        "https://www.sportinglife.com/football/news/world-cup-2026-betting-tips-group-c-predictions-best-bets-and-preview/232186"
+      ]
+    },
+    "Haïti": {
+      "samenvatting": "Pas het tweede WK ooit voor Haïti en het eerste sinds 1974; kwalificatie werd bereikt terwijl het land door bendegeweld al zijn thuisduels op neutraal terrein moest spelen. Spits Duckens Nazon is de gevaarlijkste man (6 goals in de laatste 10 competitieve interlands), maar het team (FIFA-ranking 83) is volgens Opta met 15,8% doorgangskans de grootste outsider van alle 48 deelnemers. Verwachting: laatste plaats, al scoorde het in de afwijkende CONCACAF-kwalificatie wel 2,0 goals per duel.",
+      "bronnen": [
+        "https://theanalyst.com/articles/world-cup-2026-group-c-predictions-preview",
+        "https://www.sportinglife.com/football/news/world-cup-2026-betting-tips-group-c-predictions-best-bets-and-preview/232186",
+        "https://sports.yahoo.com/articles/haiti-vs-scotland-prediction-world-155647522.html"
+      ]
+    },
+    "Schotland": {
+      "samenvatting": "Eerste WK in 28 jaar onder Steve Clarke, met aanvoerder Andy Robertson en sterspeler Scott McTominay (getipt als Schots topscorer); ook McGinn en Ché Adams brengen ervaring. Domper: middenvelder Billy Gilmour viel eind mei geblesseerd af (vervangen door Tyler Fletcher) en Grant Hanley kampt met een knieblessure. Schotland overleefde nog nooit de groepsfase in acht WK-pogingen, maar krijgt van Opta 65,6% kans om nu wél door te gaan — derde plek (47% volgens Pouletips) is het meest waarschijnlijke scenario.",
+      "bronnen": [
+        "https://www.espn.com/soccer/story/_/id/48814281/scotland-world-cup-squad-announced-scott-mctominay-ross-stewart",
+        "https://www.skysports.com/football/news/12017/13550179/world-cup-2026-scotland-squad-numbers-revealed-with-angus-gunn-handed-no-1-jersey-ahead-of-craig-gordon",
+        "https://theanalyst.com/articles/world-cup-2026-group-c-predictions-preview",
+        "https://pouletips.nl/wk-2026/groep-c/"
+      ]
+    }
+  },
+  "matches": [
+    {
+      "home": "Brazilië",
+      "away": "Marokko",
+      "date_nl": "2026-06-14",
+      "expert_notes": [
+        {
+          "source": "Pouletips.nl",
+          "url": "https://pouletips.nl/wk-2026/groep-c/",
+          "prediction": "1-0",
+          "note": "Datamodel geeft Brazilië 57,9% winstkans; 1-0 als meest waarschijnlijke uitslag."
+        },
+        {
+          "source": "Total Football Analysis (via Yahoo Sports)",
+          "url": "https://sports.yahoo.com/articles/brazil-vs-morocco-prediction-world-154508606.html",
+          "prediction": "1-0",
+          "note": "Correct-score-tip 1-0 Brazilië: Marokko is defensief gedisciplineerd en Brazilië controleert liever dan dat het overrompelt."
+        },
+        {
+          "source": "JuveFC (bookmaker-preview)",
+          "url": "https://www.juvefc.com/brazil-v-morocco-predictions/",
+          "prediction": "2-1",
+          "note": "Verwacht een open openingsduel en tipt een nipte 2-1 zege voor Brazilië (bet365: Brazilië -175)."
+        },
+        {
+          "source": "Bleacher Report",
+          "url": "https://bleacherreport.com/articles/25435511-world-cup-2026-match-predictions-all-group-fixtures",
+          "prediction": null,
+          "note": "Tipt Brazilië als winnaar van de openingswedstrijd van groep C."
+        }
+      ]
+    },
+    {
+      "home": "Haïti",
+      "away": "Schotland",
+      "date_nl": "2026-06-14",
+      "expert_notes": [
+        {
+          "source": "Pouletips.nl",
+          "url": "https://pouletips.nl/wk-2026/groep-c/",
+          "prediction": "0-1",
+          "note": "Datamodel geeft Schotland 61,9% winstkans; 0-1 als meest waarschijnlijke uitslag."
+        },
+        {
+          "source": "Sportscasting (supercomputer)",
+          "url": "https://www.sportscasting.com/news/supercomputer-haiti-vs-scotland-betting-picks-predictions-odds/",
+          "prediction": "0-1",
+          "note": "Supercomputer: Schotland 1-0 (0-1 voor Haïti-thuisnotatie) is met 13,5% de meest waarschijnlijke score; tips zijn Schotland moneyline en under 2,5 goals."
+        },
+        {
+          "source": "Total Football Analysis (via Yahoo Sports)",
+          "url": "https://sports.yahoo.com/articles/haiti-vs-scotland-prediction-world-155647522.html",
+          "prediction": "0-1",
+          "note": "Leunt op een 0-1: Schotse spine (McTominay, McGinn, Robertson) is te ervaren voor Haïti, dat afhankelijk is van Duckens Nazon."
+        },
+        {
+          "source": "Bleacher Report",
+          "url": "https://bleacherreport.com/articles/25435511-world-cup-2026-match-predictions-all-group-fixtures",
+          "prediction": null,
+          "note": "Tipt Schotland als winnaar."
+        }
+      ]
+    },
+    {
+      "home": "Schotland",
+      "away": "Marokko",
+      "date_nl": "2026-06-20",
+      "expert_notes": [
+        {
+          "source": "Pouletips.nl",
+          "url": "https://pouletips.nl/wk-2026/groep-c/",
+          "prediction": "1-1",
+          "note": "Voorspelde score 1-1, al is Marokko met 47,8% volgens het model de meest waarschijnlijke winnaar — het meest open duel van de poule."
+        },
+        {
+          "source": "Bleacher Report",
+          "url": "https://bleacherreport.com/articles/25435511-world-cup-2026-match-predictions-all-group-fixtures",
+          "prediction": null,
+          "note": "Tipt Marokko als winnaar van dit duel."
+        },
+        {
+          "source": "Sportscasting",
+          "url": "https://www.sportscasting.com/news/world-cup-2026-group-c-odds-predictions/",
+          "prediction": null,
+          "note": "Noemt dit feitelijk een knock-outduel om plek 2; Marokko favoriet, hier wordt Marokko's doorgang beslist."
+        }
+      ]
+    },
+    {
+      "home": "Brazilië",
+      "away": "Haïti",
+      "date_nl": "2026-06-20",
+      "expert_notes": [
+        {
+          "source": "Pouletips.nl",
+          "url": "https://pouletips.nl/wk-2026/groep-c/",
+          "prediction": "3-0",
+          "note": "Datamodel geeft Brazilië 88,6% winstkans; 3-0 als meest waarschijnlijke uitslag — grootste kansverschil in de poule."
+        },
+        {
+          "source": "Bleacher Report",
+          "url": "https://bleacherreport.com/articles/25435511-world-cup-2026-match-predictions-all-group-fixtures",
+          "prediction": null,
+          "note": "Tipt Brazilië als ruime winnaar gezien het enorme kwaliteitsverschil."
+        },
+        {
+          "source": "Oddschecker",
+          "url": "https://www.oddschecker.com/us/insight/soccer/20260608-2026-fifa-world-cup-group-c-odds-predictions-analysis-for-brazils-group",
+          "prediction": null,
+          "note": "Zelfs een Brazilië onder zijn niveau moet de duels met Haïti en Schotland comfortabel doorkomen."
+        }
+      ]
+    },
+    {
+      "home": "Schotland",
+      "away": "Brazilië",
+      "date_nl": "2026-06-25",
+      "expert_notes": [
+        {
+          "source": "Pouletips.nl",
+          "url": "https://pouletips.nl/wk-2026/groep-c/",
+          "prediction": "0-1",
+          "note": "Datamodel geeft Brazilië 64,5% winstkans; 0-1 als meest waarschijnlijke uitslag."
+        },
+        {
+          "source": "Bleacher Report",
+          "url": "https://bleacherreport.com/articles/25435511-world-cup-2026-match-predictions-all-group-fixtures",
+          "prediction": null,
+          "note": "Tipt Brazilië als winnaar van het slotduel."
+        },
+        {
+          "source": "Sporting Life",
+          "url": "https://www.sportinglife.com/football/news/world-cup-2026-betting-tips-group-c-predictions-best-bets-and-preview/232186",
+          "prediction": null,
+          "note": "Schotland gaat volgens deze bookmaker-preview waarschijnlijk door als beste nummer 3, wat impliceert dat tegen Brazilië niet gewonnen hoeft te worden."
+        }
+      ]
+    },
+    {
+      "home": "Marokko",
+      "away": "Haïti",
+      "date_nl": "2026-06-25",
+      "expert_notes": [
+        {
+          "source": "Pouletips.nl",
+          "url": "https://pouletips.nl/wk-2026/groep-c/",
+          "prediction": "2-0",
+          "note": "Datamodel geeft Marokko 71,4% winstkans; 2-0 als meest waarschijnlijke uitslag."
+        },
+        {
+          "source": "TipsterBattle",
+          "url": "https://www.tipsterbattle.com/betting-tips/morocco-vs-haiti",
+          "prediction": null,
+          "note": "Verwacht een zege met 1-2 goals verschil voor Marokko dankzij sterkere middenveldcontrole en defensieve structuur."
+        },
+        {
+          "source": "Bleacher Report",
+          "url": "https://bleacherreport.com/articles/25435511-world-cup-2026-match-predictions-all-group-fixtures",
+          "prediction": null,
+          "note": "Tipt Marokko als winnaar."
+        }
+      ]
+    }
+  ]
+}

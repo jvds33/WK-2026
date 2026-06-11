@@ -1,0 +1,177 @@
+{
+  "group": "E",
+  "group_forecast": {
+    "volgorde": ["Duitsland", "Ecuador", "Ivoorkust", "Curaçao"],
+    "toelichting": "Vrijwel alle bronnen zijn het eens: Duitsland wint de poule (Opta: 96,1% kans op knock-outs, 59,9% groepswinst), Ecuador wordt tweede (86,9% door), Ivoorkust derde (64,2% — kan via beste nummers 3 alsnog door) en debutant Curaçao laatste (19% door, 70% laatste volgens TOTO). ClutchPoints voorspelt concreet: Duitsland 7 punten, Ecuador 5, Ivoorkust 2, Curaçao 1. Sleutelduel om plek twee is Ivoorkust-Ecuador op speeldag 1.",
+    "bronnen": [
+      "https://theanalyst.com/articles/world-cup-2026-group-e-predictions-preview",
+      "https://extra.toto.nl/artikel/voorspelling-wk-2026-groep-e",
+      "https://www.voetbalprimeur.nl/nieuws/2095487/de-ultieme-wk-gids-groep-e.html",
+      "https://clutchpoints.com/soccer/2026-world-cup-group-e-predictions-joins-germany-next-round",
+      "https://pouletips.nl/wk-2026/groep-e/"
+    ]
+  },
+  "countries": {
+    "Duitsland": {
+      "samenvatting": "Torenhoge favoriet onder Nagelsmann (5 zeges in 6 kwalificatieduels), al kraakte het op de vorige twee WK's in de groepsfase. Sterspelers: Wirtz, Kimmich (aanvoerder), Sané en Woltemade; Musiala is hersteld van zijn beenbreuk maar nog niet 100%. Neuer (40) kampte met een kuitblessure maar is fit voor de opener; talent Lennart Karl viel geblesseerd af (vervangen door Ouedraogo). Opta geeft 96,1% kans op de knock-outfase.",
+      "bronnen": [
+        "https://www.aljazeera.com/sports/2026/5/31/germany-world-cup-2026-team-preview-players-to-watch-group-and-squad-list",
+        "https://theanalyst.com/articles/world-cup-2026-group-e-predictions-preview",
+        "https://www.voetbalprimeur.nl/nieuws/2095487/de-ultieme-wk-gids-groep-e.html"
+      ]
+    },
+    "Curaçao": {
+      "samenvatting": "Kleinste WK-deelnemer ooit (±156.000 inwoners) en debutant, geleid door Dick Advocaat (78, oudste WK-bondscoach ooit). Selectie (18 mei) telt 11 Eredivisie-spelers; dragende spelers zijn aanvoerder Leandro Bacuna, creatieveling Juninho Bacuna en aanvaller Tahith Chong. Sterke kwalificatie (28 goals), maar zware oefennederlagen tonen het niveauverschil; NL-media zien vooral een sprookjesverhaal, geen doorgang (Opta: 19%, 70% kans op laatste plek).",
+      "bronnen": [
+        "https://www.vi.nl/nieuws/advocaat-maakt-wk-selectie-cura-ao-bekend",
+        "https://www.unibet.nl/blog/wk-2026/curacao-wk-2026-selectie-programma-en-kansen",
+        "https://www.voetbalprimeur.nl/nieuws/2095487/de-ultieme-wk-gids-groep-e.html",
+        "https://extra.toto.nl/artikel/voorspelling-wk-2026-groep-e"
+      ]
+    },
+    "Ivoorkust": {
+      "samenvatting": "Regerend Afrika Cup-kampioen (2024) onder Emerse Faé met een waterdichte defensie: nul tegengoals in tien kwalificatieduels. Pépé is in topvorm (8 goals, 10 assists dit seizoen), verder Amad Diallo, Adingra en toptalent Diomande; aanvoerder Kessié leidt het middenveld. Opvallend: spits Haller buiten de definitieve selectie gelaten (wel reserve). Outsider voor plek twee, Opta geeft 64,2% kans op de knock-outs.",
+      "bronnen": [
+        "https://www.espn.com/soccer/story/_/id/48778996/ivory-coast-2026-world-cup-squad-sebastien-haller-ange-yoan-bonny",
+        "https://theanalyst.com/articles/world-cup-2026-group-e-predictions-preview",
+        "https://www.voetbalprimeur.nl/nieuws/2095487/de-ultieme-wk-gids-groep-e.html"
+      ]
+    },
+    "Ecuador": {
+      "samenvatting": "'Gouden generatie' die als tweede eindigde in de Zuid-Amerikaanse kwalificatie (alleen Argentinië erboven) met maar 5 tegengoals in 18 duels. Caicedo (Chelsea) is de motor, achterin staan Pacho (CL-winnaar met PSG), Hincapié en Estupiñán; routinier Enner Valencia (49 interlandgoals) maakte 6 van de laatste 7 WK-goals van Ecuador, talent Páez (19) is de joker. Favoriet voor plek twee; Opta geeft 86,9% kans op de knock-outs.",
+      "bronnen": [
+        "https://www.olympics.com/en/news/fifa-world-cup-2026-ecuador-players-squad-list-key-stats-schedule",
+        "https://theanalyst.com/articles/world-cup-2026-group-e-predictions-preview",
+        "https://www.voetbalprimeur.nl/nieuws/2095487/de-ultieme-wk-gids-groep-e.html"
+      ]
+    }
+  },
+  "matches": [
+    {
+      "home": "Duitsland",
+      "away": "Curaçao",
+      "date_nl": "2026-06-14",
+      "expert_notes": [
+        {
+          "source": "Pouletips (datamodel)",
+          "url": "https://pouletips.nl/wk-2026/wedstrijd/duitsland-vs-curacao/",
+          "prediction": "3-0",
+          "note": "Monte Carlo-model geeft Duitsland 92,7% winkans; 3-0 is de meest waarschijnlijke uitslag."
+        },
+        {
+          "source": "TOTO Extra",
+          "url": "https://extra.toto.nl/artikel/voorspelling-duitsland-curacao-wk-2026",
+          "prediction": null,
+          "note": "Duitse zege quote 1,02; tip 'Duitsland wint beide helften' (1,47), met kans op Curaçao-counters als Duitsland massaal aanvalt."
+        },
+        {
+          "source": "ClutchPoints",
+          "url": "https://clutchpoints.com/soccer/2026-world-cup-group-e-predictions-joins-germany-next-round",
+          "prediction": null,
+          "note": "Voorspelt een overtuigende Duitse zege ('wins decisively') tegen de WK-debutant."
+        }
+      ]
+    },
+    {
+      "home": "Ivoorkust",
+      "away": "Ecuador",
+      "date_nl": "2026-06-15",
+      "expert_notes": [
+        {
+          "source": "Pouletips (datamodel)",
+          "url": "https://pouletips.nl/wk-2026/groep-e/",
+          "prediction": "0-0",
+          "note": "Model verwacht een gesloten duel; 0-0 meest waarschijnlijk (33,8% kans op gelijkspel)."
+        },
+        {
+          "source": "Sportscasting supercomputer",
+          "url": "https://www.sportscasting.com/news/supercomputer-ivory-coast-vs-ecuador-betting-picks-predictions-odds/",
+          "prediction": "0-1",
+          "note": "Supercomputer tipt Ecuador 1-0 als meest waarschijnlijke uitslag (42,8% winkans Ecuador vs 26,8% Ivoorkust)."
+        },
+        {
+          "source": "ClutchPoints",
+          "url": "https://clutchpoints.com/soccer/2026-world-cup-group-e-predictions-joins-germany-next-round",
+          "prediction": "0-0",
+          "note": "Voorspelt 0-0 in het sleutelduel om plek twee; bookmakers prijzen under 2,5 goals zwaar in."
+        }
+      ]
+    },
+    {
+      "home": "Duitsland",
+      "away": "Ivoorkust",
+      "date_nl": "2026-06-20",
+      "expert_notes": [
+        {
+          "source": "Pouletips (datamodel)",
+          "url": "https://pouletips.nl/wk-2026/groep-e/",
+          "prediction": "1-0",
+          "note": "Krappe Duitse zege verwacht (60,9% winkans) tegen de best verdedigende Afrikaanse ploeg."
+        },
+        {
+          "source": "ClutchPoints",
+          "url": "https://clutchpoints.com/soccer/2026-world-cup-group-e-predictions-joins-germany-next-round",
+          "prediction": null,
+          "note": "Tipt Duitsland als winnaar; Ivoorkust haalt zijn punten volgens deze prognose uit remises tegen anderen."
+        }
+      ]
+    },
+    {
+      "home": "Ecuador",
+      "away": "Curaçao",
+      "date_nl": "2026-06-21",
+      "expert_notes": [
+        {
+          "source": "Pouletips (datamodel)",
+          "url": "https://pouletips.nl/wk-2026/groep-e/",
+          "prediction": "2-0",
+          "note": "Ecuador duidelijk favoriet met 79,7% winkans; 2-0 meest waarschijnlijke score."
+        },
+        {
+          "source": "ClutchPoints",
+          "url": "https://clutchpoints.com/soccer/2026-world-cup-group-e-predictions-joins-germany-next-round",
+          "prediction": null,
+          "note": "Voorspelt een ruime Ecuadoraanse zege ('wins decisively') dankzij de ijzersterke defensie."
+        }
+      ]
+    },
+    {
+      "home": "Curaçao",
+      "away": "Ivoorkust",
+      "date_nl": "2026-06-25",
+      "expert_notes": [
+        {
+          "source": "Pouletips (datamodel)",
+          "url": "https://pouletips.nl/wk-2026/groep-e/",
+          "prediction": "0-2",
+          "note": "Ivoorkust favoriet met 77,4% winkans; 0-2 meest waarschijnlijke uitslag."
+        },
+        {
+          "source": "ClutchPoints",
+          "url": "https://clutchpoints.com/soccer/2026-world-cup-group-e-predictions-joins-germany-next-round",
+          "prediction": null,
+          "note": "Wijkt af van de modellen en voorspelt hier een gelijkspel — Curaçao's beste kans op een punt."
+        }
+      ]
+    },
+    {
+      "home": "Ecuador",
+      "away": "Duitsland",
+      "date_nl": "2026-06-25",
+      "expert_notes": [
+        {
+          "source": "Pouletips (datamodel)",
+          "url": "https://pouletips.nl/wk-2026/groep-e/",
+          "prediction": "0-1",
+          "note": "Nipte Duitse zege verwacht (54,8% winkans) in het duel om de groepswinst."
+        },
+        {
+          "source": "ClutchPoints",
+          "url": "https://clutchpoints.com/soccer/2026-world-cup-group-e-predictions-joins-germany-next-round",
+          "prediction": null,
+          "note": "Voorspelt een gelijkspel, genoeg voor Duitse groepswinst (7 pt) en plek twee voor Ecuador (5 pt)."
+        }
+      ]
+    }
+  ]
+}

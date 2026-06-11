@@ -118,6 +118,9 @@ section.groep{margin-bottom:34px}
 .eigen{display:flex;gap:6px;align-items:center}
 .eigen input{width:64px;background:var(--card2);border:1.5px solid var(--line);color:var(--tx);border-radius:10px;padding:8px;font-size:.95rem;text-align:center}
 .geenodds{color:var(--warn);font-size:.85rem;margin:10px 0 4px}
+.toto{color:var(--mut);font-size:.84rem;margin:4px 0 0;background:var(--card2);border-radius:8px;padding:5px 10px;display:inline-block}
+.toto b{color:var(--tx)}
+.toto .w{color:var(--or);font-weight:700}
 .vi{border-left:3px solid var(--or);background:rgba(255,122,26,.07);border-radius:0 10px 10px 0;padding:8px 12px;margin:10px 0 0;font-size:.88rem}
 .vi .lbl{color:var(--or);font-weight:700;font-size:.78rem;letter-spacing:.4px}
 .vi .vsp{font-weight:700}
@@ -236,6 +239,11 @@ function kaart(g, m){
   eigen.querySelector('input').onkeydown = (e)=>{if(e.key==='Enter')eigen.querySelector('button').click()};
   sc.append(eigen);
   k.append(sc);
+  if (o && o.x12){
+    const fav = Math.min(o.x12['1'], o.x12['X'], o.x12['2']);
+    const cl = (v)=> v===fav ? 'w' : '';
+    k.append($(`<div class="toto">winst-odds: <span class="${cl(o.x12['1'])}"><b>${esc(m.home_code)}</b> ${o.x12['1']}×</span> · <span class="${cl(o.x12['X'])}"><b>gelijk</b> ${o.x12['X']}×</span> · <span class="${cl(o.x12['2'])}"><b>${esc(m.away_code)}</b> ${o.x12['2']}×</span> <span style="opacity:.65">(exacte uitslag = 1,5× toto-punten)</span></div>`));
+  }
 
   const vim = viVoorMatch(g, m);
   const vg = (D.vi.groups||{})[g];

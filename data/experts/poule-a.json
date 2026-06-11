@@ -1,0 +1,200 @@
+{
+  "group": "A",
+  "generated_at": "2026-06-11",
+  "group_forecast": {
+    "volgorde": ["Mexico", "Zuid-Korea", "Tsjechië", "Zuid-Afrika"],
+    "toelichting": "De Opta-supercomputer geeft Mexico 87,2% kans op de knock-outfase (48% op groepswinst), gevolgd door Zuid-Korea (70,1%), Tsjechië (64,2%) en Zuid-Afrika (48,9%). Sports Mole voorspelt als eindstand Mexico 7 punten, Zuid-Korea 5, Tsjechië 4, Zuid-Afrika 0. Bleacher Report wijkt af en zet Zuid-Afrika derde en Tsjechië vierde, maar ook daar gaan Mexico en Zuid-Korea door. Let op: de 8 beste nummers 3 gaan ook door, dus in deze open poule kunnen drie teams verder.",
+    "bronnen": [
+      "https://theanalyst.com/articles/world-cup-2026-group-a-predictions-preview",
+      "https://www.sportsmole.co.uk/football/mexico/world-cup-2026/feature/world-cup-group-a-preview-predictions-key-fixture-star-players_598555.html",
+      "https://extra.toto.nl/artikel/voorspelling-wk-2026-groep-a",
+      "https://bleacherreport.com/articles/25435511-world-cup-2026-match-predictions-all-group-fixtures"
+    ]
+  },
+  "countries": {
+    "Mexico": {
+      "samenvatting": "Co-gastland speelt alle poulewedstrijden op eigen bodem, met de opener in het Aztekenstadion op ruim 2.200 meter hoogte. Defensief ijzersterk in de aanloop (clean sheets tegen o.a. Portugal, Ghana en Australië) en de laatste drie oefenduels gewonnen (Ghana, Australië, Serbië), al bleef het eind 2025 zes interlands zonder zege. Sterspelers: Raúl Jiménez, aanvoerder Edson Álvarez en het 17-jarige toptalent Gilberto Mora; geen noemenswaardige blessures gemeld. Opta geeft Mexico 87,2% kans op de knock-outfase en de meeste kans op groepswinst.",
+      "bronnen": [
+        "https://theanalyst.com/articles/world-cup-2026-group-a-predictions-preview",
+        "https://www.sportsmole.co.uk/football/mexico/world-cup-2026/feature/world-cup-group-a-preview-predictions-key-fixture-star-players_598555.html",
+        "https://www.cbssports.com/soccer/news/2026-world-cup-picks-odds-predictions-best-bets-mexico-south-africa-south-korea-czechia-thursday/"
+      ]
+    },
+    "Zuid-Afrika": {
+      "samenvatting": "De underdog van de poule: vier oefenduels op rij zonder zege (gelijk tegen o.a. Panama, Nicaragua en Jamaica) en op de Afrika Cup uitgeschakeld in de achtste finale. Sterspelers zijn spits Lyle Foster en vleugelspeler Oswin Appollis; Aubrey Modiba is hersteld van een hamstringblessure, verder geen grote afwezigen. Volgens Opta 48,9% kans om door te gaan en favoriet voor de laatste plek, al heeft in deze open poule elk land een reële kans.",
+      "bronnen": [
+        "https://www.sportsmole.co.uk/football/mexico/world-cup-2026/preview/mexico-vs-south-africa-prediction-team-news-lineups_598869.html",
+        "https://extra.toto.nl/artikel/voorspelling-wk-2026-groep-a",
+        "https://theanalyst.com/articles/world-cup-2026-group-a-predictions-preview"
+      ]
+    },
+    "Zuid-Korea": {
+      "samenvatting": "Elfde WK-deelname op rij en als enige Aziatische land ongeslagen door de kwalificatie. Aanvoerder Son Heung-min (33, LAFC, zijn vierde WK) is de ster, gesteund door Kim Min-jae, Lee Kang-in en Hwang Hee-chan; verdediger Cho Yu-min viel af met een voetblessure. De vorm wisselt: nederlagen tegen Ivoorkust (0-4) en Oostenrijk, maar daarna ruime oefenzeges (5-0 op Trinidad & Tobago). Opta ziet Zuid-Korea als tweede kanshebber van de groep (70,1% kans op de knock-outfase).",
+      "bronnen": [
+        "https://www.sportsmole.co.uk/football/south-korea/world-cup-2026/preview/south-korea-vs-czech-republic-prediction-team-news-lineups_598881.html",
+        "https://www.goal.com/en/news/south-korea-czech-republic-world-cup-preview/bltc5df400bcedf8307",
+        "https://theanalyst.com/articles/world-cup-2026-group-a-predictions-preview"
+      ]
+    },
+    "Tsjechië": {
+      "samenvatting": "Eerste WK in twintig jaar, afgedwongen via de play-offs waarin Ierland en Denemarken op strafschoppen werden verslagen (PSV-keeper Matěj Kovář stopte penalty's). Komt met zes zeges op rij naar het WK en is levensgevaarlijk uit standaardsituaties: de helft van de kwalificatiegoals viel uit dode spelmomenten. Sterspelers: Patrik Schick (topscorer EK 2020, kopspecialist) en Tomáš Souček; geen blessures gemeld. Opta geeft 64,2% kans op de knock-outfase, nipt achter Zuid-Korea.",
+      "bronnen": [
+        "https://www.sportsmole.co.uk/football/south-korea/world-cup-2026/preview/south-korea-vs-czech-republic-prediction-team-news-lineups_598881.html",
+        "https://extra.toto.nl/artikel/voorspelling-wk-2026-groep-a",
+        "https://theanalyst.com/articles/world-cup-2026-group-a-predictions-preview"
+      ]
+    }
+  },
+  "matches": [
+    {
+      "home": "Mexico",
+      "away": "Zuid-Afrika",
+      "date_nl": "2026-06-11",
+      "expert_notes": [
+        {
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/mexico/world-cup-2026/preview/mexico-vs-south-africa-prediction-team-news-lineups_598869.html",
+          "prediction": "2-1",
+          "note": "Mexico wint de opener; El Tri is ongeslagen in zijn laatste zeven WK-openingswedstrijden."
+        },
+        {
+          "source": "Opta Analyst (supercomputer)",
+          "url": "https://theanalyst.com/articles/mexico-vs-south-africa-prediction-world-cup-2026-match-preview",
+          "prediction": null,
+          "note": "Mexico wint in 67,1% van de simulaties, gelijkspel 19,4%, Zuid-Afrika 13,5%."
+        },
+        {
+          "source": "KickOff",
+          "url": "https://www.kickoff.co.uk/world-cup-predictions-stats-odds/mexico-vs-south-africa/",
+          "prediction": "1-0",
+          "note": "Het voorspellingsalgoritme ziet 1-0 voor Mexico als meest waarschijnlijke uitslag."
+        },
+        {
+          "source": "CBS Sports (Martin Green)",
+          "url": "https://www.cbssports.com/soccer/news/2026-world-cup-picks-odds-predictions-best-bets-mexico-south-africa-south-korea-czechia-thursday/",
+          "prediction": null,
+          "note": "Tipt Mexico-zege met under 3,5 goals: een gesloten duel waarin Mexico net te sterk is."
+        },
+        {
+          "source": "Bleacher Report",
+          "url": "https://bleacherreport.com/articles/25435511-world-cup-2026-match-predictions-all-group-fixtures",
+          "prediction": null,
+          "note": "Voorspelt een zege voor Mexico."
+        }
+      ]
+    },
+    {
+      "home": "Zuid-Korea",
+      "away": "Tsjechië",
+      "date_nl": "2026-06-12",
+      "expert_notes": [
+        {
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/south-korea/world-cup-2026/preview/south-korea-vs-czech-republic-prediction-team-news-lineups_598881.html",
+          "prediction": "1-1",
+          "note": "Verwacht een voorzichtig duel waarin beide teams vooral niet willen verliezen."
+        },
+        {
+          "source": "Opta Analyst (supercomputer)",
+          "url": "https://theanalyst.com/articles/south-korea-vs-czechia-prediction-world-cup-2026-match-preview",
+          "prediction": null,
+          "note": "Zuid-Korea licht favoriet: 42,9% winstkans tegenover 31,1% voor Tsjechië."
+        },
+        {
+          "source": "CBS Sports (Sutton)",
+          "url": "https://www.cbssports.com/soccer/news/2026-world-cup-parlay-best-bets-picks-for-mexico-vs-south-africa-korea-republic-vs-czechia-on-thursday/",
+          "prediction": null,
+          "note": "Tipt een Koreaanse zege plus beide teams scoren."
+        },
+        {
+          "source": "Pulse Sports",
+          "url": "https://www.pulsesports.ng/story/south-korea-vs-czech-republic-preview-team-news-prediction-and-betting-tips-expect-cagey-affair-at-world-cups-first-midnight-fixture-2026061019551336602",
+          "prediction": null,
+          "note": "Verwacht een afwachtende, gesloten wedstrijd."
+        },
+        {
+          "source": "Bleacher Report",
+          "url": "https://bleacherreport.com/articles/25435511-world-cup-2026-match-predictions-all-group-fixtures",
+          "prediction": null,
+          "note": "Voorspelt een zege voor Zuid-Korea."
+        }
+      ]
+    },
+    {
+      "home": "Tsjechië",
+      "away": "Zuid-Afrika",
+      "date_nl": "2026-06-18",
+      "expert_notes": [
+        {
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/mexico/world-cup-2026/feature/world-cup-group-a-preview-predictions-key-fixture-star-players_598555.html",
+          "prediction": null,
+          "note": "Verwacht in de groepspreview een Tsjechische zege op speeldag 2 en houdt Zuid-Afrika op 0 punten."
+        },
+        {
+          "source": "Bleacher Report",
+          "url": "https://bleacherreport.com/articles/25435511-world-cup-2026-match-predictions-all-group-fixtures",
+          "prediction": null,
+          "note": "Verrassende tip: voorspelt een zege voor Zuid-Afrika."
+        }
+      ]
+    },
+    {
+      "home": "Mexico",
+      "away": "Zuid-Korea",
+      "date_nl": "2026-06-19",
+      "expert_notes": [
+        {
+          "source": "Bleacher Report",
+          "url": "https://bleacherreport.com/articles/25435511-world-cup-2026-match-predictions-all-group-fixtures",
+          "prediction": null,
+          "note": "Voorspelt een zege voor Mexico."
+        },
+        {
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/mexico/world-cup-2026/feature/world-cup-group-a-preview-predictions-key-fixture-star-players_598555.html",
+          "prediction": null,
+          "note": "Noemt dit het lastigst te voorspellen duel van de poule; de voorspelde eindstand (Mexico 7, Zuid-Korea 5 punten) impliceert een gelijkspel."
+        }
+      ]
+    },
+    {
+      "home": "Tsjechië",
+      "away": "Mexico",
+      "date_nl": "2026-06-25",
+      "expert_notes": [
+        {
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/mexico/world-cup-2026/feature/world-cup-group-a-preview-predictions-key-fixture-star-players_598555.html",
+          "prediction": null,
+          "note": "Verwacht dat Mexico Tsjechië nipt verslaat in het Aztekenstadion."
+        },
+        {
+          "source": "Bleacher Report",
+          "url": "https://bleacherreport.com/articles/25435511-world-cup-2026-match-predictions-all-group-fixtures",
+          "prediction": null,
+          "note": "Voorspelt een zege voor Mexico."
+        }
+      ]
+    },
+    {
+      "home": "Zuid-Afrika",
+      "away": "Zuid-Korea",
+      "date_nl": "2026-06-25",
+      "expert_notes": [
+        {
+          "source": "Bleacher Report",
+          "url": "https://bleacherreport.com/articles/25435511-world-cup-2026-match-predictions-all-group-fixtures",
+          "prediction": null,
+          "note": "Voorspelt een zege voor Zuid-Korea."
+        },
+        {
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/mexico/world-cup-2026/feature/world-cup-group-a-preview-predictions-key-fixture-star-players_598555.html",
+          "prediction": null,
+          "note": "De voorspelde eindstand (Zuid-Korea 5, Zuid-Afrika 0 punten) impliceert een Koreaanse zege."
+        }
+      ]
+    }
+  ]
+}

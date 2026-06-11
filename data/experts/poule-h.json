@@ -1,0 +1,156 @@
+{
+  "group": "H",
+  "group_forecast": {
+    "volgorde": ["Spanje", "Uruguay", "Saoedi-Arabië", "Kaapverdië"],
+    "toelichting": "De Opta-supercomputer (25.000 simulaties) maakt Spanje met afstand groepswinnaar: 75,3% kans op groepswinst en 98,5% kans op de knock-outfase, de hoogste van het hele WK; Spanje is bovendien met 16,1% dé toernooifavoriet. Uruguay gaat in 84,3% van de simulaties door (volgens TOTO ~50% kans op de 2e plek), Saoedi-Arabië (39,9%) en Kaapverdië (32,9%) strijden om plek 3. Het Nederlandse Pouletips (10.000 Monte Carlo-simulaties) heeft dezelfde top-2 maar zet Kaapverdië en Saoedi-Arabië vrijwel gelijk (beide 31% doorgangskans).",
+    "bronnen": [
+      "https://theanalyst.com/articles/world-cup-2026-group-h-predictions-preview",
+      "https://extra.toto.nl/artikel/voorspelling-wk-2026-groep-h",
+      "https://pouletips.nl/wk-2026/groep-h/"
+    ]
+  },
+  "countries": {
+    "Spanje": {
+      "samenvatting": "Regerend Europees kampioen, nr. 1 van de wereld en volgens de Opta-supercomputer dé favoriet voor de wereldtitel (16,1%). Spanje is ongeslagen in 31 officiële interlands en gaat voor het eerst ooit zonder Real Madrid-spelers naar een WK. Wel zorgen vooraf: hamstringkwetsuur bij sterspeler Lamine Yamal en fitheidstwijfels rond Nico Williams en Mikel Merino — bondscoach De la Fuente zegt 'geen twijfel' te hebben dat ze klaar zijn voor het openingsduel; Fermín López mist de eerste wedstrijd en Rodri is terug van blessure.",
+      "bronnen": [
+        "https://theanalyst.com/articles/world-cup-2026-group-h-predictions-preview",
+        "https://www.espn.com/soccer/story/_/id/48870392/spain-world-cup-2026-squad-confirmed-lamine-yamal-stars-no-real-madrid-players",
+        "https://www.france24.com/en/sport/20260525-yamal-headlines-spain-world-cup-squad-merino-recalled"
+      ]
+    },
+    "Uruguay": {
+      "samenvatting": "Onder Marcelo Bielsa (zijn derde WK als bondscoach) een intensief pressend elftal: 147 hoge balveroveringen in de CONMEBOL-kwalificatie. Federico Valverde en Ronald Araujo zijn de sterren; doelman Muslera keerde terug uit interlandpensioen voor zijn vijfde WK, terwijl Luis Suárez voor het eerst sinds 2010 ontbreekt. Zonder Suárez/Cavani is de scorende kracht (Darwin Núñez, 5 kwalificatiegoals) het vraagteken, maar met 84% doorgangskans is de tweede plek de duidelijke verwachting.",
+      "bronnen": [
+        "https://theanalyst.com/articles/world-cup-2026-group-h-predictions-preview",
+        "https://www.fourfourtwo.com/team/uruguay-world-cup-2026-squad",
+        "https://extra.toto.nl/artikel/voorspelling-wk-2026-groep-h"
+      ]
+    },
+    "Saoedi-Arabië": {
+      "samenvatting": "Geen sterrenensemble, maar georganiseerd en gedisciplineerd — en in staat tot stunts (zie Argentinië 2022). Sterspeler is Salem Al-Dawsari, AFC Speler van het Jaar 2023 én 2025, met 8 goals en 8 assists in de Saudi Pro League dit seizoen. Historisch zwak op WK's (68% van de WK-duels verloren); Opta geeft 39,9% kans op de knock-outfase, waarmee plek 3 de meest waarschijnlijke uitkomst is.",
+      "bronnen": [
+        "https://theanalyst.com/articles/world-cup-2026-group-h-predictions-preview",
+        "https://extra.toto.nl/artikel/voorspelling-wk-2026-saoedi-arabie",
+        "https://www.fanduel.com/research/2026-world-cup-group-h-preview-predictions-betting-odds-best-bets"
+      ]
+    },
+    "Kaapverdië": {
+      "samenvatting": "WK-debutant en hét feel-good-verhaal van dit WK: kwalificatie via een ongeslagen thuisreeks en zes zeges in de laatste zeven kwalificatieduels. Spits Dailon Livramento (4 kwalificatiegoals) is de man in vorm. De Blue Sharks zijn de kleinste van de poule maar volgens Opta (32,9% doorgangskans) nauwelijks kansarmer dan Saoedi-Arabië; de defensie geldt als het zwakke punt.",
+      "bronnen": [
+        "https://theanalyst.com/articles/world-cup-2026-group-h-predictions-preview",
+        "https://extra.toto.nl/artikel/voorspelling-wk-2026-groep-h",
+        "https://www.fanduel.com/research/2026-world-cup-group-h-preview-predictions-betting-odds-best-bets"
+      ]
+    }
+  },
+  "matches": [
+    {
+      "home": "Spanje",
+      "away": "Kaapverdië",
+      "date_nl": "2026-06-15",
+      "expert_notes": [
+        {
+          "source": "Sportscasting (supercomputer)",
+          "url": "https://www.sportscasting.com/news/supercomputer-spain-vs-cape-verde-betting-picks-predictions-odds/",
+          "prediction": "2-0",
+          "note": "Supercomputer geeft Spanje 86,2% winstkans; 2-0 is de meest waarschijnlijke uitslag (15,4%)."
+        },
+        {
+          "source": "Pouletips",
+          "url": "https://pouletips.nl/wk-2026/groep-h/",
+          "prediction": "2-0",
+          "note": "Datamodel: 87,8% winstkans Spanje, verwachte score 2-0."
+        }
+      ]
+    },
+    {
+      "home": "Saoedi-Arabië",
+      "away": "Uruguay",
+      "date_nl": "2026-06-16",
+      "expert_notes": [
+        {
+          "source": "Pouletips",
+          "url": "https://pouletips.nl/wk-2026/groep-h/",
+          "prediction": "0-1",
+          "note": "Datamodel: 66% winstkans Uruguay, verwachte score 0-1."
+        },
+        {
+          "source": "PredictZ",
+          "url": "https://www.predictz.com/predictions/international/world-cup-2026-group-h/1170393/",
+          "prediction": "0-2",
+          "note": "Tip: uitzege Uruguay (0-2)."
+        },
+        {
+          "source": "Oddschecker",
+          "url": "https://www.oddschecker.com/us/soccer/world-cup/saudi-arabia-v-uruguay",
+          "prediction": null,
+          "note": "bet365 maakt Uruguay favoriet (-200), gelijkspel +333, Saoedi-Arabië +525 — bookmakers verwachten een gecontroleerde, krappe Uruguay-zege."
+        }
+      ]
+    },
+    {
+      "home": "Spanje",
+      "away": "Saoedi-Arabië",
+      "date_nl": "2026-06-21",
+      "expert_notes": [
+        {
+          "source": "Pouletips",
+          "url": "https://pouletips.nl/wk-2026/groep-h/",
+          "prediction": "2-0",
+          "note": "Datamodel: 86,2% winstkans Spanje, verwachte score 2-0."
+        }
+      ]
+    },
+    {
+      "home": "Uruguay",
+      "away": "Kaapverdië",
+      "date_nl": "2026-06-22",
+      "expert_notes": [
+        {
+          "source": "Pouletips",
+          "url": "https://pouletips.nl/wk-2026/groep-h/",
+          "prediction": "1-0",
+          "note": "Datamodel: 65,6% winstkans Uruguay, verwachte score 1-0."
+        },
+        {
+          "source": "FanDuel Research",
+          "url": "https://www.fanduel.com/research/2026-world-cup-group-h-preview-predictions-betting-odds-best-bets",
+          "prediction": null,
+          "note": "Uruguay wordt geacht tegen zowel Saoedi-Arabië als Kaapverdië punten te pakken op weg naar plek 2."
+        }
+      ]
+    },
+    {
+      "home": "Kaapverdië",
+      "away": "Saoedi-Arabië",
+      "date_nl": "2026-06-27",
+      "expert_notes": [
+        {
+          "source": "Pouletips",
+          "url": "https://pouletips.nl/wk-2026/groep-h/",
+          "prediction": "1-1",
+          "note": "Meest open duel van de poule: 36,6% Kaapverdië, 28,8% gelijkspel, 34,6% Saoedi-Arabië — verwachte score 1-1."
+        }
+      ]
+    },
+    {
+      "home": "Uruguay",
+      "away": "Spanje",
+      "date_nl": "2026-06-27",
+      "expert_notes": [
+        {
+          "source": "Pouletips",
+          "url": "https://pouletips.nl/wk-2026/groep-h/",
+          "prediction": "0-1",
+          "note": "Datamodel: 57,9% winstkans Spanje, verwachte score 0-1."
+        },
+        {
+          "source": "Sportscasting",
+          "url": "https://www.sportscasting.com/news/world-cup-2026-group-h-odds-predictions/",
+          "prediction": null,
+          "note": "De bepalende slotwedstrijd van de poule: Spanje -450 voor groepswinst, maar Uruguay (+400) geldt als de value-pick; mogelijk al een 'dead rubber' als beide eerder tweemaal winnen."
+        }
+      ]
+    }
+  ]
+}
