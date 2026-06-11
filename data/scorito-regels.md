@@ -64,9 +64,10 @@ Letterlijk citaat van de officiële Scorito-blogpagina over de WK-poule 2026:
   verdediger levert 4× zoveel punten op als een aanvaller"). **ZEKER.**
 - Keeper: niet genoemd in de officiële bron; pouletips schaart keeper bij verdediger
   (64). **AFGELEID.**
-- Aantal spelers: officiële blog zegt **4 per fase**; enkele secundaire bronnen
-  (regeljelease.nl, squawka-snippet) zeggen 6 voor de groepsfase. Officiële bron weegt
-  zwaarder → **4 per fase (zeker volgens officiële blog, maar conflict gesignaleerd)**.
+- Aantal spelers: officiële blog zegt 4 per fase; secundaire bronnen zeiden 6.
+  **GECORRIGEERD 11/6 ~20:15: in de Scorito-app zelf blijken het er 6 te zijn voor de
+  groepsfase (door Jesse live geverifieerd) — de app wint van de blog.** Aantal per
+  knock-outronde: opnieuw checken in de app zodra die ronde opent.
 - Punten stijgen per ronde. Alleen pouletips geeft de volledige tabel (**AFGELEID**):
 
 | Linie | Groep | 8e fin. | Kwart | Halve | Finale |
