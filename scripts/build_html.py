@@ -135,6 +135,10 @@ section.groep{margin-bottom:34px}
 .landctx{color:var(--mut)}
 .gfsum{background:var(--card);border:1px dashed var(--line);border-radius:10px;padding:8px 12px;margin-bottom:10px;font-size:.85rem;color:var(--mut)}
 .gfsum b{color:var(--tx)}
+.vipanel{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--or);border-radius:10px;padding:10px 14px;margin-bottom:10px;font-size:.9rem;box-shadow:0 1px 3px rgba(16,42,67,.06)}
+.vipanel .lbl{color:var(--or);font-weight:700;font-size:.78rem;letter-spacing:.4px}
+.vipanel .vstand{margin-top:4px}
+.vipanel .vtxt{color:var(--mut);margin-top:4px}
 footer{color:var(--mut);font-size:.78rem;margin-top:40px;border-top:1px solid var(--line);padding-top:12px}
 .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:4px 10px;cursor:pointer;font-size:.78rem}
 .reset:hover{border-color:var(--warn);color:var(--warn)}
@@ -246,12 +250,9 @@ function kaart(g, m){
   }
 
   const vim = viVoorMatch(g, m);
-  const vg = (D.vi.groups||{})[g];
   if (vim){
     k.append($(`<div class="vi"><span class="lbl">VI · SULEY &amp; BAS</span> — <span class="vsp">${esc(vim.voorspelling||'')}</span>
       ${(vim.quotes||[]).map(q=>`<span class="q">"${esc(q.quote)}" — ${esc(q.wie)}</span>`).join('')}</div>`));
-  } else if (vg && vg.samenvatting){
-    k.append($(`<div class="vi"><span class="lbl">VI · OVER DEZE POULE</span> <span class="q">${esc(vg.samenvatting)}</span></div>`));
   }
 
   const em = expVoorMatch(g, m);
@@ -280,11 +281,15 @@ function render(){
     const sec = $(`<section class="groep" id="groep${g}"></section>`);
     sec.append($(`<div class="groephead"><h2>Groep ${g}</h2><span class="teams">${D.fixtures.groups[g].map(t=>(D.flags[t]||'')+' '+t).join(' · ')}</span></div>`));
     const pg = D.poules[g], vg=(D.vi.groups||{})[g];
-    let gf='';
-    if (vg && vg.eindstand_voorspelling) gf += `<b>VI verwacht:</b> ${vg.eindstand_voorspelling.map(esc).join(' → ')}. `;
-    if (pg && pg.group_forecast && pg.group_forecast.volgorde) gf += `<b>Overige experts:</b> ${pg.group_forecast.volgorde.map(esc).join(' → ')} <span>(${esc((pg.group_forecast.bronnen||[]).length?new URL(pg.group_forecast.bronnen[0]).hostname.replace('www.',''):'')})</span>`;
     const flex = $(`<div class="gflex"></div>`);
     const links = $(`<div></div>`);
+    if (vg && (vg.samenvatting || vg.eindstand_voorspelling)){
+      links.append($(`<div class="vipanel"><span class="lbl">VI · SULEY &amp; BAS OVER GROEP ${g}</span>
+        ${vg.eindstand_voorspelling?`<div class="vstand"><b>VI verwacht:</b> ${vg.eindstand_voorspelling.map(esc).join(' → ')}</div>`:''}
+        ${vg.samenvatting?`<div class="vtxt">${esc(vg.samenvatting)}</div>`:''}</div>`));
+    }
+    let gf='';
+    if (pg && pg.group_forecast && pg.group_forecast.volgorde) gf += `<b>Overige experts:</b> ${pg.group_forecast.volgorde.map(esc).join(' → ')} <span>(${esc((pg.group_forecast.bronnen||[]).length?new URL(pg.group_forecast.bronnen[0]).hostname.replace('www.',''):'')})</span>`;
     if (gf) links.append($(`<div class="gfsum">${gf}</div>`));
     const mats = $(`<div class="matches"></div>`);
     for (const m of perGroep[g]){
