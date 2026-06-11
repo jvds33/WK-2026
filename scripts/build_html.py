@@ -67,18 +67,18 @@ TEMPLATE = r"""<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>⚽ WK 2026 — Scorito Invulhulp</title>
 <style>
-:root{--bg:#0d0d10;--card:#1a1a1f;--card2:#222229;--line:#2e2e36;--tx:#f2f2f4;--mut:#9a9aa4;
---or:#ff7a1a;--or2:#e8590c;--ok:#3dd68c;--warn:#ffd43b;}
+:root{--bg:#eef1f4;--card:#ffffff;--card2:#f2f4f6;--line:#dde3e9;--tx:#1d2a36;--mut:#64707c;
+--or:#147b45;--or2:#0e6437;--ok:#147b45;--warn:#b45309;}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--tx);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.45}
 .wrap{max-width:880px;margin:0 auto;padding:0 14px 80px}
-header{position:sticky;top:0;z-index:50;background:rgba(13,13,16,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:10px 0;margin-bottom:14px}
+header{position:sticky;top:0;z-index:50;background:#147b45;border-bottom:3px solid #0e6437;padding:10px 0;margin-bottom:14px;box-shadow:0 2px 8px rgba(0,0,0,.15)}
 header .wrap{padding:0 14px}
-h1{font-size:1.25rem;margin:0 0 8px}
-h1 small{color:var(--mut);font-weight:400;font-size:.8rem}
+h1{font-size:1.25rem;margin:0 0 8px;color:#fff}
+h1 small{color:#bfe3cf;font-weight:400;font-size:.8rem}
 nav{display:flex;flex-wrap:wrap;gap:6px}
-nav a{color:var(--tx);text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:2px 11px;font-size:.85rem}
-nav a:hover{border-color:var(--or)}
+nav a{color:#fff;text-decoration:none;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);border-radius:14px;padding:2px 11px;font-size:.85rem}
+nav a:hover{background:rgba(255,255,255,.28);border-color:#fff}
 .uitleg{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;font-size:.9rem;margin-bottom:14px}
 .uitleg b{color:var(--or)}
 details.regels{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 16px;font-size:.88rem;margin-bottom:22px}
@@ -99,7 +99,7 @@ section.groep{margin-bottom:34px}
 .stand .tiewarn{color:var(--warn);font-size:.75rem;margin-top:6px;display:none}
 .stand .legenda{color:var(--mut);font-size:.72rem;margin-top:6px}
 .matches{display:flex;flex-direction:column;gap:12px}
-.kaart{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.kaart{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:0 1px 3px rgba(16,42,67,.06)}
 .kop{display:flex;align-items:center;justify-content:space-between;gap:8px}
 .team{display:flex;align-items:center;gap:8px;font-weight:600;font-size:1.02rem;min-width:0}
 .team .vlag{font-size:1.5rem}
@@ -111,7 +111,7 @@ section.groep{margin-bottom:34px}
 .sbtn{background:var(--card2);border:1.5px solid var(--line);color:var(--tx);border-radius:10px;padding:7px 13px;font-size:1rem;font-weight:700;cursor:pointer;display:flex;flex-direction:column;align-items:center;min-width:64px}
 .sbtn small{font-weight:400;color:var(--mut);font-size:.72rem}
 .sbtn:hover{border-color:var(--or)}
-.sbtn.sel{border-color:var(--or);background:rgba(255,122,26,.13)}
+.sbtn.sel{border-color:var(--or);background:rgba(20,123,69,.10)}
 .sbtn.sel small{color:var(--or)}
 .sbtn .ster{font-size:.7rem;color:var(--or)}
 .meer{background:none;border:none;color:var(--mut);cursor:pointer;font-size:.8rem;text-decoration:underline}
@@ -121,7 +121,7 @@ section.groep{margin-bottom:34px}
 .toto{color:var(--mut);font-size:.84rem;margin:4px 0 0;background:var(--card2);border-radius:8px;padding:5px 10px;display:inline-block}
 .toto b{color:var(--tx)}
 .toto .w{color:var(--or);font-weight:700}
-.vi{border-left:3px solid var(--or);background:rgba(255,122,26,.07);border-radius:0 10px 10px 0;padding:8px 12px;margin:10px 0 0;font-size:.88rem}
+.vi{border-left:3px solid var(--or);background:rgba(20,123,69,.07);border-radius:0 10px 10px 0;padding:8px 12px;margin:10px 0 0;font-size:.88rem}
 .vi .lbl{color:var(--or);font-weight:700;font-size:.78rem;letter-spacing:.4px}
 .vi .vsp{font-weight:700}
 .vi .q{color:var(--mut);font-style:italic;display:block;margin-top:2px}
@@ -147,7 +147,7 @@ footer{color:var(--mut);font-size:.78rem;margin-top:40px;border-top:1px solid va
 </div></header>
 <div class="wrap">
 <div class="uitleg">
-<b>Zo werkt het:</b> per wedstrijd staan de meest waarschijnlijke uitslagen volgens Unibet (laagste odd = grootste kans, gemarkeerd met ★). De <b>oranje selectie</b> is jouw keuze — klik een andere score (of vul zelf in) en de <b>poulestand rechts rekent live mee</b>. Keuzes worden lokaal bewaard. Vul daarna alles over in Scorito.
+<b>Zo werkt het:</b> per wedstrijd staan de meest waarschijnlijke uitslagen volgens Unibet (laagste odd = grootste kans, gemarkeerd met ★). De <b>groene selectie</b> is jouw keuze — klik een andere score (of vul zelf in) en de <b>poulestand rechts rekent live mee</b>. Keuzes worden lokaal bewaard. Vul daarna alles over in Scorito.
 </div>
 __REGELS__
 <div id="app"></div>
