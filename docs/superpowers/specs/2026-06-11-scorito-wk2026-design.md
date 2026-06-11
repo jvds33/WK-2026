@@ -11,6 +11,8 @@
 
 Per poule: alle 6 wedstrijden + de berekende eindstand op basis van jouw (aangeklikte) keuzes.
 
+**Indeling zoals Scorito:** per poule een blok ("Groep A" t/m "Groep L"), daarbinnen de wedstrijden **gesorteerd op datum/tijd** met dag + NL-tijd zichtbaar per wedstrijdkaart (zoals "do 11 jun, 21:00 uur") en de Scorito-landcodes (MEX, ZAF, ZKO, …) naast de volledige namen — zo loopt het invullen kaart-voor-kaart synchroon met Scorito.
+
 ## Stappenplan
 
 | # | Stap | Tijd | Verificatie |
