@@ -1,0 +1,177 @@
+{
+  "group": "L",
+  "group_forecast": {
+    "volgorde": ["Engeland", "Kroatië", "Ghana", "Panama"],
+    "toelichting": "Vrijwel alle bronnen zien Engeland als groepswinnaar (Opta-supercomputer: 67,5% kans op groepswinst; TOTO: 68% van de simulaties) en Kroatië als nummer 2 (Opta: 76,9% kans op overleven groepsfase; FanDuel tipt 'Croatia 2e' als best bet). De echte strijd is om plek 2/3 tussen Kroatië en Ghana (Opta: Ghana 49,5% kans op doorgaan, Panama 40,0%). Sporting Life wijkt af en zet Panama — onder Christiansen gestegen van 81 naar 33 op de FIFA-ranking — als derde boven Ghana.",
+    "bronnen": [
+      "https://theanalyst.com/articles/world-cup-2026-group-l-predictions-preview",
+      "https://extra.toto.nl/artikel/voorspelling-wk-2026-groep-l",
+      "https://www.fanduel.com/research/2026-world-cup-group-l-preview-predictions-betting-odds-best-bets",
+      "https://www.sportsbookreview.com/picks/soccer/world-cup-group-l-predictions-best-bets-2026/",
+      "https://www.sportinglife.com/football/news/world-cup-2026-betting-tips-group-l-predictions-best-bets/231176",
+      "https://www.unibet.nl/blog/wk-2026/groep-l-wk-2026-teams-analyse-en-voorspelling"
+    ]
+  },
+  "countries": {
+    "Engeland": {
+      "samenvatting": "Topfavoriet onder Thomas Tuchel: perfecte kwalificatie (8 uit 8, 22-0 doelsaldo) en negen clean sheets in tien interlands in 2025. Harry Kane is in bloedvorm (64 goals in 56 wedstrijden voor Bayern in 2025-26) en is bij Opta de logische topscorerkandidaat. Opvallende afwezigen volgens TOTO: Phil Foden, Cole Palmer, Trent Alexander-Arnold en Morgan Gibbs-White; toch geldt Engeland als 'beste kans op de wereldtitel in een generatie'.",
+      "bronnen": [
+        "https://theanalyst.com/articles/world-cup-2026-group-l-predictions-preview",
+        "https://extra.toto.nl/artikel/voorspelling-wk-2026-groep-l",
+        "https://www.sportinglife.com/football/news/world-cup-2026-betting-tips-group-l-predictions-best-bets/231176"
+      ]
+    },
+    "Kroatië": {
+      "samenvatting": "Toernooiknager pur sang: WK-finalist 2018, derde in 2022, en in vijf van de laatste zes grote toernooien de groepsfase overleefd. De 40-jarige Luka Modric is nog steeds de spil (meeste lijnbrekende passes van alle spelers over de laatste drie WK's: 199), met Kovacic naast zich en Perisic als recordman in toernooigoals+assists (18). Verwachting: tweede achter Engeland, mits ze Panama verslaan en niet verliezen van Ghana.",
+      "bronnen": [
+        "https://theanalyst.com/articles/world-cup-2026-group-l-predictions-preview",
+        "https://www.fanduel.com/research/2026-world-cup-group-l-preview-predictions-betting-odds-best-bets",
+        "https://www.sportinglife.com/football/news/world-cup-2026-betting-tips-group-l-predictions-best-bets/231176"
+      ]
+    },
+    "Ghana": {
+      "samenvatting": "Sterk gekwalificeerd (vijf zeges en een gelijkspel in zes duels) maar in mineur richting het WK: één zege in de laatste vijf wedstrijden en bondscoach Otto Addo werd kort voor het toernooi vervangen door Carlos Queiroz, die de wankele defensie moet repareren. Jordan Ayew is de man in vorm met 14 goalbetrokkenheden in de kwalificatie (7 goals, 7 assists). Outsider voor plek 2, maar Sporting Life noemt ze 'far from the force they once were'.",
+      "bronnen": [
+        "https://theanalyst.com/articles/world-cup-2026-group-l-predictions-preview",
+        "https://extra.toto.nl/artikel/voorspelling-wk-2026-groep-l",
+        "https://www.sportinglife.com/football/news/world-cup-2026-betting-tips-group-l-predictions-best-bets/231176"
+      ]
+    },
+    "Panama": {
+      "samenvatting": "Tweede WK-deelname ooit (in 2018 laatste van alle 32 landen) en op papier de zwakste van de groep, maar onder Thomas Christiansen gestegen van plek 81 naar 33 op de FIFA-ranking. Compact, gedisciplineerd en agressief vooruit verdedigend: nummer 1 in de CONCACAF-kwalificatie in high turnovers (82) en pressing-reeksen (137). Amir Murillo is de bekendste naam; Sporting Life ziet ze zelfs verrassen als nummer 3, TOTO voorspelt opnieuw de laatste plaats (46%).",
+      "bronnen": [
+        "https://theanalyst.com/articles/world-cup-2026-group-l-predictions-preview",
+        "https://www.sportinglife.com/football/news/world-cup-2026-betting-tips-group-l-predictions-best-bets/231176",
+        "https://extra.toto.nl/artikel/voorspelling-wk-2026-groep-l"
+      ]
+    }
+  },
+  "matches": [
+    {
+      "home": "Engeland",
+      "away": "Kroatië",
+      "date_nl": "2026-06-17",
+      "expert_notes": [
+        {
+          "source": "Forebet",
+          "url": "https://www.forebet.com/en/football/matches/england-croatia-2463150",
+          "prediction": "2-1",
+          "note": "Datamodel Forebet voorspelt een 2-1 zege voor Engeland in de topper van groep L."
+        },
+        {
+          "source": "SportsCasting supercomputer",
+          "url": "https://www.sportscasting.com/news/supercomputer-england-vs-croatia-betting-picks-predictions-odds/",
+          "prediction": "1-0",
+          "note": "Supercomputer geeft Engeland 56,3% winstkans (Kroatië 19,2%) met 1-0 als meest waarschijnlijke uitslag (13,6%); picks: Engeland ML, under 2,5 en 1-0 correct score."
+        },
+        {
+          "source": "Dimers",
+          "url": "https://www.dimers.com/news/croatia-vs-england-updated-prediction-group-l-world-cup-2026-ac",
+          "prediction": null,
+          "note": "Dimers-model na de definitieve selecties: Engeland 56,3% winstkans, gelijkspel 24,5%, Kroatië 19,2%."
+        },
+        {
+          "source": "Squawka",
+          "url": "https://www.squawka.com/us/news/world-cup/match-preview-england-vs-croatia-06-17-26-world-cup-2026/",
+          "prediction": null,
+          "note": "Preview verwacht een gecontroleerde Engelse avond: Engeland wint (-138 bij bet365) in een wedstrijd met weinig goals (lean under 2,5)."
+        }
+      ]
+    },
+    {
+      "home": "Ghana",
+      "away": "Panama",
+      "date_nl": "2026-06-18",
+      "expert_notes": [
+        {
+          "source": "PredictZ",
+          "url": "https://www.predictz.com/predictions/international/world-cup-2026-group-l/1170411/",
+          "prediction": "1-0",
+          "note": "PredictZ tipt een nipte 1-0 zege voor Ghana."
+        },
+        {
+          "source": "JohnnyBet",
+          "url": "https://www.johnnybet.com/ghana-vs-panama-prediction",
+          "prediction": "2-0",
+          "note": "JohnnyBet verwacht dat Ghana met 2-0 wint."
+        },
+        {
+          "source": "SportsCasting supercomputer",
+          "url": "https://www.sportscasting.com/news/supercomputer-ghana-vs-panama-betting-picks-predictions-odds/",
+          "prediction": "1-1",
+          "note": "Supercomputer ziet 1-1 als meest waarschijnlijke uitslag (12,4%); Ghana 40,4% winstkans, Panama 33,5%, gelijkspel 26,1% — picks: Ghana ML (+106) en under 2,5."
+        }
+      ]
+    },
+    {
+      "home": "Engeland",
+      "away": "Ghana",
+      "date_nl": "2026-06-23",
+      "expert_notes": [
+        {
+          "source": "Wincomparator",
+          "url": "https://www.wincomparator.com/predictions/england-ghana-7937442/",
+          "prediction": null,
+          "note": "Model geeft Engeland 66,4% winstkans (Ghana 24,2%) en 'beide teams scoren: nee' op 71,4%."
+        },
+        {
+          "source": "JohnnyBet",
+          "url": "https://www.johnnybet.com/england-vs-ghana-prediction",
+          "prediction": null,
+          "note": "Winnaar-tip: Engeland (odds rond 1,34); Engeland staat circa -295 op de moneyline."
+        }
+      ]
+    },
+    {
+      "home": "Panama",
+      "away": "Kroatië",
+      "date_nl": "2026-06-24",
+      "expert_notes": [
+        {
+          "source": "FanDuel Research",
+          "url": "https://www.fanduel.com/research/2026-world-cup-group-l-preview-predictions-betting-odds-best-bets",
+          "prediction": null,
+          "note": "Kroatië duidelijke favoriet: het middenveld rond Modric en Kovacic moet het verschil maken tegen het georganiseerde maar bescheiden Panama."
+        },
+        {
+          "source": "OneFootball",
+          "url": "https://onefootball.com/en/news/world-cup-2026-group-l-winner-odds-predictions-best-bets-42990988",
+          "prediction": null,
+          "note": "Groepspreview: als Kroatië punten pakt tegen Panama en niet verliest van Ghana, is plek 2 achter Engeland binnen."
+        }
+      ]
+    },
+    {
+      "home": "Panama",
+      "away": "Engeland",
+      "date_nl": "2026-06-27",
+      "expert_notes": [
+        {
+          "source": "The Sports Rush",
+          "url": "https://thesportsrush.com/panama-world-cup-odds-predictions/",
+          "prediction": null,
+          "note": "Het duel met Engeland geldt als Panama's zwaarste test van de groep; Engeland is volgens de preview 'heavy favorite'."
+        }
+      ]
+    },
+    {
+      "home": "Kroatië",
+      "away": "Ghana",
+      "date_nl": "2026-06-27",
+      "expert_notes": [
+        {
+          "source": "SportsCasting",
+          "url": "https://www.sportscasting.com/news/world-cup-2026-group-l-odds-predictions/",
+          "prediction": null,
+          "note": "Dé beslissingswedstrijd van groep L: niet Engelands groepswinst maar de strijd Kroatië-Ghana om plek 2 is volgens de bookmaker-analyse de echte spanning."
+        },
+        {
+          "source": "RotoWire",
+          "url": "https://www.rotowire.com/soccer/article/2026-world-cup-group-l-preview-england-croatia-ghana-and-panama-lineups-odds-predictions-and-tactics-113532",
+          "prediction": null,
+          "note": "Groepspreview ziet kansen voor Ghana: nieuwe coach Queiroz heeft genoeg tijd gehad om defensieve discipline aan te brengen en een resultaat tegen Kroatië te pakken."
+        }
+      ]
+    }
+  ]
+}

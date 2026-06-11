@@ -1,0 +1,195 @@
+{
+ "group": "K",
+ "group_forecast": {
+  "volgorde": ["Portugal", "Colombia", "DR Congo", "Oezbekistan"],
+  "toelichting": "Opta's supercomputer maakt Portugal groepswinnaar in 59,0% van de simulaties (94,9% kans op de laatste 32); Colombia gaat in 84,9% door, DR Congo en Oezbekistan elk ~22%. Sports Mole voorspelt Portugal 9 punten, Colombia 6, DR Congo 3, Oezbekistan 0; TOTO noemt de exacte eindstand Portugal-Colombia-DR Congo-Oezbekistan (quotering 3.00) het meest waarschijnlijk. Tegendraads: ESPN's datamodel (DTAI) zet Colombia bovenaan met 9 punten en laat Portugal verrassend als vierde stranden.",
+  "bronnen": [
+   "https://theanalyst.com/articles/world-cup-2026-group-k-predictions-preview",
+   "https://www.sportsmole.co.uk/football/portugal/world-cup-2026/feature/world-cup-group-k-preview-predictions-key-fixture-star-players_598795.html",
+   "https://extra.toto.nl/artikel/voorspelling-wk-2026-groep-k",
+   "https://www.espn.com/soccer/story/_/id/48962628/world-cup-predictions-picking-winner-every-game-entire-tournament"
+  ]
+ },
+ "countries": {
+  "Portugal": {
+   "samenvatting": "Regerend Nations League-winnaar (2025) onder Roberto Martínez en zesde favoriet voor de wereldtitel; Cristiano Ronaldo (41) is met zijn recordzesde WK aanvoerder en wil zijn (vrijwel zeker) laatste WK bekronen. Ronaldo miste in maart wedstrijden met een hamstringblessure maar is volgens Fabrizio Romano weer fit; Martínez reserveerde symbolisch een selectieplek voor de verongelukte Diogo Jota. Kanttekening: Portugal scoorde op het vorige WK en EK 2024 niet in de knock-outfase en Ronaldo scoorde nog nooit in een WK-knock-outduel.",
+   "bronnen": [
+    "https://theanalyst.com/articles/world-cup-2026-group-k-predictions-preview",
+    "https://www.sportinglife.com/football/news/world-cup-2026-betting-tips-group-k-predictions-best-bets-and-preview/232263",
+    "https://sports.yahoo.com/articles/cristiano-ronaldo-injury-comes-light-194430465.html",
+    "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/cristiano-ronaldo-roberto-martinez-portugal-squad-announcement"
+   ]
+  },
+  "DR Congo": {
+   "samenvatting": "Terug op het WK na 52 jaar (enige eerdere deelname: 1974 als Zaïre, zonder ooit te scoren op een WK). Kwalificeerde zich via een loodzware route en hield in 8 van de 13 kwalificatieduels de nul; Brentford-spits Yoane Wissa (19 PL-goals in 2024-25) en Cédric Bakambu zijn de aanvallende troeven. Sporting Life tipt DR Congo zelfs als best presterende Afrikaanse land (25/1); verwachting: derde plek met een troostzege op Oezbekistan.",
+   "bronnen": [
+    "https://theanalyst.com/articles/world-cup-2026-group-k-predictions-preview",
+    "https://www.sportsmole.co.uk/football/portugal/world-cup-2026/feature/world-cup-group-k-preview-predictions-key-fixture-star-players_598795.html",
+    "https://www.sportinglife.com/football/news/world-cup-2026-betting-tips-group-k-predictions-best-bets-and-preview/232263"
+   ]
+  },
+  "Oezbekistan": {
+   "samenvatting": "WK-debutant die in vorm arriveert: slechts 1 nederlaag in 16 kwalificatiewedstrijden en onder nieuwe bondscoach Fabio Cannavaro ongeslagen in de laatste 4 oefenduels. Aanvoerder Eldor Shomurodov (9 goalbijdragen in kwalificatie) en Manchester City-verdediger Abdukodir Khusanov zijn de blikvangers. Bookmakers zien Oezbekistan desondanks als hekkensluiter van de groep; ESPN's model is opvallend positiever (qua rating tussen Senegal en Paraguay).",
+   "bronnen": [
+    "https://theanalyst.com/articles/world-cup-2026-group-k-predictions-preview",
+    "https://www.sportinglife.com/football/news/world-cup-2026-betting-tips-group-k-predictions-best-bets-and-preview/232263",
+    "https://www.espn.com/soccer/story/_/id/48962628/world-cup-predictions-picking-winner-every-game-entire-tournament"
+   ]
+  },
+  "Colombia": {
+   "samenvatting": "Copa América-finalist 2024 en de aantrekkelijkste challenger van Portugal: 28 goals in de CONMEBOL-kwalificatie (alleen Argentinië scoorde vaker). Luis Díaz verkeert in de vorm van zijn leven (26 goals in zijn eerste Bayern-seizoen plus Bundesliga-titel, 7 kwalificatiegoals), aanvoerder James Rodríguez gaf 7 assists; bondscoach Néstor Lorenzo kent geen blessurezorgen. Verwachting: tweede achter Portugal, al zien TOTO (29% groepswinst) en ESPN Colombia als mogelijke groepswinnaar.",
+   "bronnen": [
+    "https://theanalyst.com/articles/world-cup-2026-group-k-predictions-preview",
+    "https://www.olympics.com/en/news/fifa-world-cup-2026-colombia-players-squad-list-key-stats-schedule",
+    "https://www.sportinglife.com/football/news/world-cup-2026-betting-tips-group-k-predictions-best-bets-and-preview/232263",
+    "https://extra.toto.nl/artikel/voorspelling-wk-2026-groep-k"
+   ]
+  }
+ },
+ "matches": [
+  {
+   "home": "Portugal",
+   "away": "DR Congo",
+   "date_nl": "2026-06-17",
+   "expert_notes": [
+    {
+     "source": "Sportscasting (supercomputer)",
+     "url": "https://www.sportscasting.com/news/portugal-vs-dr-congo-betting-picks-predictions-odds/",
+     "prediction": "2-0",
+     "note": "Supercomputer geeft Portugal 73,4% winstkans (gelijkspel 17,9%, DR Congo 8,7%) met 2-0 als meest waarschijnlijke uitslag in de eerste officiële ontmoeting ooit."
+    },
+    {
+     "source": "ESPN",
+     "url": "https://www.espn.com/soccer/story/_/id/48962628/world-cup-predictions-picking-winner-every-game-entire-tournament",
+     "prediction": "1-2",
+     "note": "ESPN's DTAI-model gokt tegendraads op een stuntzege van DR Congo tegen het te aanvallend ingestelde Portugal van Martínez."
+    },
+    {
+     "source": "Sports Mole",
+     "url": "https://www.sportsmole.co.uk/football/portugal/world-cup-2026/feature/world-cup-group-k-preview-predictions-key-fixture-star-players_598795.html",
+     "prediction": null,
+     "note": "Verwacht een comfortabele Portugese openingszege; DR Congo's aanval breekt een gedisciplineerde Portugese defensie waarschijnlijk niet open."
+    }
+   ]
+  },
+  {
+   "home": "Oezbekistan",
+   "away": "Colombia",
+   "date_nl": "2026-06-18",
+   "expert_notes": [
+    {
+     "source": "Squawka",
+     "url": "https://www.squawka.com/us/news/world-cup/match-preview-uzbekistan-vs-colombia-06-17-26-world-cup-2026/",
+     "prediction": null,
+     "note": "Tipt een gecontroleerde, zuinige Colombiaanse zege (winst Colombia + under 2,5 goals); de hoogte van het Azteca (2.250 m) kan het tempo van de favoriet drukken."
+    },
+    {
+     "source": "prediction.games",
+     "url": "https://prediction.games/resultprediction/worldcup2026/match/15438",
+     "prediction": "1-3",
+     "note": "Datamodel voorspelt een ruime uitzege voor Colombia; wedmarkt prijst Colombia op ~71% winstkans (Oezbekistan 11%, gelijk 20%)."
+    },
+    {
+     "source": "ESPN",
+     "url": "https://www.espn.com/soccer/story/_/id/48962628/world-cup-predictions-picking-winner-every-game-entire-tournament",
+     "prediction": "1-2",
+     "note": "ESPN ziet Colombia nipt winnen van de WK-debutant die qua rating tussen Senegal en Paraguay zit."
+    }
+   ]
+  },
+  {
+   "home": "Portugal",
+   "away": "Oezbekistan",
+   "date_nl": "2026-06-23",
+   "expert_notes": [
+    {
+     "source": "ESPN",
+     "url": "https://www.espn.com/soccer/story/_/id/48962628/world-cup-predictions-picking-winner-every-game-entire-tournament",
+     "prediction": "2-1",
+     "note": "ESPN's model voorspelt een Portugese zege met tegengoal van de debutant."
+    },
+    {
+     "source": "Lines.com (prediction market)",
+     "url": "https://www.lines.com/prediction-markets/sports/fifwc-prt-uzb-2026-06-23",
+     "prediction": null,
+     "note": "Prediction markets geven Portugal 81,5% winstkans tegen 18,5% voor Oezbekistan; over 2,5 goals is de populairste markt."
+    },
+    {
+     "source": "Sports Mole",
+     "url": "https://www.sportsmole.co.uk/football/portugal/world-cup-2026/feature/world-cup-group-k-preview-predictions-key-fixture-star-players_598795.html",
+     "prediction": null,
+     "note": "Verwacht dat Portugal ook zijn tweede groepsduel comfortabel wint en zo vroeg zeker is van de knock-outfase."
+    }
+   ]
+  },
+  {
+   "home": "Colombia",
+   "away": "DR Congo",
+   "date_nl": "2026-06-24",
+   "expert_notes": [
+    {
+     "source": "ESPN",
+     "url": "https://www.espn.com/soccer/story/_/id/48962628/world-cup-predictions-picking-winner-every-game-entire-tournament",
+     "prediction": "1-0",
+     "note": "ESPN voorspelt een krappe Colombiaanse zege op het defensief stugge DR Congo (8 clean sheets in 13 kwalificatieduels)."
+    },
+    {
+     "source": "Sports Mole",
+     "url": "https://www.sportsmole.co.uk/football/portugal/world-cup-2026/feature/world-cup-group-k-preview-predictions-key-fixture-star-players_598795.html",
+     "prediction": null,
+     "note": "Verwacht dat Colombia ook zijn tweede groepswedstrijd wint en daarmee op koers ligt voor plek twee achter Portugal."
+    }
+   ]
+  },
+  {
+   "home": "Colombia",
+   "away": "Portugal",
+   "date_nl": "2026-06-28",
+   "expert_notes": [
+    {
+     "source": "ESPN",
+     "url": "https://www.espn.com/soccer/story/_/id/48962628/world-cup-predictions-picking-winner-every-game-entire-tournament",
+     "prediction": "2-0",
+     "note": "ESPN's model laat Colombia de groepsfinale winnen en zo Groep K op 9 punten aanvoeren."
+    },
+    {
+     "source": "Sports Mole",
+     "url": "https://www.sportsmole.co.uk/football/portugal/world-cup-2026/feature/world-cup-group-k-preview-predictions-key-fixture-star-players_598795.html",
+     "prediction": null,
+     "note": "Noemt dit dé kraker van de groep en geeft Portugal het voordeel dankzij de bredere selectie (voorspelde eindstand: Portugal 9 punten, Colombia 6)."
+    },
+    {
+     "source": "Lines.com (prediction market)",
+     "url": "https://www.lines.com/prediction-markets/sports/fifwc-col-prt-2026-06-27",
+     "prediction": null,
+     "note": "Prediction markets zien het duel vrijwel fifty-fifty (Portugal ~46,5% winstkans, eerste officiële ontmoeting ooit); Colombia heeft de rustigere voorbereiding, Portugal de toernooi-ervaring."
+    }
+   ]
+  },
+  {
+   "home": "DR Congo",
+   "away": "Oezbekistan",
+   "date_nl": "2026-06-28",
+   "expert_notes": [
+    {
+     "source": "Tribuna (Captain AI)",
+     "url": "https://tribuna.com/en/match/dr-congo-vs-uzbekistan/prediction/",
+     "prediction": null,
+     "note": "AI-model maakt DR Congo favoriet met 41% winstkans (gelijk 28%, Oezbekistan 31%) en verwacht een zuinig duel onder 2,5 goals."
+    },
+    {
+     "source": "Sports Mole",
+     "url": "https://www.sportsmole.co.uk/football/portugal/world-cup-2026/feature/world-cup-group-k-preview-predictions-key-fixture-star-players_598795.html",
+     "prediction": null,
+     "note": "Voorspelt een troostzege voor DR Congo, dat daarmee als derde eindigt en Oezbekistan puntloos achterlaat."
+    },
+    {
+     "source": "ESPN",
+     "url": "https://www.espn.com/soccer/story/_/id/48962628/world-cup-predictions-picking-winner-every-game-entire-tournament",
+     "prediction": "1-2",
+     "note": "ESPN gokt juist op een Oezbeekse zege, goed voor plek twee in hun opvallende Groep K-scenario."
+    }
+   ]
+  }
+ ]
+}
