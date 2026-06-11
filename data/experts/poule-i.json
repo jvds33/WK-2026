@@ -1,0 +1,181 @@
+{
+  "group": "I",
+  "group_forecast": {
+    "volgorde": ["Frankrijk", "Noorwegen", "Senegal", "Irak"],
+    "toelichting": "Vrijwel alle bronnen zetten Frankrijk bovenaan (TOTO-supercomputer: 61% groepswinst, 95-98% kans op volgende ronde). De strijd om plek 2 gaat tussen Noorwegen en Senegal; TOTO, Sports Mole en Yahoo kiezen Noorwegen als nummer 2 dankzij de perfecte kwalificatie en Haaland, FanDuel wijkt af en zet Senegal 2e op basis van fysiek en defensieve organisatie. Irak eindigt in vrijwel elke prognose laatste (TOTO: 61% van de simulaties). Noorwegen-Senegal op 23 juni geldt als de 'finale om plek 2'.",
+    "bronnen": [
+      "https://extra.toto.nl/artikel/voorspelling-wk-2026-groep-i",
+      "https://www.sportsmole.co.uk/football/france/world-cup-2026/feature/world-cup-group-i-preview-predictions-key-fixture-star-players_598759.html",
+      "https://sports.yahoo.com/articles/2026-world-cup-group-predictions-194842694.html",
+      "https://www.fanduel.com/research/2026-world-cup-group-i-preview-predictions-betting-odds-best-bets"
+    ]
+  },
+  "countries": {
+    "Frankrijk": {
+      "samenvatting": "Topfavoriet voor groepswinst en titelkandidaat (wereldkampioen 2018, finalist 2022) met elite-diepte op vrijwel elke positie: Mbappé (nog 2 goals verwijderd van het Franse topscorersrecord), Dembélé, Olise, Tchouaméni. Generale repetitie was rommelig: 2-1 verlies tegen Ivoorkust met een volledig geroteerde defensie. Topendsports meldt voor het Noorwegen-duel afwezigheid van Saliba en Camavinga en twijfels rond Mbappé; desondanks krijgt Frankrijk van de supercomputer 95-98% kans op de volgende ronde.",
+      "bronnen": [
+        "https://sports.yahoo.com/articles/2026-world-cup-group-predictions-194842694.html",
+        "https://extra.toto.nl/artikel/voorspelling-wk-2026-groep-i",
+        "https://sports.betmgm.com/en/blog/world-cup/france-vs-senegal-prediction-odds-preview-world-cup-june-16-bm16/",
+        "https://www.topendsports.com/en-us/sports-betting/soccer/world-cup/predictions/france-vs-norway/"
+      ]
+    },
+    "Senegal": {
+      "samenvatting": "Regerend AFCON-kampioen met een fysiek sterke, defensief georganiseerde ploeg rond Sadio Mané (recordtopscorer met 53 goals, miste het WK 2022 door blessure), Koulibaly en Ismaila Sarr. Generale verloren met 3-2 van de VS, al was dat met een B-elftal. Vecht met Noorwegen om plek 2: de TOTO-supercomputer zet Senegal 3e (38%) met 62-72% kans op de knock-outfase; FanDuel denkt juist dat Senegal Noorwegen aftroeft.",
+      "bronnen": [
+        "https://sports.yahoo.com/articles/2026-world-cup-group-predictions-194842694.html",
+        "https://extra.toto.nl/artikel/voorspelling-wk-2026-groep-i",
+        "https://www.fanduel.com/research/2026-world-cup-group-i-preview-predictions-betting-odds-best-bets"
+      ]
+    },
+    "Irak": {
+      "samenvatting": "Eerste WK-deelname sinds 1986 en in elke prognose de underdog: volgens de TOTO-supercomputer eindigt Irak in 61% van de simulaties laatste, met slechts 10-27% kans op overleven van de groepsfase. Aanvoerder van de aanval is Aymen Hussein; verder vallen Ali Jasim en Ali Al-Hamadi op. De generale gaf hoop: 1-1 tegen een (geroteerd) Spanje, en het team teert op emotioneel momentum en het vermogen sterkere tegenstanders te frustreren.",
+      "bronnen": [
+        "https://sports.yahoo.com/articles/2026-world-cup-group-predictions-194842694.html",
+        "https://extra.toto.nl/artikel/voorspelling-wk-2026-groep-i"
+      ]
+    },
+    "Noorwegen": {
+      "samenvatting": "Dé dark horse van het toernooi: eerste WK sinds 1998 na een vlekkeloze kwalificatie zonder puntverlies, met Haaland (16 kwalificatiegoals, dubbel zoveel als elke andere Europese speler) en spelmaker Ødegaard. Generale: 1-1 tegen Marokko (gelijkmaker Ødegaard). Zorgpunten volgens Topendsports: Antonio Nusa ontbreekt en er zijn twijfels over Ødegaard (knie) en keeper Nyland. Supercomputer: 82-89% kans op de volgende ronde, meest waarschijnlijk als nummer 2 achter Frankrijk.",
+      "bronnen": [
+        "https://sports.yahoo.com/articles/2026-world-cup-group-predictions-194842694.html",
+        "https://extra.toto.nl/artikel/voorspelling-wk-2026-groep-i",
+        "https://www.topendsports.com/en-us/sports-betting/soccer/world-cup/predictions/france-vs-norway/"
+      ]
+    }
+  },
+  "matches": [
+    {
+      "home": "Frankrijk",
+      "away": "Senegal",
+      "date_nl": "2026-06-16",
+      "expert_notes": [
+        {
+          "source": "PredictZ",
+          "url": "https://www.predictz.com/predictions/international/world-cup-2026-group-i/1170398/",
+          "prediction": "2-0",
+          "note": "Datamodel-tip: 2-0 thuiswinst Frankrijk."
+        },
+        {
+          "source": "Dimers",
+          "url": "https://www.dimers.com/news/senegal-vs-france-updated-prediction-group-i-world-cup-2026-ac",
+          "prediction": null,
+          "note": "Datamodel na de definitieve selecties: Frankrijk 63,0% winkans, gelijkspel 22,4%, Senegal 14,6%."
+        },
+        {
+          "source": "BetMGM",
+          "url": "https://sports.betmgm.com/en/blog/world-cup/france-vs-senegal-prediction-odds-preview-world-cup-june-16-bm16/",
+          "prediction": null,
+          "note": "Pick: beide teams scoren 'nee'; Frankrijk circa 1,5 goal favoriet omdat Senegal historisch weinig creëert tegen Europese topdefensies."
+        }
+      ]
+    },
+    {
+      "home": "Irak",
+      "away": "Noorwegen",
+      "date_nl": "2026-06-17",
+      "expert_notes": [
+        {
+          "source": "FootballPredictions.com",
+          "url": "https://footballpredictions.com/footballpredictions/world-cup-predictions/iraq-vs-norway-prediction-16-06-2026/",
+          "prediction": "1-3",
+          "note": "Noorwegen wint 1-3 dankzij superieure aanvalskracht (gemiddeld 3,1 goals per duel in de laatste 10 wedstrijden)."
+        },
+        {
+          "source": "Dimers",
+          "url": "https://www.dimers.com/news/norway-vs-iraq-updated-prediction-group-world-cup-2026-ac",
+          "prediction": null,
+          "note": "Datamodel: Noorwegen 75,6% winkans, gelijkspel 15,9%, Irak 8,5% — Haalands WK-debuut tegen de grootste underdog van de groep."
+        }
+      ]
+    },
+    {
+      "home": "Frankrijk",
+      "away": "Irak",
+      "date_nl": "2026-06-22",
+      "expert_notes": [
+        {
+          "source": "KickOff",
+          "url": "https://www.kickoff.co.uk/world-cup-predictions-stats-odds/france-vs-iraq/",
+          "prediction": "2-0",
+          "note": "Algoritme: Frankrijk 87% winkans; 2-0 de meest waarschijnlijke uitslag (15%, gelijk met 3-0)."
+        },
+        {
+          "source": "Betfair",
+          "url": "https://betting.betfair.com/football/predictions/fifa-world-cup/france-vs-iraq/emsvcmkqvohy5qmhedopxtus4/",
+          "prediction": null,
+          "note": "Frankrijk torenhoog favoriet tegen 1/8; Irak 22/1 outsider."
+        },
+        {
+          "source": "ESPN (odds)",
+          "url": "https://www.espn.com/soccer/odds/_/gameId/760457",
+          "prediction": null,
+          "note": "Moneyline Frankrijk -700 tegen Irak +2500: bookmakers verwachten een ruime Franse zege."
+        }
+      ]
+    },
+    {
+      "home": "Noorwegen",
+      "away": "Senegal",
+      "date_nl": "2026-06-23",
+      "expert_notes": [
+        {
+          "source": "OffshoreSportsbooks",
+          "url": "https://www.offshoresportsbooks.com/picks/mlb/2026/norway-vs-senegal-world-cup-group-i-odds-picks-june-22/",
+          "prediction": null,
+          "note": "Pick: Noorwegen wint (+115) — de aanvalskracht van Haaland en Ødegaard wordt hoger ingeschat dan Senegals counterdreiging."
+        },
+        {
+          "source": "FanDuel Research",
+          "url": "https://www.fanduel.com/research/2026-world-cup-group-i-preview-predictions-betting-odds-best-bets",
+          "prediction": null,
+          "note": "Tegendraadse tip: Senegal troeft Noorwegen af in dit duel om plek 2 dankzij fysiek, atletisch vermogen en defensieve organisatie."
+        },
+        {
+          "source": "Sportscasting",
+          "url": "https://www.sportscasting.com/news/world-cup-2026-group-i-odds-predictions/",
+          "prediction": null,
+          "note": "De 'finale om plek 2' van de groep; verwachting is een gesloten duel met weinig goals."
+        }
+      ]
+    },
+    {
+      "home": "Noorwegen",
+      "away": "Frankrijk",
+      "date_nl": "2026-06-26",
+      "expert_notes": [
+        {
+          "source": "Topendsports",
+          "url": "https://www.topendsports.com/en-us/sports-betting/soccer/world-cup/predictions/france-vs-norway/",
+          "prediction": "0-1",
+          "note": "Frankrijk wint 1-0: Deschamps' ploeg controleert het duel en Noorwegen mist creativiteit, zeker bij twijfels rond Ødegaard (knie) en zonder Nusa."
+        },
+        {
+          "source": "Betfair",
+          "url": "https://betting.betfair.com/football/predictions/fifa-world-cup/norway-vs-france/1fxxfshtg3b7p2ya8789tke8k/",
+          "prediction": null,
+          "note": "Frankrijk favoriet tegen 5/7, gelijkspel 14/5, Noorwegen 15/4."
+        }
+      ]
+    },
+    {
+      "home": "Senegal",
+      "away": "Irak",
+      "date_nl": "2026-06-26",
+      "expert_notes": [
+        {
+          "source": "Prediction.games",
+          "url": "https://prediction.games/resultprediction/worldcup2026/match/15479",
+          "prediction": null,
+          "note": "AI-model: Senegal 63,8% winkans, gelijkspel 22,3%, Irak 13,9%."
+        },
+        {
+          "source": "Wincomparator",
+          "url": "https://www.wincomparator.com/predictions/senegal-iraq-7937426/",
+          "prediction": null,
+          "note": "Datamodel geeft Senegal 58,8% winkans; de AFCON-kampioen is duidelijk favoriet tegen WK-debutant-na-40-jaar Irak."
+        }
+      ]
+    }
+  ]
+}

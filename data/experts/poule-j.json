@@ -1,0 +1,190 @@
+{
+ "group": "J",
+ "group_forecast": {
+  "volgorde": ["Argentinië", "Oostenrijk", "Algerije", "Jordanië"],
+  "toelichting": "Opta's supercomputer laat Argentinië in 72% van de simulaties de groep winnen (96,7% kans op knock-outfase); Oostenrijk is de meest waarschijnlijke nummer 2 (67,4% door), vóór Algerije (57,1%) en debutant Jordanië (40,9% dankzij het 48-landenformat met beste nummers 3). Het Nederlandse datamodel van Pouletips houdt dezelfde volgorde aan (98/86/68/15% doorgang). Kanttekening: Sports Mole voorspelt juist Algerije als nummer 2 (6 punten) en Oostenrijk derde (3 punten); vrijwel alle bronnen noemen Algerije-Oostenrijk op de slotspeeldag het beslissende duel om plek 2.",
+  "bronnen": [
+   "https://theanalyst.com/articles/world-cup-2026-group-j-predictions-preview",
+   "https://pouletips.nl/wk-2026/groep-j/",
+   "https://www.sportsmole.co.uk/football/argentina/world-cup-2026/feature/world-cup-group-j-preview-predictions-key-fixture-star-players_598755.html"
+  ]
+ },
+ "countries": {
+  "Argentinië": {
+   "samenvatting": "Regerend wereldkampioen, ongeslagen en oppermachtig door de Zuid-Amerikaanse kwalificatie (+21 doelsaldo). Messi (38) speelt zijn zesde en definitief laatste WK; 17 van de 26 wereldkampioenen uit Qatar zitten weer in de selectie, aangevuld met Lautaro Martínez (Serie A-topscorer, 17 goals), Julián Álvarez, Mac Allister en Enzo Fernández. Opvallende afwezigen zijn Mastantuono en Garnacho (keuze Scaloni); verwachting is ruime groepswinst en een diepe run, met nonchalance als enige risico (in 2022 verloren ze ook van Saoedi-Arabië).",
+   "bronnen": [
+    "https://www.aljazeera.com/sports/2026/6/10/argentina-world-cup-2026-preview-players-to-watch-group-matches-squad",
+    "https://theanalyst.com/articles/world-cup-2026-group-j-predictions-preview"
+   ]
+  },
+  "Algerije": {
+   "samenvatting": "Terug op het WK onder Vladimir Petkovic, met aanvoerder Riyad Mahrez (35, zijn laatste WK) en Wolfsburg-spits Mohamed Amoura, topscorer van de CAF-kwalificatie met 10 goals (betrokken bij 58% van Algerijes 24 kwalificatiegoals). Grootste smet op de selectie: middenvelder Ismaël Bennacer is na hamstringproblemen buiten de WK-selectie gelaten; Luca Zidane is verrassend de keeper. Sterke defensieve organisatie en counterdreiging; strijdt met Oostenrijk om plek 2 en heeft via de beste nummers 3 een reële doorgangsroute.",
+   "bronnen": [
+    "https://dailysports.net/news/algeria-announce-2026-world-cup-squad-as-riyad-mahrez-returns-and-ismael-bennacer-misses-out/",
+    "https://www.sportscasting.com/news/world-cup-2026-group-j-odds-predictions/",
+    "https://theanalyst.com/articles/world-cup-2026-group-j-predictions-preview"
+   ]
+  },
+  "Oostenrijk": {
+   "samenvatting": "Eerste WK sinds 1998, onder Ralf Rangnick met agressief pressingvoetbal. Christoph Baumgartner (13 goals, 8 assists voor Leipzig) en Marcel Sabitzer dragen het elftal, Marko Arnautovic (37) maakte 8 kwalificatiegoals en aanvoerder David Alaba keert terug na blessurezorgen. Oostenrijk mist wel Lienhart, Florucz, Schöpf en Mwene. Volgens Opta de meest waarschijnlijke nummer 2 van de poule (67,4% kans op de knock-outfase).",
+   "bronnen": [
+    "https://theanalyst.com/articles/world-cup-2026-group-j-predictions-preview",
+    "https://www.topendsports.com/en-ca/sports-betting/soccer/world-cup/predictions/argentina-vs-austria/",
+    "https://www.squawka.com/us/news/world-cup/match-preview-austria-vs-jordan-06-17-26-world-cup-2026/"
+   ]
+  },
+  "Jordanië": {
+   "samenvatting": "WK-debutant na een verrassend sterke kwalificatie en de Asian Cup-finale van 2024. Speelt compact in een laag blok (4-5-1) en loert op de counter via sterspeler Mousa Al-Tamari (Rennes, 6 goals en 6 assists in de Ligue 1). Grote aderlating: aanvaller Yazan Al-Naimat (betrokken bij 14 kwalificatiegoals) ontbreekt door een blessure. Verwachting is de vierde plaats, al geeft het 48-landenformat een kleine kans op de knock-outfase via de beste nummers 3.",
+   "bronnen": [
+    "https://theanalyst.com/articles/world-cup-2026-group-j-predictions-preview",
+    "https://www.squawka.com/us/news/world-cup/match-preview-austria-vs-jordan-06-17-26-world-cup-2026/"
+   ]
+  }
+ },
+ "matches": [
+  {
+   "home": "Argentinië",
+   "away": "Algerije",
+   "date_nl": "2026-06-17",
+   "expert_notes": [
+    {
+     "source": "Squawka",
+     "url": "https://www.squawka.com/us/news/world-cup/match-preview-argentina-vs-algeria-06-16-26-world-cup-2026/",
+     "prediction": "2-0",
+     "note": "Analisten noemen 2-0 voor Argentinië de meest waarschijnlijke uitslag; de regerend wereldkampioen heeft de diepere selectie, maar Algerije draagt echte aanvalsdreiging."
+    },
+    {
+     "source": "Sportscasting (supercomputer)",
+     "url": "https://www.sportscasting.com/news/argentina-vs-algeria-world-cup-betting-picks-predictions-odds/",
+     "prediction": null,
+     "note": "De supercomputer geeft Argentinië 69,5% winstkans tegen 11,0% voor Algerije."
+    },
+    {
+     "source": "Dimers",
+     "url": "https://www.dimers.com/news/algeria-vs-argentina-updated-prediction-group-j-world-cup-2026-ac",
+     "prediction": null,
+     "note": "Dimers-model: Argentinië wint met 70,9% waarschijnlijkheid."
+    },
+    {
+     "source": "Pouletips",
+     "url": "https://pouletips.nl/wk-2026/groep-j/",
+     "prediction": "1-0",
+     "note": "Nederlands datamodel: 68,5% winstkans Argentinië, 1-0 als meest waarschijnlijke score."
+    }
+   ]
+  },
+  {
+   "home": "Oostenrijk",
+   "away": "Jordanië",
+   "date_nl": "2026-06-17",
+   "expert_notes": [
+    {
+     "source": "Squawka",
+     "url": "https://www.squawka.com/us/news/world-cup/match-preview-austria-vs-jordan-06-17-26-world-cup-2026/",
+     "prediction": "2-0",
+     "note": "Tip: Oostenrijk wint (-300) met 2-0 als meest waarschijnlijke route; Jordanië parkeert vermoedelijk een laag 4-5-1-blok en hoopt op counters via Al-Tamari."
+    },
+    {
+     "source": "Dimers",
+     "url": "https://www.dimers.com/news/jordan-vs-austria-updated-prediction-group-j-world-cup-2026-ac",
+     "prediction": "2-0",
+     "note": "Winstkans Oostenrijk 68,8% (gelijkspel 18,7%, Jordanië 12,5%); 2-0 meest waarschijnlijk, 1-0 daarna."
+    },
+    {
+     "source": "Pouletips",
+     "url": "https://pouletips.nl/wk-2026/groep-j/",
+     "prediction": "2-0",
+     "note": "Datamodel: 72,4% winstkans Oostenrijk, 2-0 meest waarschijnlijke score."
+    }
+   ]
+  },
+  {
+   "home": "Argentinië",
+   "away": "Oostenrijk",
+   "date_nl": "2026-06-22",
+   "expert_notes": [
+    {
+     "source": "Topend Sports",
+     "url": "https://www.topendsports.com/en-ca/sports-betting/soccer/world-cup/predictions/argentina-vs-austria/",
+     "prediction": "2-0",
+     "note": "Voorspelling: Argentinië wint 2-0 en pakt de groepswinst (under 2,5 goals); Messi's beschikbaarheid plus Oostenrijkse absenties (Lienhart, Florucz, Schöpf, Mwene) maken Argentinië de uitgesproken favoriet."
+    },
+    {
+     "source": "Polymarket",
+     "url": "https://polymarket.com/sports/world-cup/fifwc-arg-aut-2026-06-22",
+     "prediction": null,
+     "note": "Traders prijzen Argentinië op 59,5% winstkans, Oostenrijk 16,5%."
+    },
+    {
+     "source": "Pouletips",
+     "url": "https://pouletips.nl/wk-2026/groep-j/",
+     "prediction": "1-0",
+     "note": "Datamodel: 57,6% winstkans Argentinië, 1-0 meest waarschijnlijke score."
+    }
+   ]
+  },
+  {
+   "home": "Jordanië",
+   "away": "Algerije",
+   "date_nl": "2026-06-23",
+   "expert_notes": [
+    {
+     "source": "Pouletips",
+     "url": "https://pouletips.nl/wk-2026/groep-j/",
+     "prediction": "0-1",
+     "note": "Datamodel: 62,4% winstkans Algerije, 0-1 meest waarschijnlijke score."
+    },
+    {
+     "source": "Sportscasting",
+     "url": "https://www.sportscasting.com/news/world-cup-2026-group-j-odds-predictions/",
+     "prediction": null,
+     "note": "Algerije favoriet op basis van ervaring en aanvallende klasse (Mahrez, Amoura); het compacte, defensieve Jordanië kan het wel lang spannend houden."
+    }
+   ]
+  },
+  {
+   "home": "Algerije",
+   "away": "Oostenrijk",
+   "date_nl": "2026-06-28",
+   "expert_notes": [
+    {
+     "source": "Sports Mole",
+     "url": "https://www.sportsmole.co.uk/football/argentina/world-cup-2026/feature/world-cup-group-j-preview-predictions-key-fixture-star-players_598755.html",
+     "prediction": null,
+     "note": "Aangewezen als hét sleutelduel om plek 2; Sports Mole voorspelt dat Algerije (als nummer 2 met 6 punten) Oostenrijk hier achter zich houdt."
+    },
+    {
+     "source": "Lines/Polymarket",
+     "url": "https://www.lines.com/prediction-markets/sports/fifwc-alg-aut-2026-06-27",
+     "prediction": null,
+     "note": "Prediction market geeft Algerije licht de voorkeur: 57,5% van het kapitaal staat tegen een Oostenrijkse zege (Oostenrijk 42,5% implied)."
+    },
+    {
+     "source": "Pouletips",
+     "url": "https://pouletips.nl/wk-2026/groep-j/",
+     "prediction": "1-1",
+     "note": "Datamodel: gelijkspel (29,9%) is de meest waarschijnlijke uitkomst, 1-1 als meest waarschijnlijke score."
+    }
+   ]
+  },
+  {
+   "home": "Jordanië",
+   "away": "Argentinië",
+   "date_nl": "2026-06-28",
+   "expert_notes": [
+    {
+     "source": "WorldCupWiki",
+     "url": "https://worldcupwiki.com/jordan-vs-argentina-world-cup-2026/",
+     "prediction": null,
+     "note": "Comfortabele Argentijnse zege verwacht: openingsgoal van Lautaro of Álvarez vóór rust, daarna uitlopen als Jordanië vermoeid raakt; mogelijk wel flinke rotatie omdat de groep dan al beslist kan zijn."
+    },
+    {
+     "source": "Pouletips",
+     "url": "https://pouletips.nl/wk-2026/groep-j/",
+     "prediction": "0-2",
+     "note": "Datamodel: 79,1% winstkans Argentinië, 0-2 meest waarschijnlijke score."
+    }
+   ]
+  }
+ ]
+}

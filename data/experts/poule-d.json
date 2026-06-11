@@ -1,0 +1,181 @@
+{
+ "group": "D",
+ "group_forecast": {
+  "volgorde": ["Verenigde Staten", "Turkije", "Paraguay", "Australië"],
+  "toelichting": "Opta-supercomputer, TOTO en Bleacher Report voorspellen alle drie dezelfde eindstand: 1. VS, 2. Turkije, 3. Paraguay, 4. Australië. Opta geeft de VS 32,4% kans op groepswinst en 77% op de knock-outfase, Turkije 73%, Paraguay 64,3% en Australië 58,8%. Het is volgens Opta wel de hechtste groep van het WK (kleinste spreiding in power ratings, alle vier landen in de top 50), dus verrassingen zijn mogelijk; in het 48-landenformat kan de nummer 3 ook doorgaan.",
+  "bronnen": [
+   "https://theanalyst.com/articles/world-cup-2026-group-d-predictions-preview",
+   "https://extra.toto.nl/artikel/voorspelling-wk-2026-groep-d",
+   "https://bleacherreport.com/articles/25435511-world-cup-2026-match-predictions-all-group-fixtures",
+   "https://theanalyst.com/articles/world-cup-2026-groups-easiest-hardest-opta-power-rankings"
+  ]
+ },
+ "countries": {
+  "Verenigde Staten": {
+   "samenvatting": "Gastland speelt alle groepsduels 'thuis' in Los Angeles en Seattle zonder lange reizen en is volgens de Opta-supercomputer favoriet voor groepswinst (32,4%; 77% kans op de knock-outfase). Bondscoach Pochettino bouwt rond Pulisic (84 caps), Adams en McKennie, maar Pulisic kende een matig clubseizoen (lange droogte, pas eind mei weer gescoord tegen Senegal) en het elftal scoorde moeizaam in de aanloop. Johnny Cardoso en Patrick Agyemang missen het WK door blessures; verdediger Chris Richards (enkel) meldde zich op tijd fit.",
+   "bronnen": [
+    "https://www.espn.com/soccer/story/_/id/48882389/usa-2026-world-cup-roster-christian-pulisic-squad-mckennie-adams",
+    "https://theanalyst.com/articles/world-cup-2026-group-d-predictions-preview",
+    "https://extra.toto.nl/artikel/voorspelling-wk-2026-groep-d"
+   ]
+  },
+  "Paraguay": {
+   "samenvatting": "Eerste WK sinds 2010, gebouwd op een ijzersterke defensie onder Gustavo Alfaro: slechts 7 tegengoals in de kwalificatie en nooit meer dan 1 tegengoal in de laatste 10 WK-duels. Miguel Almirón (Atlanta United) is de spelmaker, aanvoerder Gustavo Gómez en Omar Alderete (Sunderland) leiden de verdediging, Julio Enciso en supersub Antonio Sanabria moeten de schaarse goals maken. Gebrek aan scorend vermogen is de zwakte; experts zien Paraguay als nummer 3 die via de beste nummers drie kan doorgaan (64% KO-kans).",
+   "bronnen": [
+    "https://www.fourfourtwo.com/team/paraguay-world-cup-2026-squad",
+    "https://theanalyst.com/articles/world-cup-2026-group-d-predictions-preview",
+    "https://extra.toto.nl/artikel/voorspelling-wk-2026-groep-d"
+   ]
+  },
+  "Australië": {
+   "samenvatting": "Zesde WK op rij met 17 debutanten; de vorm is goed (4 zeges en 1 gelijkspel in de laatste 5), maar Australië verloor zijn openingsduel op 5 van de 6 vorige WK's. Aanvoerder-keeper Mat Ryan speelt zijn vierde WK, toptalent Nestory Irankunda en Norwich-spits Mohamed Touré zorgen voor dreiging, en Harry Souttar is net terug van bijna 500 dagen achillesblessure. Middenvelder Riley McGree (hamstring) mist het toernooi; volgens de modellen de zwakste van de vier (59% KO-kans), mikt op een stunt tegen Turkije of Paraguay.",
+   "bronnen": [
+    "https://www.olympics.com/en/news/fifa-world-cup-2026-australia-players-squad-list-key-stats-schedule",
+    "https://www.squawka.com/en/news/world-cup/australia-world-cup-2026-fixtures-squad-analysis/",
+    "https://theanalyst.com/articles/world-cup-2026-group-d-predictions-preview"
+   ]
+  },
+  "Turkije": {
+   "samenvatting": "Eerste WK sinds 2002 en met 4 zeges en 1 gelijkspel uit de laatste 5 de best presterende ploeg van de groep; veel experts en bookmakers zien Montella's ploeg als dark horse die zelfs de groep kan winnen. Arda Güler (Real Madrid) en Kenan Yıldız (Juventus, 20 goal involvements in 2025-26) vormen met aanvoerder Hakan Çalhanoğlu de creatieve as. In april waren er zorgen om spierblessures van Güler en Çalhanoğlu; Güler werd medio juni weer fit verwacht, rond Çalhanoğlu bleef het langer onzeker.",
+   "bronnen": [
+    "https://www.dailysabah.com/sports/football/turkiye-fret-over-calhanoglu-guler-fitness-ahead-of-crucial-summer",
+    "https://www.skysports.com/football/news/12098/13543088/world-cup-2026-group-d-guide-fixtures-schedule-standings-and-odds-for-usa-paraguay-australia-and-turkey",
+    "https://theanalyst.com/articles/world-cup-2026-group-d-predictions-preview"
+   ]
+  }
+ },
+ "matches": [
+  {
+   "home": "Verenigde Staten",
+   "away": "Paraguay",
+   "date_nl": "2026-06-13",
+   "expert_notes": [
+    {
+     "source": "Pouletips",
+     "url": "https://pouletips.nl/wk-2026/groep-d/",
+     "prediction": "1-0",
+     "note": "1-0 is de meest waarschijnlijke uitslag; 49,1% kans op een Amerikaanse zege."
+    },
+    {
+     "source": "Bleacher Report",
+     "url": "https://bleacherreport.com/articles/25435511-world-cup-2026-match-predictions-all-group-fixtures",
+     "prediction": null,
+     "note": "Tipt een zege van de VS in de openingswedstrijd, ondanks twijfels over de Amerikaanse aanvalsvorm."
+    },
+    {
+     "source": "Covers",
+     "url": "https://www.covers.com/world-cup/usa-vs-paraguay-prediction-picks-odds-friday-6-12-2026",
+     "prediction": null,
+     "note": "Verwacht een gesloten wedstrijd: VS-zege (-105) gecombineerd met under 2,5 goals als beste speeltip."
+    },
+    {
+     "source": "Polymarket",
+     "url": "https://polymarket.com/sports/world-cup/fifwc-usa-par-2026-06-12",
+     "prediction": null,
+     "note": "Markt prijst 51% kans op een VS-zege, 29% gelijkspel en 23% Paraguay."
+    }
+   ]
+  },
+  {
+   "home": "Australië",
+   "away": "Turkije",
+   "date_nl": "2026-06-14",
+   "expert_notes": [
+    {
+     "source": "KickOff",
+     "url": "https://www.kickoff.co.uk/world-cup-predictions-stats-odds/australia-vs-turkey/",
+     "prediction": "0-1",
+     "note": "0-1 voor Turkije is de meest waarschijnlijke uitslag (13%), met circa 57% kans op een Turkse zege."
+    },
+    {
+     "source": "Pouletips",
+     "url": "https://pouletips.nl/wk-2026/groep-d/",
+     "prediction": "0-1",
+     "note": "0-1 is de meest waarschijnlijke uitslag; 56,1% kans op een Turkse overwinning."
+    },
+    {
+     "source": "Bleacher Report",
+     "url": "https://bleacherreport.com/articles/25435511-world-cup-2026-match-predictions-all-group-fixtures",
+     "prediction": null,
+     "note": "Tipt Turkije als winnaar dankzij betere vorm (W-W-D-W-W) en meer individuele klasse (Güler, Yıldız)."
+    }
+   ]
+  },
+  {
+   "home": "Verenigde Staten",
+   "away": "Australië",
+   "date_nl": "2026-06-19",
+   "expert_notes": [
+    {
+     "source": "Pouletips",
+     "url": "https://pouletips.nl/wk-2026/groep-d/",
+     "prediction": "1-0",
+     "note": "1-0 is de meest waarschijnlijke uitslag; 54,2% kans op een zege van de VS."
+    },
+    {
+     "source": "Bleacher Report",
+     "url": "https://bleacherreport.com/articles/25435511-world-cup-2026-match-predictions-all-group-fixtures",
+     "prediction": null,
+     "note": "Tipt een zege van de VS, geholpen door het thuisvoordeel in Seattle."
+    }
+   ]
+  },
+  {
+   "home": "Turkije",
+   "away": "Paraguay",
+   "date_nl": "2026-06-20",
+   "expert_notes": [
+    {
+     "source": "Pouletips",
+     "url": "https://pouletips.nl/wk-2026/groep-d/",
+     "prediction": "1-1",
+     "note": "1-1 is de meest waarschijnlijke uitslag, al is Turkije met 42,6% winstkans wel favoriet."
+    },
+    {
+     "source": "Bleacher Report",
+     "url": "https://bleacherreport.com/articles/25435511-world-cup-2026-match-predictions-all-group-fixtures",
+     "prediction": null,
+     "note": "Tipt Turkije als winnaar tegen het defensief sterke maar weinig scorende Paraguay."
+    }
+   ]
+  },
+  {
+   "home": "Turkije",
+   "away": "Verenigde Staten",
+   "date_nl": "2026-06-26",
+   "expert_notes": [
+    {
+     "source": "Pouletips",
+     "url": "https://pouletips.nl/wk-2026/groep-d/",
+     "prediction": "1-1",
+     "note": "1-1 is de meest waarschijnlijke uitslag; de VS is nipt favoriet met 37,1% winstkans."
+    },
+    {
+     "source": "Bleacher Report",
+     "url": "https://bleacherreport.com/articles/25435511-world-cup-2026-match-predictions-all-group-fixtures",
+     "prediction": null,
+     "note": "Voorspelt een gelijkspel tussen de twee sterkste teams van de groep, waarna de VS op punten groepswinnaar wordt."
+    }
+   ]
+  },
+  {
+   "home": "Paraguay",
+   "away": "Australië",
+   "date_nl": "2026-06-26",
+   "expert_notes": [
+    {
+     "source": "Pouletips",
+     "url": "https://pouletips.nl/wk-2026/groep-d/",
+     "prediction": "1-1",
+     "note": "1-1 is de meest waarschijnlijke uitslag; Paraguay is favoriet met 43,4% winstkans."
+    },
+    {
+     "source": "Bleacher Report",
+     "url": "https://bleacherreport.com/articles/25435511-world-cup-2026-match-predictions-all-group-fixtures",
+     "prediction": null,
+     "note": "Tipt Paraguay als winnaar in het onderlinge duel om de derde plek."
+    }
+   ]
+  }
+ ]
+}
