@@ -1,0 +1,903 @@
+{
+ "fetched_at": "2026-06-28T09:46:58+02:00",
+ "source": "unibet.nl (Kambi)",
+ "round": "laatste-32",
+ "matches": [
+  {
+   "nr": 1,
+   "home": "Zuid-Afrika",
+   "away": "Canada",
+   "date_nl": "2026-06-28",
+   "time_nl": "21:00",
+   "day_nl": "zo 28 jun",
+   "event_id": 1028138816,
+   "correct_score": [
+    {
+     "score": "0-1",
+     "odds": 6.0
+    },
+    {
+     "score": "1-1",
+     "odds": 6.5
+    },
+    {
+     "score": "0-2",
+     "odds": 6.75
+    },
+    {
+     "score": "1-2",
+     "odds": 8.5
+    },
+    {
+     "score": "0-0",
+     "odds": 9.0
+    },
+    {
+     "score": "0-3",
+     "odds": 11.0
+    },
+    {
+     "score": "1-0",
+     "odds": 12.0
+    },
+    {
+     "score": "1-3",
+     "odds": 12.5
+    },
+    {
+     "score": "2-2",
+     "odds": 15.0
+    },
+    {
+     "score": "2-1",
+     "odds": 16.0
+    }
+   ],
+   "x12": {
+    "1": 6.25,
+    "X": 3.7,
+    "2": 1.67
+   }
+  },
+  {
+   "nr": 2,
+   "home": "Brazilië",
+   "away": "Japan",
+   "date_nl": "2026-06-29",
+   "time_nl": "19:00",
+   "day_nl": "ma 29 jun",
+   "event_id": 1028151433,
+   "correct_score": [
+    {
+     "score": "1-0",
+     "odds": 6.5
+    },
+    {
+     "score": "1-1",
+     "odds": 7.0
+    },
+    {
+     "score": "2-0",
+     "odds": 7.5
+    },
+    {
+     "score": "2-1",
+     "odds": 8.0
+    },
+    {
+     "score": "0-0",
+     "odds": 10.5
+    },
+    {
+     "score": "3-0",
+     "odds": 11.5
+    },
+    {
+     "score": "0-1",
+     "odds": 12.0
+    },
+    {
+     "score": "3-1",
+     "odds": 12.5
+    },
+    {
+     "score": "1-2",
+     "odds": 14.0
+    },
+    {
+     "score": "2-2",
+     "odds": 14.0
+    }
+   ],
+   "x12": {
+    "1": 1.71,
+    "X": 3.9,
+    "2": 5.6
+   }
+  },
+  {
+   "nr": 3,
+   "home": "Duitsland",
+   "away": "Paraguay",
+   "date_nl": "2026-06-29",
+   "time_nl": "22:30",
+   "day_nl": "ma 29 jun",
+   "event_id": 1028163543,
+   "correct_score": [
+    {
+     "score": "2-0",
+     "odds": 6.1
+    },
+    {
+     "score": "1-0",
+     "odds": 7.0
+    },
+    {
+     "score": "2-1",
+     "odds": 8.0
+    },
+    {
+     "score": "3-0",
+     "odds": 8.0
+    },
+    {
+     "score": "1-1",
+     "odds": 8.5
+    },
+    {
+     "score": "3-1",
+     "odds": 10.5
+    },
+    {
+     "score": "0-0",
+     "odds": 13.0
+    },
+    {
+     "score": "4-0",
+     "odds": 14.0
+    },
+    {
+     "score": "0-1",
+     "odds": 17.0
+    },
+    {
+     "score": "2-2",
+     "odds": 17.0
+    }
+   ],
+   "x12": {
+    "1": 1.37,
+    "X": 5.1,
+    "2": 9.5
+   }
+  },
+  {
+   "nr": 4,
+   "home": "Nederland",
+   "away": "Marokko",
+   "date_nl": "2026-06-30",
+   "time_nl": "03:00",
+   "day_nl": "di 30 jun",
+   "event_id": 1028151439,
+   "correct_score": [
+    {
+     "score": "1-1",
+     "odds": 5.75
+    },
+    {
+     "score": "1-0",
+     "odds": 6.75
+    },
+    {
+     "score": "0-0",
+     "odds": 8.5
+    },
+    {
+     "score": "2-1",
+     "odds": 8.5
+    },
+    {
+     "score": "2-0",
+     "odds": 9.0
+    },
+    {
+     "score": "0-1",
+     "odds": 9.5
+    },
+    {
+     "score": "1-2",
+     "odds": 11.5
+    },
+    {
+     "score": "2-2",
+     "odds": 13.0
+    },
+    {
+     "score": "0-2",
+     "odds": 16.0
+    },
+    {
+     "score": "3-0",
+     "odds": 16.0
+    }
+   ],
+   "x12": {
+    "1": 2.18,
+    "X": 3.2,
+    "2": 4.0
+   }
+  },
+  {
+   "nr": 5,
+   "home": "Ivoorkust",
+   "away": "Noorwegen",
+   "date_nl": "2026-06-30",
+   "time_nl": "19:00",
+   "day_nl": "di 30 jun",
+   "event_id": 1028160926,
+   "correct_score": [
+    {
+     "score": "1-1",
+     "odds": 6.0
+    },
+    {
+     "score": "0-1",
+     "odds": 8.0
+    },
+    {
+     "score": "1-2",
+     "odds": 8.0
+    },
+    {
+     "score": "0-2",
+     "odds": 9.0
+    },
+    {
+     "score": "0-0",
+     "odds": 11.0
+    },
+    {
+     "score": "1-0",
+     "odds": 11.0
+    },
+    {
+     "score": "2-1",
+     "odds": 11.5
+    },
+    {
+     "score": "2-2",
+     "odds": 12.0
+    },
+    {
+     "score": "1-3",
+     "odds": 14.0
+    },
+    {
+     "score": "0-3",
+     "odds": 15.0
+    }
+   ],
+   "x12": {
+    "1": 4.0,
+    "X": 3.45,
+    "2": 2.06
+   }
+  },
+  {
+   "nr": 6,
+   "home": "Frankrijk",
+   "away": "Zweden",
+   "date_nl": "2026-06-30",
+   "time_nl": "23:00",
+   "day_nl": "di 30 jun",
+   "event_id": 1028163544,
+   "correct_score": [
+    {
+     "score": "2-0",
+     "odds": 6.25
+    },
+    {
+     "score": "3-0",
+     "odds": 7.0
+    },
+    {
+     "score": "1-0",
+     "odds": 8.0
+    },
+    {
+     "score": "2-1",
+     "odds": 8.5
+    },
+    {
+     "score": "3-1",
+     "odds": 10.0
+    },
+    {
+     "score": "1-1",
+     "odds": 10.5
+    },
+    {
+     "score": "4-0",
+     "odds": 11.0
+    },
+    {
+     "score": "4-1",
+     "odds": 15.0
+    },
+    {
+     "score": "0-0",
+     "odds": 16.0
+    },
+    {
+     "score": "5-0",
+     "odds": 18.0
+    }
+   ],
+   "x12": {
+    "1": 1.26,
+    "X": 6.5,
+    "2": 13.0
+   }
+  },
+  {
+   "nr": 7,
+   "home": "Mexico",
+   "away": "Ecuador",
+   "date_nl": "2026-07-01",
+   "time_nl": "03:00",
+   "day_nl": "wo 1 jul",
+   "event_id": 1028172806,
+   "correct_score": [
+    {
+     "score": "1-0",
+     "odds": 5.5
+    },
+    {
+     "score": "1-1",
+     "odds": 5.6
+    },
+    {
+     "score": "0-0",
+     "odds": 6.1
+    },
+    {
+     "score": "0-1",
+     "odds": 8.0
+    },
+    {
+     "score": "2-0",
+     "odds": 8.5
+    },
+    {
+     "score": "2-1",
+     "odds": 9.5
+    },
+    {
+     "score": "1-2",
+     "odds": 14.0
+    },
+    {
+     "score": "0-2",
+     "odds": 15.0
+    },
+    {
+     "score": "2-2",
+     "odds": 17.0
+    },
+    {
+     "score": "3-0",
+     "odds": 17.0
+    }
+   ],
+   "x12": {
+    "1": 2.25,
+    "X": 2.95,
+    "2": 4.1
+   }
+  },
+  {
+   "nr": 8,
+   "home": "Engeland",
+   "away": "DR Congo",
+   "date_nl": "2026-07-01",
+   "time_nl": "18:00",
+   "day_nl": "wo 1 jul",
+   "event_id": 1028174897,
+   "correct_score": [
+    {
+     "score": "2-0",
+     "odds": 5.5
+    },
+    {
+     "score": "1-0",
+     "odds": 6.4
+    },
+    {
+     "score": "3-0",
+     "odds": 7.0
+    },
+    {
+     "score": "2-1",
+     "odds": 9.0
+    },
+    {
+     "score": "1-1",
+     "odds": 10.0
+    },
+    {
+     "score": "3-1",
+     "odds": 11.0
+    },
+    {
+     "score": "4-0",
+     "odds": 11.5
+    },
+    {
+     "score": "0-0",
+     "odds": 14.0
+    },
+    {
+     "score": "4-1",
+     "odds": 17.0
+    },
+    {
+     "score": "0-1",
+     "odds": 19.0
+    }
+   ],
+   "x12": {
+    "1": 1.27,
+    "X": 6.0,
+    "2": 12.5
+   }
+  },
+  {
+   "nr": 9,
+   "home": "België",
+   "away": "Senegal",
+   "date_nl": "2026-07-01",
+   "time_nl": "22:00",
+   "day_nl": "wo 1 jul",
+   "event_id": 1028174914,
+   "correct_score": [
+    {
+     "score": "1-1",
+     "odds": 5.8
+    },
+    {
+     "score": "1-0",
+     "odds": 6.25
+    },
+    {
+     "score": "0-0",
+     "odds": 8.5
+    },
+    {
+     "score": "2-0",
+     "odds": 9.0
+    },
+    {
+     "score": "0-1",
+     "odds": 9.5
+    },
+    {
+     "score": "2-2",
+     "odds": 14.0
+    },
+    {
+     "score": "0-2",
+     "odds": 16.0
+    },
+    {
+     "score": "3-0",
+     "odds": 16.0
+    },
+    {
+     "score": "3-2",
+     "odds": 23.0
+    },
+    {
+     "score": "4-0",
+     "odds": 34.0
+    }
+   ],
+   "x12": {
+    "1": 2.15,
+    "X": 3.25,
+    "2": 4.0
+   }
+  },
+  {
+   "nr": 10,
+   "home": "VS",
+   "away": "Bosnië-Herzegovina",
+   "date_nl": "2026-07-02",
+   "time_nl": "02:00",
+   "day_nl": "do 2 jul",
+   "event_id": 1028151416,
+   "correct_score": [
+    {
+     "score": "2-0",
+     "odds": 5.75
+    },
+    {
+     "score": "1-0",
+     "odds": 6.4
+    },
+    {
+     "score": "3-0",
+     "odds": 8.0
+    },
+    {
+     "score": "2-1",
+     "odds": 8.5
+    },
+    {
+     "score": "1-1",
+     "odds": 9.0
+    },
+    {
+     "score": "3-1",
+     "odds": 11.0
+    },
+    {
+     "score": "4-0",
+     "odds": 12.5
+    },
+    {
+     "score": "0-0",
+     "odds": 13.0
+    },
+    {
+     "score": "4-1",
+     "odds": 17.0
+    },
+    {
+     "score": "0-1",
+     "odds": 18.0
+    }
+   ],
+   "x12": {
+    "1": 1.34,
+    "X": 5.4,
+    "2": 11.0
+   }
+  },
+  {
+   "nr": 11,
+   "home": "Spanje",
+   "away": "Oostenrijk",
+   "date_nl": "2026-07-02",
+   "time_nl": "21:00",
+   "day_nl": "do 2 jul",
+   "event_id": 1028175698,
+   "correct_score": [
+    {
+     "score": "2-0",
+     "odds": 5.4
+    },
+    {
+     "score": "1-0",
+     "odds": 6.1
+    },
+    {
+     "score": "3-0",
+     "odds": 7.0
+    },
+    {
+     "score": "2-1",
+     "odds": 9.0
+    },
+    {
+     "score": "1-1",
+     "odds": 10.0
+    },
+    {
+     "score": "3-1",
+     "odds": 11.5
+    },
+    {
+     "score": "4-0",
+     "odds": 11.5
+    },
+    {
+     "score": "0-0",
+     "odds": 12.5
+    },
+    {
+     "score": "4-1",
+     "odds": 17.0
+    },
+    {
+     "score": "2-2",
+     "odds": 19.0
+    }
+   ],
+   "x12": {
+    "1": 1.28,
+    "X": 5.6,
+    "2": 14.0
+   }
+  },
+  {
+   "nr": 12,
+   "home": "Portugal",
+   "away": "Kroatië",
+   "date_nl": "2026-07-03",
+   "time_nl": "01:00",
+   "day_nl": "vr 3 jul",
+   "event_id": 1028174886,
+   "correct_score": [
+    {
+     "score": "1-0",
+     "odds": 6.1
+    },
+    {
+     "score": "1-1",
+     "odds": 6.1
+    },
+    {
+     "score": "2-0",
+     "odds": 8.0
+    },
+    {
+     "score": "0-0",
+     "odds": 8.5
+    },
+    {
+     "score": "2-1",
+     "odds": 8.5
+    },
+    {
+     "score": "0-1",
+     "odds": 10.0
+    },
+    {
+     "score": "1-2",
+     "odds": 13.0
+    },
+    {
+     "score": "3-0",
+     "odds": 14.0
+    },
+    {
+     "score": "2-2",
+     "odds": 15.0
+    },
+    {
+     "score": "3-1",
+     "odds": 15.0
+    }
+   ],
+   "x12": {
+    "1": 1.93,
+    "X": 3.35,
+    "2": 4.6
+   }
+  },
+  {
+   "nr": 13,
+   "home": "Zwitserland",
+   "away": "Algerije",
+   "date_nl": "2026-07-03",
+   "time_nl": "05:00",
+   "day_nl": "vr 3 jul",
+   "event_id": 1028175697,
+   "correct_score": [
+    {
+     "score": "1-0",
+     "odds": 6.75
+    },
+    {
+     "score": "1-1",
+     "odds": 6.75
+    },
+    {
+     "score": "2-0",
+     "odds": 8.0
+    },
+    {
+     "score": "2-1",
+     "odds": 8.0
+    },
+    {
+     "score": "0-0",
+     "odds": 10.5
+    },
+    {
+     "score": "0-1",
+     "odds": 11.5
+    },
+    {
+     "score": "1-2",
+     "odds": 12.5
+    },
+    {
+     "score": "3-1",
+     "odds": 12.5
+    },
+    {
+     "score": "2-2",
+     "odds": 13.0
+    },
+    {
+     "score": "3-0",
+     "odds": 13.0
+    }
+   ],
+   "x12": {
+    "1": 1.82,
+    "X": 3.85,
+    "2": 4.75
+   }
+  },
+  {
+   "nr": 14,
+   "home": "Australië",
+   "away": "Egypte",
+   "date_nl": "2026-07-03",
+   "time_nl": "20:00",
+   "day_nl": "vr 3 jul",
+   "event_id": 1028164518,
+   "correct_score": [
+    {
+     "score": "1-1",
+     "odds": 5.4
+    },
+    {
+     "score": "0-1",
+     "odds": 6.1
+    },
+    {
+     "score": "0-0",
+     "odds": 6.25
+    },
+    {
+     "score": "1-0",
+     "odds": 7.5
+    },
+    {
+     "score": "0-2",
+     "odds": 10.0
+    },
+    {
+     "score": "1-2",
+     "odds": 10.5
+    },
+    {
+     "score": "2-1",
+     "odds": 11.5
+    },
+    {
+     "score": "2-0",
+     "odds": 14.0
+    },
+    {
+     "score": "2-2",
+     "odds": 16.0
+    },
+    {
+     "score": "0-3",
+     "odds": 20.0
+    }
+   ],
+   "x12": {
+    "1": 3.35,
+    "X": 2.85,
+    "2": 2.55
+   }
+  },
+  {
+   "nr": 15,
+   "home": "Argentinië",
+   "away": "Kaapverdië",
+   "date_nl": "2026-07-04",
+   "time_nl": "00:00",
+   "day_nl": "za 4 jul",
+   "event_id": 1028163495,
+   "correct_score": [
+    {
+     "score": "2-0",
+     "odds": 5.2
+    },
+    {
+     "score": "3-0",
+     "odds": 5.75
+    },
+    {
+     "score": "1-0",
+     "odds": 6.5
+    },
+    {
+     "score": "4-0",
+     "odds": 8.5
+    },
+    {
+     "score": "2-1",
+     "odds": 10.5
+    },
+    {
+     "score": "3-1",
+     "odds": 11.0
+    },
+    {
+     "score": "1-1",
+     "odds": 14.0
+    },
+    {
+     "score": "5-0",
+     "odds": 15.0
+    },
+    {
+     "score": "0-0",
+     "odds": 16.0
+    },
+    {
+     "score": "4-1",
+     "odds": 16.0
+    }
+   ],
+   "x12": {
+    "1": 1.16,
+    "X": 8.5,
+    "2": 21.0
+   }
+  },
+  {
+   "nr": 16,
+   "home": "Colombia",
+   "away": "Ghana",
+   "date_nl": "2026-07-04",
+   "time_nl": "03:30",
+   "day_nl": "za 4 jul",
+   "event_id": 1028174858,
+   "correct_score": [
+    {
+     "score": "1-0",
+     "odds": 5.75
+    },
+    {
+     "score": "1-1",
+     "odds": 6.5
+    },
+    {
+     "score": "2-0",
+     "odds": 6.75
+    },
+    {
+     "score": "0-0",
+     "odds": 8.0
+    },
+    {
+     "score": "2-1",
+     "odds": 8.0
+    },
+    {
+     "score": "0-1",
+     "odds": 11.0
+    },
+    {
+     "score": "3-0",
+     "odds": 11.5
+    },
+    {
+     "score": "3-1",
+     "odds": 14.0
+    },
+    {
+     "score": "1-2",
+     "odds": 15.0
+    },
+    {
+     "score": "2-2",
+     "odds": 16.0
+    }
+   ],
+   "x12": {
+    "1": 1.75,
+    "X": 3.6,
+    "2": 5.8
+   }
+  }
+ ]
+}

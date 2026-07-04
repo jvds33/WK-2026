@@ -1,0 +1,58 @@
+[
+ {
+  "nr": 1,
+  "match": "Canada - Marokko",
+  "ja": 1.96,
+  "nee": 1.75,
+  "p_ja": 47
+ },
+ {
+  "nr": 2,
+  "match": "Paraguay - Frankrijk",
+  "ja": 2.43,
+  "nee": 1.5,
+  "p_ja": 38
+ },
+ {
+  "nr": 3,
+  "match": "Brazilië - Noorwegen",
+  "ja": 1.6,
+  "nee": 2.2,
+  "p_ja": 58
+ },
+ {
+  "nr": 4,
+  "match": "Mexico - Engeland",
+  "ja": 1.96,
+  "nee": 1.75,
+  "p_ja": 47
+ },
+ {
+  "nr": 5,
+  "match": "Portugal - Spanje",
+  "ja": 1.7,
+  "nee": 2.02,
+  "p_ja": 54
+ },
+ {
+  "nr": 6,
+  "match": "VS - België",
+  "ja": 1.54,
+  "nee": 2.32,
+  "p_ja": 60
+ },
+ {
+  "nr": 7,
+  "match": "Argentinië - Egypte",
+  "ja": 2.48,
+  "nee": 1.48,
+  "p_ja": 37
+ },
+ {
+  "nr": 8,
+  "match": "Zwitserland - Colombia",
+  "ja": 1.89,
+  "nee": 1.81,
+  "p_ja": 49
+ }
+]

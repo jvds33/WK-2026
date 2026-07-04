@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>⚽ WK 2026 — Laatste 16 (Scorito)</title>
+<style>
+:root{--bg:#eef1f4;--card:#ffffff;--card2:#f2f4f6;--line:#dde3e9;--tx:#1d2a36;--mut:#64707c;
+--or:#147b45;--or2:#0e6437;--ok:#147b45;--warn:#b45309;--draw:#7c3aed;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.45}
+.wrap{max-width:880px;margin:0 auto;padding:0 14px 80px}
+header{position:sticky;top:0;z-index:50;background:#147b45;border-bottom:3px solid #0e6437;padding:10px 0;margin-bottom:14px;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+header .wrap{padding:0 14px}
+h1{font-size:1.25rem;margin:0 0 8px;color:#fff}
+h1 small{color:#bfe3cf;font-weight:400;font-size:.8rem}
+nav{display:flex;flex-wrap:wrap;gap:6px}
+nav a{color:#fff;text-decoration:none;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);border-radius:14px;padding:2px 11px;font-size:.85rem}
+nav a:hover{background:rgba(255,255,255,.28);border-color:#fff}
+.banner{background:#fff;border:1px solid var(--line);border-left:5px solid var(--draw);border-radius:10px;padding:13px 16px;margin-bottom:14px;font-size:.92rem}
+.banner h2{margin:0 0 6px;font-size:1.05rem;color:var(--draw)}
+.banner b{color:var(--tx)}
+.banner .pill{display:inline-block;background:rgba(124,58,237,.10);color:var(--draw);border-radius:8px;padding:2px 8px;font-weight:700;font-size:.82rem;margin:2px 4px 2px 0}
+.strat{background:rgba(20,123,69,.07);border-left:5px solid var(--or);border-radius:0 10px 10px 0;padding:11px 15px;margin-bottom:14px;font-size:.9rem}
+.strat b{color:var(--or)}
+details.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 16px;font-size:.88rem;margin-bottom:14px}
+details.box summary{cursor:pointer;font-weight:600;color:var(--tx)}
+details.box table{width:100%;border-collapse:collapse;font-size:.85rem;margin-top:8px}
+details.box td,details.box th{padding:4px 6px;border-bottom:1px solid var(--line);text-align:left}
+details.box td.r,details.box th.r{text-align:right}
+.ts{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:22px;box-shadow:0 1px 3px rgba(16,42,67,.06)}
+.ts h2{margin:0 0 4px;font-size:1.1rem;color:var(--or)}
+.ts .sub{color:var(--mut);font-size:.85rem;margin-bottom:10px}
+.ts .picks{display:grid;grid-template-columns:1fr;gap:8px;margin-bottom:10px}
+@media(min-width:620px){.ts .picks{grid-template-columns:1fr 1fr}}
+.pick{border:1.5px solid var(--or);background:rgba(20,123,69,.07);border-radius:10px;padding:9px 12px}
+.pick .nm{font-weight:700}
+.pick .pos{display:inline-block;font-size:.7rem;font-weight:700;border-radius:6px;padding:1px 6px;margin-left:6px;vertical-align:middle}
+.pos-MID{background:#dbeafe;color:#1e40af}.pos-VER{background:#dcfce7;color:#166534}.pos-AAN{background:#fef3c7;color:#92400e}
+.pick .meta{color:var(--mut);font-size:.8rem;margin-top:2px}
+.pick .why{font-size:.83rem;margin-top:4px}
+.tstable td.val{font-weight:700;color:var(--or)}
+.goalsblock{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:11px 13px;margin-bottom:12px}
+.goalsblock .gh{font-weight:700;font-size:.92rem;margin-bottom:2px}
+.goalsblock .gh span{font-weight:400;color:var(--mut);font-size:.78rem}
+.goalsblock .gnote{color:var(--mut);font-size:.8rem;margin-bottom:9px}
+.goalrow{display:flex;align-items:center;gap:8px;font-size:.84rem;padding:3px 0}
+.goalrow .gm{flex:0 0 44%;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.goalrow .gbarwrap{flex:1;height:9px;background:#e5e9ee;border-radius:5px;overflow:hidden}
+.goalrow .gbar{display:block;height:100%;border-radius:5px}
+.goalrow .gval{flex:0 0 auto;color:var(--mut);font-size:.76rem;white-space:nowrap;width:74px;text-align:right}
+.goalrow.tier-hoog .gbar{background:#147b45}
+.goalrow.tier-hoog .gm{font-weight:700;color:var(--or2)}
+.goalrow.tier-gem .gbar{background:#b45309}
+.goalrow.tier-laag .gbar{background:#9aa6b2}
+.goalrow.tier-laag .gm{color:var(--mut)}
+.matches{display:flex;flex-direction:column;gap:12px}
+.kaart{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:0 1px 3px rgba(16,42,67,.06)}
+.kop{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.team{display:flex;align-items:center;gap:8px;font-weight:600;font-size:1.02rem;min-width:0}
+.team .vlag{font-size:1.5rem}
+.team .code{display:block;font-size:1.02rem}
+.team .vol{display:block;color:var(--mut);font-weight:400;font-size:.72rem;white-space:nowrap}
+.team.uit{flex-direction:row-reverse;text-align:right}
+.tijd{color:var(--mut);font-size:.82rem;text-align:center;white-space:nowrap}
+.badge{display:inline-block;font-size:.72rem;font-weight:700;border-radius:8px;padding:2px 8px;margin-top:2px}
+.badge-hoog{background:rgba(124,58,237,.13);color:var(--draw)}
+.badge-gemiddeld{background:#fef3c7;color:#92400e}
+.badge-laag{background:#e5e7eb;color:#4b5563}
+.scores{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px;align-items:center}
+.sbtn{background:var(--card2);border:1.5px solid var(--line);color:var(--tx);border-radius:10px;padding:7px 13px;font-size:1rem;font-weight:700;cursor:pointer;display:flex;flex-direction:column;align-items:center;min-width:64px}
+.sbtn small{font-weight:400;color:var(--mut);font-size:.72rem}
+.sbtn:hover{border-color:var(--or)}
+.sbtn.sel{border-color:var(--or);background:rgba(20,123,69,.10)}
+.sbtn.sel small{color:var(--or)}
+.sbtn.draw.sel{border-color:var(--draw);background:rgba(124,58,237,.10)}
+.sbtn .ster{font-size:.7rem;color:var(--or)}
+.sbtn.draw .ster{color:var(--draw)}
+.meer{background:none;border:none;color:var(--mut);cursor:pointer;font-size:.8rem;text-decoration:underline}
+.eigen{display:flex;gap:6px;align-items:center}
+.eigen input{width:64px;background:var(--card2);border:1.5px solid var(--line);color:var(--tx);border-radius:10px;padding:8px;font-size:.95rem;text-align:center}
+.toto{color:var(--mut);font-size:.84rem;margin:4px 0 0;background:var(--card2);border-radius:8px;padding:5px 10px;display:inline-block}
+.toto b{color:var(--tx)}
+.toto .w{color:var(--or);font-weight:700}
+.toto .wd{color:var(--draw);font-weight:700}
+.analyse{margin-top:10px;font-size:.9rem}
+.analyse .lead{font-weight:600}
+.btts{border-radius:10px;padding:8px 12px;margin-top:9px;font-size:.86rem;border:1px solid var(--line)}
+.btts .bl{font-weight:700;font-size:.76rem;letter-spacing:.3px;display:block;color:var(--tx)}
+.btts .bv{display:block;margin:2px 0 1px}
+.btts .bt{display:block;color:var(--mut);font-size:.83rem}
+.btts .bf{margin:6px 0 0;padding-left:16px;color:var(--tx);font-size:.8rem}
+.btts .bf li{margin-bottom:2px}
+.btts-ja{background:rgba(20,123,69,.08);border-left:3px solid var(--or)}
+.btts-ja .bv b{color:var(--or)}
+.btts-nee{background:#f3f4f6;border-left:3px solid #9aa6b2}
+.btts-nee .bv b{color:#4b5563}
+.btts-twijfel{background:#fef8ec;border-left:3px solid var(--warn)}
+.btts-twijfel .bv b{color:var(--warn)}
+.vi{border-left:3px solid var(--or);background:rgba(20,123,69,.07);border-radius:0 10px 10px 0;padding:9px 12px;margin-top:11px;font-size:.88rem}
+.vi.visplit{border-left-color:var(--draw);background:rgba(124,58,237,.07)}
+.vi .lbl{color:var(--or);font-weight:700;font-size:.74rem;letter-spacing:.4px;display:block}
+.vi.visplit .lbl{color:var(--draw)}
+.vi .vpick{font-weight:700;display:block;margin:3px 0 2px}
+.vi .vsc{font-weight:400;color:var(--mut)}
+.vi .vtxt{display:block;color:var(--tx)}
+.bless{color:var(--warn);font-size:.83rem;margin-top:6px}
+.tscand{margin-top:8px;font-size:.84rem;border-top:1px dashed var(--line);padding-top:7px}
+.tscand .lbl{color:var(--or);font-weight:700;font-size:.74rem;letter-spacing:.3px}
+.tscand ul{margin:4px 0 0;padding-left:18px}
+.tscand li{margin-bottom:3px}
+.tscand .p{display:inline-block;font-size:.66rem;font-weight:700;border-radius:5px;padding:0 5px;margin-right:4px}
+footer{color:var(--mut);font-size:.78rem;margin-top:40px;border-top:1px solid var(--line);padding-top:12px}
+.reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:4px 10px;cursor:pointer;font-size:.78rem}
+.reset:hover{border-color:var(--warn);color:var(--warn)}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>⚽ WK 2026 · Laatste 16 <small>· odds: Unibet · gebouwd 04-07-2026 12:36</small></h1>
+<nav id="nav"></nav>
+</div></header>
+<div class="wrap">
+
+<div class="banner">
+<h2>⏱️ Let op: je voorspelt de stand ná 120 minuten (incl. verlenging)</h2>
+In de knock-out telt de stand na <b>120 minuten (reguliere tijd + verlenging)</b> — <b>penalty's tellen NIET mee</b>.
+Een <b>gelijkspel telt dus alléén</b> als het ook ná de verlenging nog gelijk staat (dan komen penalty's, die niet meetellen).
+"Gelijk na 90 min" wordt vaak in de verlenging alsnog beslist — dus <b>voorspel in de regel een winnaar</b>. Máár: een gelijkspel ná 120 min gebeurt écht (vorige ronde ook), dus bij de krapste toss-ups is een <b>1-1 een legitieme keuze</b>.
+<div style="margin-top:8px">
+<span class="pill">120 min telt · penalty's niet</span>
+<span class="pill">gelijkspel kan — ~1 op 5 duels</span>
+</div>
+De klikbare scores komen uit de Unibet correct-score-markt (90 min), als referentie voor hoe het duel eróp kan staan. Volg voor je inzending de <b>Advies (120 min)</b>-regel per wedstrijd.
+</div>
+
+<div class="strat">
+<b>Jouw strategie deze ronde (lage variantie):</b> bij de <b>3 duidelijke favorieten</b> (Frankrijk, Argentinië, Marokko) voorspel je gewoon hun zege — die worden meestal binnen 90 min beslist. Bij de <b>5 toss-ups</b> (BRA–NOR, MEX–ENG, POR–ESP, VS–BEL, ZWI–COL) staat het vaak gelijk na 90, maar omdat <b>120 min telt</b> wint de licht-favoriet daarna vaak alsnog in de verlenging — voorspel dus meestal de <b>favoriet die doorgaat</b> (krappe zege). Maar een gelijkspel ná 120 min (penalty's) kan écht, dus bij een echte 50/50 (Mexico–Engeland, VS–België) is een 1-1 een prima keuze. Per wedstrijd staat er nu ook <b>Beide teams scoren</b> (BTTS) bij. Bij topscorers: kies uit de <b>doelpuntrijke duels</b> en op de grote favorieten.
+</div>
+
+<div class="ts" id="topscorers"></div>
+
+<details class="box" id="drawbox"></details>
+
+<div class="vi" style="margin:0 0 14px"><span class="lbl">🎙️ VI · RONDJE WK — EINDVOORSPELLING</span><span class="vtxt">VI-eindvoorspelling: wereldkampioen Frankrijk, in een finale tegen Argentinië. Topscorer: Messi of Haaland.</span></div>
+<h2 style="font-size:1.15rem;margin:6px 0 10px">📋 De 8 wedstrijden <small style="font-weight:400;color:var(--mut);font-size:.8rem">· 🎙️ = VI-podcast (weegt het zwaarst) · paars = Suley &amp; Bas oneens</small></h2>
+<div class="matches" id="app"></div>
+
+<footer>
+Odds: Unibet (Kambi), opgehaald 2026-07-04T12:11:09+02:00 — klikbare scores = 90-min correct-score-markt (referentie); voorspelling telt na 120 min.<br>
+Analyse per wedstrijd: bookmaker-odds + actuele research (vorm, blessures, set-piece-/penaltynemers, 4 juli 2026).<br>
+Topscorer-regel Scorito: verdediger <b>4×</b> · middenvelder <b>2×</b> · aanvaller <b>1×</b> punten per doelpunt.<br>
+<button class="reset" onclick="if(confirm('Alle keuzes terugzetten naar bookie-favoriet?')){localStorage.removeItem('wk26r16sel');location.reload()}">↺ reset alle keuzes</button>
+</footer>
+</div>
+<script>
+const D = {"matches": [{"nr": 1, "home": "Canada", "away": "Marokko", "date_nl": "2026-07-04", "time_nl": "19:00", "day_nl": "za 4 jul", "event_id": 1028199239, "correct_score": [{"score": "0-1", "odds": 5.8}, {"score": "1-1", "odds": 6.1}, {"score": "0-2", "odds": 7.0}, {"score": "1-2", "odds": 8.0}, {"score": "0-0", "odds": 8.5}, {"score": "1-0", "odds": 11.0}, {"score": "0-3", "odds": 12.0}, {"score": "1-3", "odds": 13.0}, {"score": "2-1", "odds": 14.0}, {"score": "2-2", "odds": 14.0}], "x12": {"1": 5.6, "X": 3.45, "2": 1.79}}, {"nr": 2, "home": "Paraguay", "away": "Frankrijk", "date_nl": "2026-07-04", "time_nl": "23:00", "day_nl": "za 4 jul", "event_id": 1028210884, "correct_score": [{"score": "0-2", "odds": 5.0}, {"score": "0-3", "odds": 6.0}, {"score": "0-1", "odds": 6.5}, {"score": "0-4", "odds": 8.5}, {"score": "1-2", "odds": 9.5}, {"score": "1-3", "odds": 11.0}, {"score": "1-1", "odds": 12.0}, {"score": "0-0", "odds": 15.0}, {"score": "0-5", "odds": 15.0}, {"score": "1-4", "odds": 15.0}], "x12": {"1": 19.0, "X": 8.0, "2": 1.18}}, {"nr": 3, "home": "Brazilië", "away": "Noorwegen", "date_nl": "2026-07-05", "time_nl": "22:00", "day_nl": "zo 5 jul", "event_id": 1028208689, "correct_score": [{"score": "1-1", "odds": 6.75}, {"score": "2-1", "odds": 8.0}, {"score": "1-0", "odds": 8.5}, {"score": "2-0", "odds": 8.5}, {"score": "2-2", "odds": 11.0}, {"score": "1-2", "odds": 12.0}, {"score": "3-1", "odds": 12.0}, {"score": "0-1", "odds": 12.5}, {"score": "0-0", "odds": 13.0}, {"score": "3-0", "odds": 13.0}], "x12": {"1": 1.85, "X": 3.8, "2": 4.5}}, {"nr": 4, "home": "Mexico", "away": "Engeland", "date_nl": "2026-07-06", "time_nl": "02:00", "day_nl": "ma 6 jul", "event_id": 1028221801, "correct_score": [{"score": "1-1", "odds": 5.75}, {"score": "0-1", "odds": 6.4}, {"score": "0-0", "odds": 7.5}, {"score": "1-0", "odds": 7.5}, {"score": "1-2", "odds": 9.0}, {"score": "0-2", "odds": 10.0}, {"score": "2-1", "odds": 10.5}, {"score": "2-0", "odds": 12.5}, {"score": "2-2", "odds": 14.0}, {"score": "0-3", "odds": 18.0}], "x12": {"1": 3.2, "X": 3.2, "2": 2.48}}, {"nr": 5, "home": "Portugal", "away": "Spanje", "date_nl": "2026-07-06", "time_nl": "21:00", "day_nl": "ma 6 jul", "event_id": 1028242592, "correct_score": [{"score": "1-1", "odds": 6.4}, {"score": "0-1", "odds": 7.5}, {"score": "1-2", "odds": 7.5}, {"score": "0-2", "odds": 8.5}, {"score": "0-0", "odds": 10.5}, {"score": "1-0", "odds": 11.0}, {"score": "2-1", "odds": 11.5}, {"score": "2-2", "odds": 11.5}, {"score": "1-3", "odds": 12.5}, {"score": "0-3", "odds": 14.0}], "x12": {"1": 4.25, "X": 3.55, "2": 1.96}}, {"nr": 6, "home": "VS", "away": "België", "date_nl": "2026-07-07", "time_nl": "02:00", "day_nl": "di 7 jul", "event_id": 1028225515, "correct_score": [{"score": "1-1", "odds": 6.0}, {"score": "1-2", "odds": 9.0}, {"score": "2-1", "odds": 9.0}, {"score": "0-1", "odds": 9.5}, {"score": "1-0", "odds": 10.0}, {"score": "2-2", "odds": 10.0}, {"score": "0-0", "odds": 11.5}, {"score": "0-2", "odds": 12.0}, {"score": "2-0", "odds": 12.5}, {"score": "1-3", "odds": 16.0}], "x12": {"1": 2.88, "X": 3.3, "2": 2.65}}, {"nr": 7, "home": "Argentinië", "away": "Egypte", "date_nl": "2026-07-07", "time_nl": "18:00", "day_nl": "di 7 jul", "event_id": 1028253764, "correct_score": [{"score": "1-0", "odds": 5.3}, {"score": "2-0", "odds": 5.3}, {"score": "3-0", "odds": 8.0}, {"score": "1-1", "odds": 8.5}, {"score": "2-1", "odds": 8.5}, {"score": "0-0", "odds": 9.5}, {"score": "3-1", "odds": 12.5}, {"score": "4-0", "odds": 14.0}, {"score": "0-1", "odds": 15.0}, {"score": "1-2", "odds": 21.0}], "x12": {"1": 1.4, "X": 4.7, "2": 10.0}}, {"nr": 8, "home": "Zwitserland", "away": "Colombia", "date_nl": "2026-07-07", "time_nl": "22:00", "day_nl": "di 7 jul", "event_id": 1028254707, "correct_score": [{"score": "1-1", "odds": 5.6}, {"score": "0-1", "odds": 6.75}, {"score": "0-0", "odds": 8.0}, {"score": "1-0", "odds": 9.0}, {"score": "1-2", "odds": 9.0}, {"score": "0-2", "odds": 9.5}, {"score": "2-1", "odds": 11.5}, {"score": "2-2", "odds": 14.0}, {"score": "2-0", "odds": 15.0}, {"score": "1-3", "odds": 17.0}], "x12": {"1": 3.7, "X": 3.05, "2": 2.28}}], "previews": {"1": {"favoriet": "Marokko", "uitslag": "0-1 (Marokko)", "gelijk": "hoog", "gelijk_txt": "Kan lang dicht blijven (Canada verdedigt gedisciplineerd), maar Marokko heeft de betere spelers — bij 1-1 na 90 is Marokko favoriet in de verlenging. Voorspel Marokko-zege, geen gelijkspel.", "analyse": "Marokko schakelde Nederland op penalty's uit en heeft de betere individuele klasse (Hakimi, Brahim Díaz, Saibari), maar creëerde weinig grote kansen. Canada won voor het eerst ooit een knock-out (1-0 vs Zuid-Afrika) op organisatie en counters via David; Davies is terug van blessure. Marokko domineert balbezit, maar Canada's lage blok maakt een vroege doorbraak lastig. Sleutelduel: Hakimi aanvallend tegen Canada's linkerflank. Een krappe 1-1 of 0-1 ligt voor de hand.", "bless": "Canada: Koné uit (enkel); Davies terug van blessure, basisplaats twijfel. Marokko: geen bekend.", "ts": [["Achraf Hakimi", "VER", "penalty- én vaste cornernemer — verdediger (4×), hoogste value-pick van de ronde"], ["Ismael Saibari", "MID", "in vorm (al meerdere goals), korte odds (2.6) — middenvelder 2×"], ["Brahim Díaz", "MID", "creatief, eerste penaltyoptie — 2×"]], "advies_score": "0-1", "btts": {"ja": 1.96, "nee": 1.75, "p": 47, "p_eigen": 48, "verdict": "twijfel", "tekst": "Marokko scoort vrijwel zeker (7 goals dit WK, sterke aanval) én houdt zelf vaak de nul (2 tegen in 4 duels, historisch ~63% clean sheets). De vraag is of Canada's wisselvallige aanval — maar één goal (in blessuretijd) tegen Zuid-Afrika — door de Marokkaanse muur komt. Leunt richting 'maar één ploeg scoort'.", "factoren": ["Marokko 2 goals tegen in 4 duels, ~63% clean sheets", "Canada's aanval inconsistent (1 goal vs ZAF)", "Marokko scoorde in elk knock-out-scenario"]}}, "2": {"favoriet": "Frankrijk (extreem)", "uitslag": "0-2 (Frankrijk)", "gelijk": "laag", "gelijk_txt": "Klasseverschil te groot; binnen 90 min beslist. Geen verlenging verwacht.", "analyse": "Frankrijk is extreme favoriet (1.18) en klopte Zweden met 3-0; Mbappé jaagt in bloedvorm op Messi's WK-record. Paraguay stuntte tegen Duitsland op penalty's maar met een uiterst defensieve, reactieve opzet en mist mogelijk kopman-verdediger Alderete. Deschamps kan roteren maar houdt Mbappé voorin. Frankrijk breekt het lage blok vermoedelijk binnen 90 min; het risico is eerder de marge dan de uitkomst.", "bless": "Paraguay: Alderete (knie) twijfel/waarschijnlijk uit. Frankrijk: fit, mogelijk vrijwillige rotatie.", "ts": [["Kylian Mbappé", "AAN", "topvorm + penaltynemer op de grootste favoriet — hoogste floor (1×)"], ["Dayot Upamecano", "VER", "kopsterk bij de vele Franse corners tegen zwak Paraguay — 4×, spread-optie"], ["William Saliba", "VER", "kopdreiging op set-pieces — 4×-gok bij dominantie"], ["Michael Olise", "MID", "cornernemer + scorend — 2×"]], "advies_score": "0-2", "btts": {"ja": 2.43, "nee": 1.5, "p": 38, "p_eigen": 34, "verdict": "nee", "tekst": "Frankrijk scoort gegarandeerd (3+ goals in élk WK-duel, 12 totaal) en hield clean sheet tegen Zweden. Paraguay is offensief bot: niet meer dan 1 goal in de laatste 7 WK-duels, en scoorde tegen Duitsland pas via de penalty's. BTTS onwaarschijnlijk — reken op 0-1/0-2.", "factoren": ["Frankrijk 3+ goals in élk WK-duel", "Paraguay ≤1 goal in laatste 7 WK-duels", "Frankrijk-defensie sterk (clean sheet vs Zweden)"]}}, "3": {"favoriet": "Brazilië (krap)", "uitslag": "2-1 (Brazilië, mogelijk na verlenging)", "gelijk": "gemiddeld/hoog", "gelijk_txt": "Kans op gelijk na 90 is groot (Brazilië mist Raphinha/Paquetá, Haaland gevaarlijk) — maar omdat 120 min telt, is Brazilië daarna favoriet in de verlenging. Voorspel een krappe Braziliaanse zege.", "analyse": "Brazilië is favoriet (1.85) op diepte, maar aanvallend verzwakt: Raphinha (vaste penalty-/set-piecenemer) én Paquetá zijn geblesseerd, dus creatie rust op Vinícius en Bruno Guimarães. Noorwegen kwam met een late Haaland-goal langs Ivoorkust; Haaland maakte 50% van hun WK-goals en is bij elke omschakeling levensgevaarlijk. Balbezit-Brazilië tegen een compact Noorwegen dat op de counter en Haaland loert. Zonder Raphinha's productie is een krappe of gelijke 90 min realistischer dan een ruime zege.", "bless": "Brazilië: Raphinha én Paquetá uit (penalty's → Igor Thiago, set-pieces → Bruno Guimarães). Noorwegen: geen bekend.", "ts": [["Erling Haaland", "AAN", "penaltynemer, 50% van Noorwegens goals, dodelijk in vorm — hoogste scoringskans (1×)"], ["Bruno Guimarães", "MID", "neemt nu set-pieces/corners over zonder Raphinha, kopkracht — 2×, gestegen value"], ["Vinícius Júnior", "AAN", "grootste dreiging + nu eerste cornernemer Brazilië (1×)"]], "advies_score": "2-1", "btts": {"ja": 1.6, "nee": 2.2, "p": 58, "p_eigen": 55, "verdict": "twijfel (leunt ja)", "tekst": "Noorwegen scoort bijna zeker via Haaland (5 goals = 50% van hun totaal, trefzeker in elk knock-out-duel). Maar Brazilië heeft een van de beste defensies van het toernooi (2 tegen, 2 clean sheets) — Noorwegen kan tegen dat blok droogstaan. Brazilië scoort meestal wel, al mist het Raphinha én Paquetá. Iets minder waarschijnlijk dan de 58% van de bookie.", "factoren": ["Haaland 5 goals, scoort in elk KO-duel", "Brazilië 2 tegen + 2 clean sheets (top-defensie)", "Brazilië mist Raphinha/Paquetá in aanval"]}}, "4": {"favoriet": "Engeland (licht)", "uitslag": "0-1 (Engeland) — de krapste, coinflip", "gelijk": "hoog", "gelijk_txt": "Vaak gelijk na 90 (Azteca-thuisvoordeel + hoogte drukken Engeland). Engeland is nominaal favoriet en licht favoriet in een verlenging, maar dit is het meest 50/50-duel — Mexico kan het thuis nog nemen.", "analyse": "Engeland is nominaal licht favoriet en defensief solide, maar saai en met blessurezorgen (Reece James, Quansah twijfel; Rice fit verwacht). Mexico speelt in een Azteca waar het nog nooit een WK-duel verloor, op ~2.200m hoogte die Engelse spelers zwaarder raakt. Engels gecontroleerd balbezit tegen een energiek, door publiek gedragen Mexico dat op set-pieces (Montes) en omschakeling loert. Kane blijft het grootste wapen, maar het hoogte- en thuisvoordeel drukt Engelands overwicht — een krappe 1-1 is het meest waarschijnlijke 90-minutenbeeld.", "bless": "Engeland: Reece James (hamstring) + Quansah (enkel) grote twijfel; Rice fit verwacht. Mexico: geen bekend.", "ts": [["Declan Rice", "MID", "vaste cornernemer + scorend op set-pieces — 2×, mits fit hoge value"], ["César Montes", "VER", "kopsterke verdediger, dreiging bij corners op de Azteca — 4×"], ["Harry Kane", "AAN", "penaltynemer, beste afmaker — hoogste kans (1×)"], ["Jude Bellingham", "MID", "opduikende middenvelder met scorend instinct — 2×"]], "advies_score": "0-1", "btts": {"ja": 1.96, "nee": 1.75, "p": 47, "p_eigen": 45, "verdict": "twijfel", "tekst": "Kane scoort bijna zeker (11 WK-goals, brace vs DR Congo) en Engeland gaf zelf 3 goals weg in 4 duels. Maar Mexico hield 4 clean sheets op rij (0 tegen dit WK!) op de Azteca — de grote vraag is of Mexico zélf scoort én of Engeland door die muur komt. Echt een dubbeltje.", "factoren": ["Mexico 0 goals tegen — 4 clean sheets op rij", "Kane in bloedvorm (11 WK-goals)", "Engeland gaf wél 3 tegen; rechtsback-crisis"]}}, "5": {"favoriet": "Spanje", "uitslag": "0-1 (Spanje, mogelijk na verlenging)", "gelijk": "gemiddeld/hoog", "gelijk_txt": "Twee controle-ploegen, low-scoring, vaak gelijk na 90 — maar Spanje (ongeslagen, 0 tegen) is de sterkere en favoriet in de verlenging. Voorspel een krappe Spaanse zege.", "analyse": "Spanje is ongeslagen en kreeg nog geen goal tegen (3-0 vs Oostenrijk: Oyarzabal 2×, Porro kopte). Portugal scraapte langs Kroatië (Ronaldo-penalty + Gonçalo Ramos-kopbal in de 94e) en is nog niet op stoom; João Félix frustreert, Ronaldo lui in de spits. De wedstrijd draait om het middenveld: Rodri/Pedri vs Vitinha/João Neves — twee ploegen die controle zoeken, dus weinig omschakelingen. Een cagey 1-0 Spanje of 1-1 is het meest markt-consistente 90-minutenbeeld.", "bless": "Beiden vrijwel fit, geen schorsingen. Portugal: Rúben Dias één geel van QF-schorsing. Merino bij Spanje bankzitter (rotatie).", "ts": [["Pedro Porro", "VER", "kopte al vs Oostenrijk, cornerdreiging — verdediger 4×"], ["Pau Cubarsí", "VER", "aerial doelwit bij de vele Spaanse corners — 4×"], ["Bruno Fernandes", "MID", "penalty's + alle set-piece-delivery Portugal — 2×"], ["Dani Olmo", "MID", "centrale doelpuntendreiging Spanje — 2×"]], "advies_score": "0-1", "btts": {"ja": 1.7, "nee": 2.02, "p": 54, "p_eigen": 50, "verdict": "twijfel", "tekst": "Beide ploegen hebben juist een sterke defensie: Portugal gaf in de groep maar 1 goal weg, Spanje kreeg dit toernooi 0 goals tegen. Beide kunnen wél scoren (Ronaldo 4 + Ramos; Yamal in vorm), maar in een geladen KO-topper tussen twee solide defensies is een krappe, tactische pot waarschijnlijker dan een doelpuntenfestijn. Iets onder de 54% van de bookie.", "factoren": ["Spanje 0 tegen dit WK; Portugal 1 in de groep", "Beide aanvallen wél productief (Ronaldo/Ramos, Yamal)", "Hoge inzet → eerder gesloten dan open"]}}, "6": {"favoriet": "Coinflip (VS licht thuis)", "uitslag": "1-2 (België) — echte coinflip", "gelijk": "hoog", "gelijk_txt": "Pick-'em; vaak gelijk na 90. Lichte voorkeur België op klasse (Courtois, De Bruyne) én omdat VS topscorer Balogun mist (geschorst) — maar VS-thuisvoordeel maakt het 50/50.", "analyse": "Puur een toss-up. De grootste factor: VS mist topscorer Balogun (rode kaart in R32, geschorst) — Pepi vervangt hem. België klopte Senegal in een late comeback (Tielemans-penalty) maar leunt op een halffitte Lukaku (~60%) en De Bruyne die geen 90 min haalt. Set-piece-goals zijn de waarschijnlijkste 'verrassingsscorer'-route: De Bruyne-voorzetten op de Belgische verdedigers, of VS via Tillman/Robinson. Een krappe 1-1 of 1-0 (beide kanten) is het basisscenario.", "bless": "VS: Balogun GESCHORST (rood). België: De Bruyne + Lukaku starten maar niet 90-min-fit.", "ts": [["Kevin De Bruyne", "MID", "penalty's, vrije trappen én corners (set-piecemonopolie) — 2×, maar wordt gewisseld"], ["Sergiño Dest", "VER", "aanvallende RB die in de zestien opduikt — 4×"], ["Charles De Ketelaere", "MID", "alternatief nr. 9/opkomende middenvelder — 2×"]], "advies_score": "1-2", "btts": {"ja": 1.54, "nee": 2.32, "p": 60, "p_eigen": 62, "verdict": "ja", "tekst": "De sterkste BTTS-ja van de ronde. België lekt achterin (1 clean sheet, 2 tegen vs Senegal ná een 0-2-achterstand) en scoort zelf altijd (Tielemans-brace, Lukaku, De Bruyne/Doku). De VS mist geschorste topscorer Balogun, maar vervanger Pepi is een goalgetter (16 Eredivisie-goals) en de VS speelt thuis. Reken op goals aan beide kanten.", "factoren": ["België 1 clean sheet, 2 tegen vs Senegal — lek achterin", "België scoort consistent (Tielemans, Lukaku)", "VS mist Balogun, maar Pepi is goalgetter + thuisvoordeel"]}}, "7": {"favoriet": "Argentinië (zwaar)", "uitslag": "1-0 (Argentinië)", "gelijk": "gemiddeld", "gelijk_txt": "Argentinië zwaar favoriet; worstelde wel tegen een laag blok, maar breekt Egypte normaal binnen 90 min via Messi/set-pieces. Geen gelijkspel voorspellen.", "analyse": "Argentinië overleefde een schrik tegen Kaapverdië (3-2 nv) en oogde defensief kwetsbaar; hun cleanste route langs een laag blok waren set-pieces (Lisandro Martínez + een Romero-kopbal uit een corner). Egypte won voor het eerst ooit een knock-out (via strafschoppen vs Australië) maar leunt zwaar op Salah, die met een hamstringblessure speelt en niet fit oogde. Verwacht Egypte diep, Argentinië geduldig via Messi en dode spelmomenten. Een 1-0 is het logische beeld, met gelijk-na-90 niet onrealistisch.", "bless": "Egypte: Salah hamstring (speelt maar niet fit), Abdelmonem twijfel, extra vermoeidheid na verlenging. Argentinië: fit, Messi basis.", "ts": [["Lionel Messi", "AAN", "penalty-/vrijetrap-/cornernemer, topscorer toernooi — hoogste zekerheid (1×)"], ["Cristian Romero", "VER", "kopte de R32-winnaar uit een corner; met Messi-corners reële kopkans — 4×"], ["Nicolás Otamendi", "VER", "aerial dreiging bij set-pieces — 4×"]], "advies_score": "1-0", "btts": {"ja": 2.48, "nee": 1.48, "p": 37, "p_eigen": 42, "verdict": "twijfel (leunt nee)", "tekst": "Argentinië is defensief slordig (2 tegen vs Kaapverdië, geen clean sheet in R32), dus Egypte kán scoren. Maar Egypte is tandeloos: mondjesmaat goals, een counterploeg die zwaar leunt op een half-fitte Salah (hamstring). Tegen hun sterkste tegenstander is een Egyptische treffer allesbehalve zeker — 'Nee' blijft favoriet, al houdt Argentinië's eigen slordigheid het levend.", "factoren": ["Argentinië 2 tegen vs Kaapverdië, geen clean sheet R32", "Egypte tandeloos + Salah niet fit (hamstring)", "Messi 7 goals — Argentinië scoort vrijwel zeker"]}}, "8": {"favoriet": "Colombia (krap)", "uitslag": "0-1 (Colombia, mogelijk na verlenging)", "gelijk": "hoog", "gelijk_txt": "Low-event duel, vaak gelijk na 90 — Colombia is licht favoriet en trekt het in de verlenging vaker naar zich toe. Voorspel een krappe Colombiaanse zege.", "analyse": "Beide ploegen zijn defensief georganiseerd en wonnen hun R32 met krappe cijfers. Colombia is licht favoriet met James Rodríguez (penalty's/vrije trappen) en Luis Díaz, plus Muñoz die vanaf rechtsback opduikt. Zwitserland is de 'rekenmachine' van Yakin: compact, met Embolo/Ndoye als dreiging en Xhaka op standaardsituaties. Weinig kansen verwacht; beslist door één set-piece of moment van klasse. Under 2.5 en een 1-1/1-0 zijn allemaal plausibel — gelijk na 90 min is zeer levensvatbaar.", "bless": "Colombia: Arias + Ríos één geel van QF-schorsing (spelen wel). Zwitserland: Widmer (dij) twijfel. Geen schorsingen.", "ts": [["Daniel Muñoz", "VER", "scorende rechtsback die vaak voorin opduikt (VI-tip) — 4×, hoogste defender-value"], ["James Rodríguez", "MID", "aanvoerder, penalty- én vrijetrapnemer — 2×"], ["Granit Xhaka", "MID", "eerste penaltynemer + vrije trappen Zwitserland — 2×"]], "advies_score": "0-1", "btts": {"ja": 1.89, "nee": 1.81, "p": 49, "p_eigen": 40, "verdict": "nee", "tekst": "Twee low-scoring, defensief sterke ploegen — beide hielden in R32 de nul (Zwitserland 2-0, Colombia 1-0). Colombia schiet veel maar werkt slecht af (0-0 vs Portugal ondanks 24 pogingen) en James Rodríguez is halffit en wordt steevast vroeg gewisseld. Meest waarschijnlijk is een krappe, gesloten pot waarin minstens één ploeg de nul houdt — BTTS 'Nee' is favoriet, ónder de 49% van de bookie.", "factoren": ["Beide clean sheet in R32", "Colombia zwakke afwerking (0-0 vs Portugal, 24 schoten)", "James Rodríguez halffit, vroeg gewisseld"]}}}, "draws": {"geaggregeerd_pct": 40, "per_toernooi": [["WK 2014 · 8e finales", 5, 8, 63], ["WK 2018 · 8e finales", 3, 8, 38], ["WK 2022 · 8e finales", 2, 8, 25]], "kern": "~40% van de eerste knock-outduels staat gelijk na 90 min. Omdat 120 MIN telt, wordt daarvan ongeveer de helft alsnog in de verlenging beslist — maar de andere helft blijft gelijk en gaat op penalty's (die 120-min-stand telt als gelijkspel). Écht gelijk ná 120 min gebeurt zo bij grofweg 1 op de 5 duels. Dus: meestal wint de betere ploeg alsnog, maar een gelijkspel is een reële uitkomst — het gebeurde vorige ronde ook.", "strategie": "Voorspel bij de toss-ups (BRA–NOR, MEX–ENG, POR–ESP, VS–BEL, ZWI–COL) meestal de LICHT-FAVORIET die na de verlenging doorgaat. Maar let op: een gelijkspel ná 120 min (dan penalty's) gebeurt écht — grofweg 1 op de 5 duels, en vorige ronde ook. Bij de krapste 50/50's (Mexico–Engeland, VS–België) is een 1-1 dus een legitieme keuze als je bewust op een strafschoppenserie mikt. Bij de 3 mismatches (Frankrijk, Argentinië, Marokko): gewoon de favoriet, binnen 90 min beslist.", "bronnen": ["https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_knockout_stage", "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_knockout_stage", "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_knockout_stage"]}, "topscorers": {"advies": ["Achraf Hakimi", "Kylian Mbappé", "Lionel Messi", "Ismael Saibari"], "advies_txt": "Geverifieerd tegen Scorito's eigen posities (verdediger 4× / middenvelder 2× / aanvaller 1×). Deze ronde zijn er maar 3 duidelijke favorieten — Frankrijk (1.18), Argentinië (1.4) en Marokko (1.79); de andere 5 duels zijn toss-ups waar de bookie zelfs een gelijkspel favoriet maakt. Kies je scorers dus uit die 3 lopende duels. Hakimi (VERDEDIGER 4×, pen + corners) is de topwaarde; Mbappé en Messi zijn bijna-zekerheidjes (1×) op de grootste favorieten; Saibari (MID 2×) is in vorm met korte odds. Let op: Hakimi + Saibari zitten allebei op Marokko–Canada = concentratie. Liever spreiden? Ruil Saibari voor een 4×-Fransman (Upamecano/Saliba) of de VI-tip Muñoz (Colombia, scorende rechtsback). Kies bij voorkeur uit DOELPUNTRIJKE duels (zie het blok hieronder) — daar valt meer te scoren, en in tight duels die naar de verlenging gaan krijgt je speler 30 min extra kans. Vinícius stond eerder te hoog door een naam-verwarring: hij is AANVALLER (1×) op een toss-up — geen veilige pick.", "ranking": [["Achraf Hakimi", "VER", "Canada - Marokko", 4.6, 87.0, "Aanvallende RB + pen/cornernemer op favoriet Marokko — 4×, hoogste value van de ronde."], ["Ismael Saibari", "MID", "Canada - Marokko", 2.6, 76.9, "In vorm, korte odds — middenvelder 2× op favoriet Marokko. (zelfde match als Hakimi)"], ["Sergiño Dest", "VER", "VS - België", 5.3, 75.5, "Aanvallende RB (4×), maar VS–België is een coinflip → hogere variantie."], ["Kylian Mbappé", "AAN", "Paraguay - Frankrijk", 1.48, 67.6, "Bijna-lock op de grootste favoriet (FRA 1.18), penaltynemer — hoogste floor."], ["Daniel Muñoz", "VER", "Zwitserland - Colombia", 6.5, 61.5, "VI-tip: scorende rechtsback (4×), maar Colombia-match is low-scoring toss-up."], ["Lionel Messi", "AAN", "Argentinië - Egypte", 1.68, 59.5, "Bijna-lock op favoriet Argentinië (1.4), pen/set-pieces — hoge zekerheid (1×)."], ["Brahim Díaz", "MID", "Canada - Marokko", 3.4, 58.8, "Derde Marokko-optie, creatief + penaltyoptie — 2×."], ["Kevin De Bruyne", "MID", "VS - België", 3.7, 54.1, "Set-piecemonopolie (2×), maar coinflip-match én wordt gewisseld (fitheid)."], ["Pedro Porro", "VER", "Portugal - Spanje", 7.5, 53.3, "Kopte al vs Oostenrijk (4×), maar POR–ESP is een 1-1-toss-up."], ["Maxim De Cuyper", "VER", "VS - België", 7.5, 53.3, "Belgische set-piece-verdediger (4×) — coinflip-match."], ["Dani Olmo", "MID", "Portugal - Spanje", 3.8, 52.6, "Centrale dreiging Spanje (2×), maar tight duel."], ["Charles De Ketelaere", "MID", "VS - België", 3.8, 52.6, "Opkomende middenvelder (2×) — coinflip."], ["William Saliba", "VER", "Paraguay - Frankrijk", 8.0, 50.0, "4×-verdediger op zware favoriet Frankrijk, kopdreiging bij corners — spread-optie."], ["Dayot Upamecano", "VER", "Paraguay - Frankrijk", 8.0, 50.0, "Idem: 4×-kopdreiging op Frankrijk tegen een diep Paraguay."], ["Jude Bellingham", "MID", "Mexico - Engeland", 4.5, 44.4, "2×-middenvelder, maar MEX–ENG is een 1-1-toss-up (Azteca/hoogte)."], ["Vinícius Júnior", "AAN", "Brazilië - Noorwegen", 2.28, 43.9, "Aanvaller (1×, gecorrigeerd) op een 1-1-toss-up — geen veilige pick."]], "goals": [{"match": "Paraguay - Frankrijk", "line": 2.5, "p3": 58, "tier": "hoog"}, {"match": "Brazilië - Noorwegen", "line": 2.5, "p3": 56, "tier": "hoog"}, {"match": "VS - België", "line": 2.5, "p3": 54, "tier": "gem"}, {"match": "Portugal - Spanje", "line": 2.5, "p3": 51, "tier": "gem"}, {"match": "Argentinië - Egypte", "line": 2.5, "p3": 45, "tier": "gem"}, {"match": "Canada - Marokko", "line": 2.5, "p3": 43, "tier": "laag"}, {"match": "Zwitserland - Colombia", "line": 2.5, "p3": 41, "tier": "laag"}, {"match": "Mexico - Engeland", "line": 2.5, "p3": 39, "tier": "laag"}]}, "vi": {"1": {"pick": "Marokko (VI voorspelde Canada–Nederland)", "score": "—", "split": false, "tekst": "VI's bracket had Canada–Nederland (Nederland is juist tegen Marokko uitgeschakeld). Over Marokko waren ze lovend: Hakimi 'een wereldwonder' als rechtsback, Saibari maakt 'wereldgoals', sterk middenveld (Brahim Díaz). Maar ze vonden Marokko ook kwetsbaar achterin tegen de top. Over Canada: energie en directheid (David, Larin), maar 'kan niet ineens een halve finale halen'."}, "2": {"pick": "Frankrijk", "score": "walkover", "split": false, "tekst": "VI's bracket had Duitsland–Frankrijk (Duitsland ging eruit tegen Paraguay). Frankrijk was hoe dan ook hun pick: 'een machine met magie', onstopbaar, met Olise als briljante nummer 10, Dembélé in vorm en Mbappé dienend. Over Paraguay: laag blok, goed op 0-0 — 'gevaarlijk dat je er met 1-0 afgaat', maar tegen dit Frankrijk geen kans."}, "3": {"pick": "Noorwegen", "score": "—", "split": false, "tekst": "VI koos (in hun schema als latere ronde) NOORWEGEN boven Brazilië: Solbakker 'haalt zijn gram' na de rustbeurt in de groep, met een fitte Haaland die 'mega scherp' oogt en elke bal richting de 16 tegen de touwen jaagt. Ze verwachtten zelfs de Just Fontaine-index in gevaar. Over Brazilië: groeit met Vinícius, maar VI gunde Noorwegen de stunt."}, "4": {"pick": "Engeland (VI voorspelde Ecuador–Engeland)", "score": "2-0", "split": false, "tekst": "VI's bracket had Ecuador–Engeland (Mexico klopte Ecuador). Engeland is hun pick op kwaliteit, maar met tegenzin: 'slaapmiddelvoetbal', saai en voorspelbaar, gebouwd voor latere rondes. Bellingham hun beste man (als 10 beter dan als 8), een hoekschop die binnenvalt (Bellingham/Kane). Over Mexico: enorm thuisvoordeel op de Azteca, maar historisch zwak in de eerste knock-out."}, "5": {"pick": "Spanje", "score": "1-0 / strafschoppen", "split": false, "tekst": "VI voorspelde deze wedstrijd exact → Spanje, maar met twijfel en na verlenging. Suley: 'ik vond Spanje echt niet goed' — te afhankelijk van Lamine Yamal, Nico Williams niet fit, Olmo moet de diepteloopjes maken. Portugal gaf tegen Colombia veel ruimte weg; João Félix 'een parodie op een topvoetballer' die Nuno Mendes frustreert, Ronaldo lui in de spits. 'Alle bookmakers zouden Spanje zeggen.'"}, "6": {"pick": "België", "score": "—", "split": false, "tekst": "VI voorspelde USA–België → België (rematch van 2014). Kanttekening: Bas had eerder de verrassing Senegal boven België getipt (die won België toch), dus voor Scorito was hij daar voorzichtig. Suley hield België aan met De Bruyne, Doku en Hans Vanaken ('Belgische Messi'). Zorg bij België: een halffitte Lukaku (~60%)."}, "7": {"pick": "Argentinië", "score": "5-0 / 6-0", "split": false, "tekst": "VI's bracket had Argentinië–Australië (Egypte klopte Australië). Argentinië was hoe dan ook hun pick, ruim: 'het wandelpad richting de finale', Messi die een hattrick kan maken. Ze noemden Argentinië's set-piece-dreiging (Romero/Otamendi-kopballen uit Messi-corners) als route langs een laag blok — precies wat tegen Egypte weer telt."}, "8": {"pick": "Colombia", "score": "vrij makkelijk", "split": false, "tekst": "VI was zeer lovend over Colombia (groepswinnaar, veel dynamiek, intensiteit en 'gif'): James Rodríguez 'wandelt' maar geeft wereldpasses, Córdoba als fysieke spits, en expliciet Muñoz als 'scorende verdediger'-tip. Over Zwitserland: een 'rekenmachine' — tactisch op orde maar weinig sprankelend. VI leunt richting Colombia."}}, "vi_topscorers": "VI's tips voor doelpuntenmakers uit standaardsituaties: Muñoz (Colombia, scorende rechtsback — expliciete 'scorende verdediger'-tip, 4×) en Bellingham (Engeland, komt elke wedstrijd aan kansen). Verder noemden ze Hakimi (Marokko, set-pieces), Bruno Fernandes (Portugal, penalty's), en Romero/Otamendi (Argentinië, kopballen uit Messi-corners). VI-toernooitopscorer: Messi óf Haaland.", "vi_tournament": "VI-eindvoorspelling: wereldkampioen Frankrijk, in een finale tegen Argentinië. Topscorer: Messi of Haaland.", "flags": {"Mexico": "🇲🇽", "Zuid-Afrika": "🇿🇦", "Zuid-Korea": "🇰🇷", "Tsjechië": "🇨🇿", "Canada": "🇨🇦", "Bosnië en Herzegovina": "🇧🇦", "Bosnië-Herzegovina": "🇧🇦", "Qatar": "🇶🇦", "Zwitserland": "🇨🇭", "Brazilië": "🇧🇷", "Marokko": "🇲🇦", "Haïti": "🇭🇹", "Schotland": "🏴󠁧󠁢󠁳󠁣󠁴󠁿", "Verenigde Staten": "🇺🇸", "VS": "🇺🇸", "Paraguay": "🇵🇾", "Australië": "🇦🇺", "Turkije": "🇹🇷", "Duitsland": "🇩🇪", "Curaçao": "🇨🇼", "Ivoorkust": "🇨🇮", "Ecuador": "🇪🇨", "Nederland": "🇳🇱", "Japan": "🇯🇵", "Zweden": "🇸🇪", "Tunesië": "🇹🇳", "België": "🇧🇪", "Egypte": "🇪🇬", "Iran": "🇮🇷", "Nieuw-Zeeland": "🇳🇿", "Spanje": "🇪🇸", "Kaapverdië": "🇨🇻", "Saoedi-Arabië": "🇸🇦", "Uruguay": "🇺🇾", "Frankrijk": "🇫🇷", "Senegal": "🇸🇳", "Irak": "🇮🇶", "Noorwegen": "🇳🇴", "Argentinië": "🇦🇷", "Algerije": "🇩🇿", "Oostenrijk": "🇦🇹", "Jordanië": "🇯🇴", "Portugal": "🇵🇹", "DR Congo": "🇨🇩", "Oezbekistan": "🇺🇿", "Colombia": "🇨🇴", "Engeland": "🏴󠁧󠁢󠁥󠁮󠁧󠁿", "Kroatië": "🇭🇷", "Ghana": "🇬🇭", "Panama": "🇵🇦"}, "codes": {"Mexico": "MEX", "Zuid-Afrika": "ZAF", "Zuid-Korea": "ZKO", "Tsjechië": "TSJ", "Canada": "CAN", "Bosnië en Herzegovina": "BIH", "Qatar": "QAT", "Zwitserland": "ZWI", "Brazilië": "BRA", "Marokko": "MAR", "Haïti": "HAI", "Schotland": "SCH", "Verenigde Staten": "USA", "Paraguay": "PAR", "Australië": "AUS", "Turkije": "TUR", "Duitsland": "DUI", "Curaçao": "CUR", "Ivoorkust": "IVK", "Ecuador": "ECU", "Nederland": "NED", "Japan": "JAP", "Zweden": "ZWE", "Tunesië": "TUN", "België": "BEL", "Egypte": "EGY", "Iran": "IRN", "Nieuw-Zeeland": "NZL", "Spanje": "SPA", "Kaapverdië": "KVD", "Saoedi-Arabië": "SAU", "Uruguay": "URU", "Frankrijk": "FRA", "Senegal": "SEN", "Irak": "IRK", "Noorwegen": "NOR", "Argentinië": "ARG", "Algerije": "ALG", "Oostenrijk": "OOS", "Jordanië": "JOR", "Portugal": "POR", "DR Congo": "COD", "Oezbekistan": "OEZ", "Colombia": "COL", "Engeland": "ENG", "Kroatië": "KRO", "Ghana": "GHA", "Panama": "PAN", "VS": "VS", "Bosnië-Herzegovina": "BIH"}, "oddstijd": "2026-07-04T12:11:09+02:00", "gebouwd": "04-07-2026 12:36"};
+const SEL = JSON.parse(localStorage.getItem('wk26r16sel')||'{}');
+const $ = (h)=>{const t=document.createElement('template');t.innerHTML=h.trim();return t.content.firstChild};
+const esc = (s)=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const code = (t)=>D.codes[t]||t.slice(0,3).toUpperCase();
+const isDraw = (sc)=>{const [a,b]=String(sc).split('-').map(Number);return a===b;};
+
+function gekozen(m){
+  if (SEL[m.nr]) return SEL[m.nr];
+  const pv = D.previews[m.nr];
+  if (pv && pv.advies_score) return pv.advies_score;
+  return m.correct_score && m.correct_score.length ? m.correct_score[0].score : null;
+}
+function zet(nr, score){ SEL[nr]=score; localStorage.setItem('wk26r16sel', JSON.stringify(SEL)); render(); }
+
+function kaart(m){
+  const keuze = gekozen(m);
+  const pv = D.previews[m.nr] || {};
+  const k = $(`<div class="kaart" id="m${m.nr}"></div>`);
+  k.append($(`<div class="kop">
+    <div class="team"><span class="vlag">${D.flags[m.home]||'⚽'}</span><span><span class="code">${esc(code(m.home))}</span><span class="vol">${esc(m.home)}</span></span></div>
+    <div class="tijd">${esc(m.day_nl)}<br>${esc(m.time_nl)} uur${pv.gelijk?`<br><span class="badge badge-${esc(pv.gelijk)}">gelijk na 120 min: ${esc(pv.gelijk)}</span>`:''}</div>
+    <div class="team uit"><span class="vlag">${D.flags[m.away]||'⚽'}</span><span><span class="code">${esc(code(m.away))}</span><span class="vol">${esc(m.away)}</span></span></div>
+  </div>`));
+
+  const sc = $(`<div class="scores"></div>`);
+  const open = k.dataset.open==='1';
+  const max = open ? 10 : 4;
+  (m.correct_score||[]).slice(0,max).forEach((cs,i)=>{
+    const dr = isDraw(cs.score);
+    const b = $(`<button class="sbtn ${dr?'draw':''} ${cs.score===keuze?'sel':''}">${i===0?'<span class="ster">★</span>':''}${dr?'🤝 ':''}${esc(cs.score)}<small>${cs.odds.toFixed(2)}×</small></button>`);
+    b.onclick = ()=>zet(m.nr, cs.score);
+    sc.append(b);
+  });
+  if ((m.correct_score||[]).length>4){
+    const meer = $(`<button class="meer">${open?'minder':'meer scores'}</button>`);
+    meer.onclick = ()=>{k.dataset.open = open?'0':'1'; render();};
+    sc.append(meer);
+  }
+  const eigen = $(`<span class="eigen"><input placeholder="1-1" value="${keuze&&!(m.correct_score||[]).slice(0,10).some(c=>c.score===keuze)?esc(keuze):''}"><button class="meer">zet</button></span>`);
+  eigen.querySelector('button').onclick = ()=>{
+    const v = eigen.querySelector('input').value.trim();
+    if(/^\d{1,2}-\d{1,2}$/.test(v)) zet(m.nr, v); else alert('Formaat: 1-1');
+  };
+  eigen.querySelector('input').onkeydown = (e)=>{if(e.key==='Enter')eigen.querySelector('button').click()};
+  sc.append(eigen);
+  k.append(sc);
+
+  if (m.x12){
+    const fav = Math.min(m.x12['1'], m.x12['X'], m.x12['2']);
+    const c1 = m.x12['1']===fav?'w':'', cx = m.x12['X']===fav?'wd':'', c2 = m.x12['2']===fav?'w':'';
+    k.append($(`<div class="toto">winst-odds (90 min): <span class="${c1}"><b>${esc(code(m.home))}</b> ${m.x12['1']}×</span> · <span class="${cx}"><b>🤝 gelijk</b> ${m.x12['X']}×</span> · <span class="${c2}"><b>${esc(code(m.away))}</b> ${m.x12['2']}×</span></div>`));
+  }
+
+  const bt = pv.btts;
+  if (bt){
+    const v = (bt.verdict||'').toLowerCase();
+    const lvl = v.startsWith('ja')?'ja':(v.startsWith('nee')?'nee':'twijfel');
+    const lab = lvl==='ja'?'waarschijnlijk':(lvl==='nee'?'onwaarschijnlijk':'onzeker');
+    const eigen = bt.p_eigen!=null ? ` · inschatting <b>${bt.p_eigen}%</b>` : '';
+    const fac = (bt.factoren&&bt.factoren.length)?`<ul class="bf">${bt.factoren.map(f=>`<li>${esc(f)}</li>`).join('')}</ul>`:'';
+    k.append($(`<div class="btts btts-${lvl}"><span class="bl">⚽⚽ Beide teams scoren — <b>${esc(bt.verdict||lab)}</b></span>
+      <span class="bv">markt ${bt.p}%${eigen} · Ja ${bt.ja}× / Nee ${bt.nee}×</span>
+      <span class="bt">${esc(bt.tekst||'')}</span>${fac}</div>`));
+  }
+
+  const vi = D.vi[m.nr];
+  if (vi){
+    k.append($(`<div class="vi ${vi.split?'visplit':''}">
+      <span class="lbl">🎙️ VI · RONDJE WK — SULEY &amp; BAS</span>
+      <span class="vpick">${esc(vi.pick)}${vi.score?` <span class="vsc">(${esc(vi.score)})</span>`:''}</span>
+      <span class="vtxt">${esc(vi.tekst)}</span></div>`));
+  }
+  if (pv.analyse){
+    k.append($(`<div class="analyse"><span class="lead">Advies (120 min): ${esc(pv.uitslag||'')}</span> — ${esc(pv.analyse)}</div>`));
+  }
+  if (pv.gelijk_txt){
+    k.append($(`<div class="analyse" style="color:var(--draw);font-size:.85rem"><b>Gelijkspel-kans ${esc(pv.gelijk||'')}:</b> ${esc(pv.gelijk_txt)}</div>`));
+  }
+  if (pv.bless){
+    k.append($(`<div class="bless">⚕️ ${esc(pv.bless)}</div>`));
+  }
+  if (pv.ts && pv.ts.length){
+    const items = pv.ts.map(t=>`<li><span class="p pos-${esc(t[1].split('/')[0])}">${esc(t[1])}</span><b>${esc(t[0])}</b> — ${esc(t[2])}</li>`).join('');
+    k.append($(`<div class="tscand"><span class="lbl">TOPSCORER-KANDIDATEN</span><ul>${items}</ul></div>`));
+  }
+  return k;
+}
+
+function renderTopscorers(){
+  const ts = D.topscorers; const el = document.getElementById('topscorers');
+  const advies = ts.advies;
+  const byName = {}; ts.ranking.forEach(r=>byName[r[0]]=r);
+  const picks = advies.map(nm=>{const r=byName[nm]; const pos=r[1].split('/')[0];
+    return `<div class="pick"><span class="nm">${esc(r[0])}</span><span class="pos pos-${esc(pos)}">${esc(r[1])}</span>
+      <div class="meta">${esc(r[2])} · anytime ${r[3]}× · value ${r[4]}</div>
+      <div class="why">${esc(r[5])}</div></div>`;}).join('');
+  const rows = ts.ranking.map((r,i)=>{const pos=r[1].split('/')[0]; const adv=advies.includes(r[0]);
+    return `<tr${adv?' style="background:rgba(20,123,69,.06)"':''}><td class="r">${i+1}</td><td><span class="p pos-${esc(pos)}" style="font-size:.66rem;font-weight:700;border-radius:5px;padding:0 5px">${esc(r[1])}</span> ${adv?'✅ ':''}<b>${esc(r[0])}</b></td><td>${esc(r[2])}</td><td class="r">${r[3]}×</td><td class="r val">${r[4]}</td></tr>`;}).join('');
+  const pickMatches = new Set(advies.map(nm=>byName[nm] && byName[nm][2]));
+  const goals = (ts.goals||[]).map(g=>{
+    const w = Math.round(((g.p3||0)-30)/(65-30)*100);
+    const has = pickMatches.has(g.match);
+    return `<div class="goalrow tier-${esc(g.tier)}"><span class="gm">${has?'🎯 ':''}${esc(g.match)}</span>
+      <span class="gbarwrap"><span class="gbar" style="width:${Math.max(8,Math.min(100,w))}%"></span></span>
+      <span class="gval">~${g.line} · ${g.p3}%</span></div>`;}).join('');
+  el.innerHTML = `<h2>🎯 Topscorers — kies er 4</h2>
+    <div class="sub">Value = positiemultiplier (VER 4× / MID 2× / AAN 1×) × scoringskans (Unibet anytime-odds). Hoog = meeste verwachte punten.</div>
+    <div class="picks">${picks}</div>
+    <div style="font-size:.85rem;color:var(--mut);margin-bottom:10px"><b style="color:var(--or)">Advies (veilig, lage variantie):</b> ${esc(ts.advies_txt||'')}</div>
+    ${D.vi_topscorers?`<div class="vi" style="margin:0 0 12px"><span class="lbl">🎙️ VI · RONDJE WK — TOPSCORER-TIPS</span><span class="vtxt">${esc(D.vi_topscorers)}</span></div>`:''}
+    <div class="goalsblock">
+      <div class="gh">⚽ Waar verwacht de bookie de meeste doelpunten? <span>(verwacht totaal · kans op 3+ goals)</span></div>
+      <div class="gnote">Kies je scorers bij voorkeur uit de bovenste (groene) duels — daar valt meer te scoren. 🎯 = een wedstrijd waar een adviespick in speelt.</div>
+      ${goals}
+    </div>
+    <details class="box" style="margin:0"><summary>volledige value-ranking (top ${ts.ranking.length})</summary>
+      <table><tr><th class="r">#</th><th>speler</th><th>wedstrijd</th><th class="r">anytime</th><th class="r">value</th></tr>${rows}</table>
+    </details>`;
+}
+
+function renderDraws(){
+  const d = D.draws; const el = document.getElementById('drawbox');
+  const rows = d.per_toernooi.map(t=>`<tr><td>${esc(t[0])}</td><td class="r">${t[1]}/${t[2]}</td><td class="r">${t[3]}%</td></tr>`).join('');
+  el.innerHTML = `<summary>📊 Hoe vaak gaat een WK-knock-outduel naar de verlenging? (~${d.geaggregeerd_pct}% staat gelijk na 90')</summary>
+    <p style="margin:8px 0">${esc(d.kern)}</p>
+    <table><tr><th>toernooi</th><th class="r">gelijk na 90'</th><th class="r">%</th></tr>${rows}</table>
+    <p style="margin:10px 0 0"><b>Strategie:</b> ${esc(d.strategie)}</p>`;
+}
+
+function render(){
+  const app = document.getElementById('app');
+  const openState = {};
+  document.querySelectorAll('.kaart').forEach(el=>{openState[el.id]=el.dataset.open;});
+  app.innerHTML='';
+  for (const m of D.matches){
+    const c = kaart(m);
+    if(openState['m'+m.nr]) c.dataset.open=openState['m'+m.nr];
+    app.append(c);
+  }
+  const nav = document.getElementById('nav');
+  if (!nav.childElementCount){
+    nav.append($(`<a href="#topscorers">🎯 Topscorers</a>`));
+    D.matches.forEach(m=>nav.append($(`<a href="#m${m.nr}">${esc(code(m.home))}-${esc(code(m.away))}</a>`)));
+  }
+}
+renderTopscorers();
+renderDraws();
+render();
+</script>
+</body>
+</html>
