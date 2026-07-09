@@ -194,7 +194,7 @@ De klikbare scores komen uit de Unibet correct-score-markt (90 min), als referen
 <details class="box" id="drawbox"></details>
 
 __VITOERNOOI__
-<h2 style="font-size:1.15rem;margin:6px 0 10px">📋 De 8 wedstrijden <small style="font-weight:400;color:var(--mut);font-size:.8rem">· 🎙️ = VI-podcast (weegt het zwaarst) · paars = Suley &amp; Bas oneens</small></h2>
+<h2 style="font-size:1.15rem;margin:6px 0 10px">📋 De 8 wedstrijden <small style="font-weight:400;color:var(--mut);font-size:.8rem">· 🎙️ = VI-podcast Rondje WK (Pieter &amp; Bas) — weegt het zwaarst</small></h2>
 <div class="matches" id="app"></div>
 
 <footer>
@@ -274,7 +274,7 @@ function kaart(m){
   const vi = D.vi[m.nr];
   if (vi){
     k.append($(`<div class="vi ${vi.split?'visplit':''}">
-      <span class="lbl">🎙️ VI · RONDJE WK — SULEY &amp; BAS</span>
+      <span class="lbl">🎙️ VI · RONDJE WK — PIETER &amp; BAS</span>
       <span class="vpick">${esc(vi.pick)}${vi.score?` <span class="vsc">(${esc(vi.score)})</span>`:''}</span>
       <span class="vtxt">${esc(vi.tekst)}</span></div>`));
   }
