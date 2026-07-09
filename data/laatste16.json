@@ -1,0 +1,602 @@
+{
+ "previews": {
+  "1": {
+   "favoriet": "Marokko",
+   "uitslag": "0-1 (Marokko)",
+   "gelijk": "hoog",
+   "gelijk_txt": "Kan lang dicht blijven (Canada verdedigt gedisciplineerd), maar Marokko heeft de betere spelers — bij 1-1 na 90 is Marokko favoriet in de verlenging. Voorspel Marokko-zege, geen gelijkspel.",
+   "analyse": "Marokko schakelde Nederland op penalty's uit en heeft de betere individuele klasse (Hakimi, Brahim Díaz, Saibari), maar creëerde weinig grote kansen. Canada won voor het eerst ooit een knock-out (1-0 vs Zuid-Afrika) op organisatie en counters via David; Davies is terug van blessure. Marokko domineert balbezit, maar Canada's lage blok maakt een vroege doorbraak lastig. Sleutelduel: Hakimi aanvallend tegen Canada's linkerflank. Een krappe 1-1 of 0-1 ligt voor de hand.",
+   "bless": "Canada: Koné uit (enkel); Davies terug van blessure, basisplaats twijfel. Marokko: geen bekend.",
+   "ts": [
+    [
+     "Achraf Hakimi",
+     "VER",
+     "penalty- én vaste cornernemer — verdediger (4×), hoogste value-pick van de ronde"
+    ],
+    [
+     "Ismael Saibari",
+     "MID",
+     "in vorm (al meerdere goals), korte odds (2.6) — middenvelder 2×"
+    ],
+    [
+     "Brahim Díaz",
+     "MID",
+     "creatief, eerste penaltyoptie — 2×"
+    ]
+   ],
+   "advies_score": "0-1",
+   "btts": {
+    "ja": 1.96,
+    "nee": 1.75,
+    "p": 47,
+    "p_eigen": 48,
+    "verdict": "twijfel",
+    "tekst": "Marokko scoort vrijwel zeker (7 goals dit WK, sterke aanval) én houdt zelf vaak de nul (2 tegen in 4 duels, historisch ~63% clean sheets). De vraag is of Canada's wisselvallige aanval — maar één goal (in blessuretijd) tegen Zuid-Afrika — door de Marokkaanse muur komt. Leunt richting 'maar één ploeg scoort'.",
+    "factoren": [
+     "Marokko 2 goals tegen in 4 duels, ~63% clean sheets",
+     "Canada's aanval inconsistent (1 goal vs ZAF)",
+     "Marokko scoorde in elk knock-out-scenario"
+    ]
+   }
+  },
+  "2": {
+   "favoriet": "Frankrijk (extreem)",
+   "uitslag": "0-2 (Frankrijk)",
+   "gelijk": "laag",
+   "gelijk_txt": "Klasseverschil te groot; binnen 90 min beslist. Geen verlenging verwacht.",
+   "analyse": "Frankrijk is extreme favoriet (1.18) en klopte Zweden met 3-0; Mbappé jaagt in bloedvorm op Messi's WK-record. Paraguay stuntte tegen Duitsland op penalty's maar met een uiterst defensieve, reactieve opzet en mist mogelijk kopman-verdediger Alderete. Deschamps kan roteren maar houdt Mbappé voorin. Frankrijk breekt het lage blok vermoedelijk binnen 90 min; het risico is eerder de marge dan de uitkomst.",
+   "bless": "Paraguay: Alderete (knie) twijfel/waarschijnlijk uit. Frankrijk: fit, mogelijk vrijwillige rotatie.",
+   "ts": [
+    [
+     "Kylian Mbappé",
+     "AAN",
+     "topvorm + penaltynemer op de grootste favoriet — hoogste floor (1×)"
+    ],
+    [
+     "Dayot Upamecano",
+     "VER",
+     "kopsterk bij de vele Franse corners tegen zwak Paraguay — 4×, spread-optie"
+    ],
+    [
+     "William Saliba",
+     "VER",
+     "kopdreiging op set-pieces — 4×-gok bij dominantie"
+    ],
+    [
+     "Michael Olise",
+     "MID",
+     "cornernemer + scorend — 2×"
+    ]
+   ],
+   "advies_score": "0-2",
+   "btts": {
+    "ja": 2.43,
+    "nee": 1.5,
+    "p": 38,
+    "p_eigen": 34,
+    "verdict": "nee",
+    "tekst": "Frankrijk scoort gegarandeerd (3+ goals in élk WK-duel, 12 totaal) en hield clean sheet tegen Zweden. Paraguay is offensief bot: niet meer dan 1 goal in de laatste 7 WK-duels, en scoorde tegen Duitsland pas via de penalty's. BTTS onwaarschijnlijk — reken op 0-1/0-2.",
+    "factoren": [
+     "Frankrijk 3+ goals in élk WK-duel",
+     "Paraguay ≤1 goal in laatste 7 WK-duels",
+     "Frankrijk-defensie sterk (clean sheet vs Zweden)"
+    ]
+   }
+  },
+  "3": {
+   "favoriet": "Brazilië (krap)",
+   "uitslag": "2-1 (Brazilië, mogelijk na verlenging)",
+   "gelijk": "gemiddeld/hoog",
+   "gelijk_txt": "Kans op gelijk na 90 is groot (Brazilië mist Raphinha/Paquetá, Haaland gevaarlijk) — maar omdat 120 min telt, is Brazilië daarna favoriet in de verlenging. Voorspel een krappe Braziliaanse zege.",
+   "analyse": "Brazilië is favoriet (1.85) op diepte, maar aanvallend verzwakt: Raphinha (vaste penalty-/set-piecenemer) én Paquetá zijn geblesseerd, dus creatie rust op Vinícius en Bruno Guimarães. Noorwegen kwam met een late Haaland-goal langs Ivoorkust; Haaland maakte 50% van hun WK-goals en is bij elke omschakeling levensgevaarlijk. Balbezit-Brazilië tegen een compact Noorwegen dat op de counter en Haaland loert. Zonder Raphinha's productie is een krappe of gelijke 90 min realistischer dan een ruime zege.",
+   "bless": "Brazilië: Raphinha én Paquetá uit (penalty's → Igor Thiago, set-pieces → Bruno Guimarães). Noorwegen: geen bekend.",
+   "ts": [
+    [
+     "Erling Haaland",
+     "AAN",
+     "penaltynemer, 50% van Noorwegens goals, dodelijk in vorm — hoogste scoringskans (1×)"
+    ],
+    [
+     "Bruno Guimarães",
+     "MID",
+     "neemt nu set-pieces/corners over zonder Raphinha, kopkracht — 2×, gestegen value"
+    ],
+    [
+     "Vinícius Júnior",
+     "AAN",
+     "grootste dreiging + nu eerste cornernemer Brazilië (1×)"
+    ]
+   ],
+   "advies_score": "2-1",
+   "btts": {
+    "ja": 1.6,
+    "nee": 2.2,
+    "p": 58,
+    "p_eigen": 55,
+    "verdict": "twijfel (leunt ja)",
+    "tekst": "Noorwegen scoort bijna zeker via Haaland (5 goals = 50% van hun totaal, trefzeker in elk knock-out-duel). Maar Brazilië heeft een van de beste defensies van het toernooi (2 tegen, 2 clean sheets) — Noorwegen kan tegen dat blok droogstaan. Brazilië scoort meestal wel, al mist het Raphinha én Paquetá. Iets minder waarschijnlijk dan de 58% van de bookie.",
+    "factoren": [
+     "Haaland 5 goals, scoort in elk KO-duel",
+     "Brazilië 2 tegen + 2 clean sheets (top-defensie)",
+     "Brazilië mist Raphinha/Paquetá in aanval"
+    ]
+   }
+  },
+  "4": {
+   "favoriet": "Engeland (licht)",
+   "uitslag": "1-1 (→ strafschoppen) — VI-lijn; Engeland gaat normaal via penalty's door. Wil je tóch een winnaar in 120 min: 0-1 Engeland.",
+   "gelijk": "hoog",
+   "gelijk_txt": "Vaak gelijk na 90 (Azteca-thuisvoordeel + hoogte drukken Engeland). Engeland is nominaal favoriet en licht favoriet in een verlenging, maar dit is het meest 50/50-duel — Mexico kan het thuis nog nemen.",
+   "analyse": "Engeland is nominaal licht favoriet en defensief solide, maar saai en met blessurezorgen (Reece James, Quansah twijfel; Rice fit verwacht). Mexico speelt in een Azteca waar het nog nooit een WK-duel verloor, op ~2.200m hoogte die Engelse spelers zwaarder raakt. Engels gecontroleerd balbezit tegen een energiek, door publiek gedragen Mexico dat op set-pieces (Montes) en omschakeling loert. Kane blijft het grootste wapen, maar het hoogte- en thuisvoordeel drukt Engelands overwicht — een krappe 1-1 is het meest waarschijnlijke 90-minutenbeeld.",
+   "bless": "Engeland: Reece James (hamstring) + Quansah (enkel) grote twijfel; Rice fit verwacht. Mexico: geen bekend.",
+   "ts": [
+    [
+     "Declan Rice",
+     "MID",
+     "vaste cornernemer + scorend op set-pieces — 2×, mits fit hoge value"
+    ],
+    [
+     "César Montes",
+     "VER",
+     "kopsterke verdediger, dreiging bij corners op de Azteca — 4×"
+    ],
+    [
+     "Harry Kane",
+     "AAN",
+     "penaltynemer, beste afmaker — hoogste kans (1×)"
+    ],
+    [
+     "Jude Bellingham",
+     "MID",
+     "opduikende middenvelder met scorend instinct — 2×"
+    ]
+   ],
+   "advies_score": "1-1",
+   "btts": {
+    "ja": 1.96,
+    "nee": 1.75,
+    "p": 47,
+    "p_eigen": 45,
+    "verdict": "twijfel",
+    "tekst": "Kane scoort bijna zeker (11 WK-goals, brace vs DR Congo) en Engeland gaf zelf 3 goals weg in 4 duels. Maar Mexico hield 4 clean sheets op rij (0 tegen dit WK!) op de Azteca — de grote vraag is of Mexico zélf scoort én of Engeland door die muur komt. Echt een dubbeltje.",
+    "factoren": [
+     "Mexico 0 goals tegen — 4 clean sheets op rij",
+     "Kane in bloedvorm (11 WK-goals)",
+     "Engeland gaf wél 3 tegen; rechtsback-crisis"
+    ]
+   }
+  },
+  "5": {
+   "favoriet": "Spanje",
+   "uitslag": "0-1 (Spanje, mogelijk na verlenging)",
+   "gelijk": "gemiddeld/hoog",
+   "gelijk_txt": "Twee controle-ploegen, low-scoring, vaak gelijk na 90 — maar Spanje (ongeslagen, 0 tegen) is de sterkere en favoriet in de verlenging. Voorspel een krappe Spaanse zege.",
+   "analyse": "Spanje is ongeslagen en kreeg nog geen goal tegen (3-0 vs Oostenrijk: Oyarzabal 2×, Porro kopte). Portugal scraapte langs Kroatië (Ronaldo-penalty + Gonçalo Ramos-kopbal in de 94e) en is nog niet op stoom; João Félix frustreert, Ronaldo lui in de spits. De wedstrijd draait om het middenveld: Rodri/Pedri vs Vitinha/João Neves — twee ploegen die controle zoeken, dus weinig omschakelingen. Een cagey 1-0 Spanje of 1-1 is het meest markt-consistente 90-minutenbeeld.",
+   "bless": "Beiden vrijwel fit, geen schorsingen. Portugal: Rúben Dias één geel van QF-schorsing. Merino bij Spanje bankzitter (rotatie).",
+   "ts": [
+    [
+     "Pedro Porro",
+     "VER",
+     "kopte al vs Oostenrijk, cornerdreiging — verdediger 4×"
+    ],
+    [
+     "Pau Cubarsí",
+     "VER",
+     "aerial doelwit bij de vele Spaanse corners — 4×"
+    ],
+    [
+     "Bruno Fernandes",
+     "MID",
+     "penalty's + alle set-piece-delivery Portugal — 2×"
+    ],
+    [
+     "Dani Olmo",
+     "MID",
+     "centrale doelpuntendreiging Spanje — 2×"
+    ]
+   ],
+   "advies_score": "0-1",
+   "btts": {
+    "ja": 1.7,
+    "nee": 2.02,
+    "p": 54,
+    "p_eigen": 50,
+    "verdict": "twijfel",
+    "tekst": "Beide ploegen hebben juist een sterke defensie: Portugal gaf in de groep maar 1 goal weg, Spanje kreeg dit toernooi 0 goals tegen. Beide kunnen wél scoren (Ronaldo 4 + Ramos; Yamal in vorm), maar in een geladen KO-topper tussen twee solide defensies is een krappe, tactische pot waarschijnlijker dan een doelpuntenfestijn. Iets onder de 54% van de bookie.",
+    "factoren": [
+     "Spanje 0 tegen dit WK; Portugal 1 in de groep",
+     "Beide aanvallen wél productief (Ronaldo/Ramos, Yamal)",
+     "Hoge inzet → eerder gesloten dan open"
+    ]
+   }
+  },
+  "6": {
+   "favoriet": "Coinflip (VS licht thuis)",
+   "uitslag": "1-1 (→ strafschoppen) — echte coinflip; VI leunt naar de VS na de penalty's. Winnaar-alternatief: 2-1 VS of 1-2 België.",
+   "gelijk": "hoog",
+   "gelijk_txt": "Pick-'em; vaak gelijk na 90. Lichte voorkeur België op klasse (Courtois, De Bruyne) én omdat VS topscorer Balogun mist (geschorst) — maar VS-thuisvoordeel maakt het 50/50.",
+   "analyse": "Puur een toss-up. De grootste factor: VS mist topscorer Balogun (rode kaart in R32, geschorst) — Pepi vervangt hem. België klopte Senegal in een late comeback (Tielemans-penalty) maar leunt op een halffitte Lukaku (~60%) en De Bruyne die geen 90 min haalt. Set-piece-goals zijn de waarschijnlijkste 'verrassingsscorer'-route: De Bruyne-voorzetten op de Belgische verdedigers, of VS via Tillman/Robinson. Een krappe 1-1 of 1-0 (beide kanten) is het basisscenario.",
+   "bless": "VS: Balogun GESCHORST (rood). België: De Bruyne + Lukaku starten maar niet 90-min-fit.",
+   "ts": [
+    [
+     "Kevin De Bruyne",
+     "MID",
+     "penalty's, vrije trappen én corners (set-piecemonopolie) — 2×, maar wordt gewisseld"
+    ],
+    [
+     "Sergiño Dest",
+     "VER",
+     "aanvallende RB die in de zestien opduikt — 4×"
+    ],
+    [
+     "Charles De Ketelaere",
+     "MID",
+     "alternatief nr. 9/opkomende middenvelder — 2×"
+    ]
+   ],
+   "advies_score": "1-1",
+   "btts": {
+    "ja": 1.54,
+    "nee": 2.32,
+    "p": 60,
+    "p_eigen": 62,
+    "verdict": "ja",
+    "tekst": "De sterkste BTTS-ja van de ronde. België lekt achterin (1 clean sheet, 2 tegen vs Senegal ná een 0-2-achterstand) en scoort zelf altijd (Tielemans-brace, Lukaku, De Bruyne/Doku). De VS mist geschorste topscorer Balogun, maar vervanger Pepi is een goalgetter (16 Eredivisie-goals) en de VS speelt thuis. Reken op goals aan beide kanten.",
+    "factoren": [
+     "België 1 clean sheet, 2 tegen vs Senegal — lek achterin",
+     "België scoort consistent (Tielemans, Lukaku)",
+     "VS mist Balogun, maar Pepi is goalgetter + thuisvoordeel"
+    ]
+   }
+  },
+  "7": {
+   "favoriet": "Argentinië (zwaar)",
+   "uitslag": "1-0 (Argentinië)",
+   "gelijk": "gemiddeld",
+   "gelijk_txt": "Argentinië zwaar favoriet; worstelde wel tegen een laag blok, maar breekt Egypte normaal binnen 90 min via Messi/set-pieces. Geen gelijkspel voorspellen.",
+   "analyse": "Argentinië overleefde een schrik tegen Kaapverdië (3-2 nv) en oogde defensief kwetsbaar; hun cleanste route langs een laag blok waren set-pieces (Lisandro Martínez + een Romero-kopbal uit een corner). Egypte won voor het eerst ooit een knock-out (via strafschoppen vs Australië) maar leunt zwaar op Salah, die met een hamstringblessure speelt en niet fit oogde. Verwacht Egypte diep, Argentinië geduldig via Messi en dode spelmomenten. Een 1-0 is het logische beeld, met gelijk-na-90 niet onrealistisch.",
+   "bless": "Egypte: Salah hamstring (speelt maar niet fit), Abdelmonem twijfel, extra vermoeidheid na verlenging. Argentinië: fit, Messi basis.",
+   "ts": [
+    [
+     "Lionel Messi",
+     "AAN",
+     "penalty-/vrijetrap-/cornernemer, topscorer toernooi — hoogste zekerheid (1×)"
+    ],
+    [
+     "Cristian Romero",
+     "VER",
+     "kopte de R32-winnaar uit een corner; met Messi-corners reële kopkans — 4×"
+    ],
+    [
+     "Nicolás Otamendi",
+     "VER",
+     "aerial dreiging bij set-pieces — 4×"
+    ]
+   ],
+   "advies_score": "1-0",
+   "btts": {
+    "ja": 2.48,
+    "nee": 1.48,
+    "p": 37,
+    "p_eigen": 42,
+    "verdict": "twijfel (leunt nee)",
+    "tekst": "Argentinië is defensief slordig (2 tegen vs Kaapverdië, geen clean sheet in R32), dus Egypte kán scoren. Maar Egypte is tandeloos: mondjesmaat goals, een counterploeg die zwaar leunt op een half-fitte Salah (hamstring). Tegen hun sterkste tegenstander is een Egyptische treffer allesbehalve zeker — 'Nee' blijft favoriet, al houdt Argentinië's eigen slordigheid het levend.",
+    "factoren": [
+     "Argentinië 2 tegen vs Kaapverdië, geen clean sheet R32",
+     "Egypte tandeloos + Salah niet fit (hamstring)",
+     "Messi 7 goals — Argentinië scoort vrijwel zeker"
+    ]
+   }
+  },
+  "8": {
+   "favoriet": "Colombia (krap)",
+   "uitslag": "0-1 (Colombia, mogelijk na verlenging)",
+   "gelijk": "hoog",
+   "gelijk_txt": "Low-event duel, vaak gelijk na 90 — Colombia is licht favoriet en trekt het in de verlenging vaker naar zich toe. Voorspel een krappe Colombiaanse zege.",
+   "analyse": "Beide ploegen zijn defensief georganiseerd en wonnen hun R32 met krappe cijfers. Colombia is licht favoriet met James Rodríguez (penalty's/vrije trappen) en Luis Díaz, plus Muñoz die vanaf rechtsback opduikt. Zwitserland is de 'rekenmachine' van Yakin: compact, met Embolo/Ndoye als dreiging en Xhaka op standaardsituaties. Weinig kansen verwacht; beslist door één set-piece of moment van klasse. Under 2.5 en een 1-1/1-0 zijn allemaal plausibel — gelijk na 90 min is zeer levensvatbaar.",
+   "bless": "Colombia: Arias + Ríos één geel van QF-schorsing (spelen wel). Zwitserland: Widmer (dij) twijfel. Geen schorsingen.",
+   "ts": [
+    [
+     "Daniel Muñoz",
+     "VER",
+     "scorende rechtsback die vaak voorin opduikt (VI-tip) — 4×, hoogste defender-value"
+    ],
+    [
+     "James Rodríguez",
+     "MID",
+     "aanvoerder, penalty- én vrijetrapnemer — 2×"
+    ],
+    [
+     "Granit Xhaka",
+     "MID",
+     "eerste penaltynemer + vrije trappen Zwitserland — 2×"
+    ]
+   ],
+   "advies_score": "0-1",
+   "btts": {
+    "ja": 1.89,
+    "nee": 1.81,
+    "p": 49,
+    "p_eigen": 40,
+    "verdict": "nee",
+    "tekst": "Twee low-scoring, defensief sterke ploegen — beide hielden in R32 de nul (Zwitserland 2-0, Colombia 1-0). Colombia schiet veel maar werkt slecht af (0-0 vs Portugal ondanks 24 pogingen) en James Rodríguez is halffit en wordt steevast vroeg gewisseld. Meest waarschijnlijk is een krappe, gesloten pot waarin minstens één ploeg de nul houdt — BTTS 'Nee' is favoriet, ónder de 49% van de bookie.",
+    "factoren": [
+     "Beide clean sheet in R32",
+     "Colombia zwakke afwerking (0-0 vs Portugal, 24 schoten)",
+     "James Rodríguez halffit, vroeg gewisseld"
+    ]
+   }
+  }
+ },
+ "topscorers": {
+  "advies": [
+   "Achraf Hakimi",
+   "Kylian Mbappé",
+   "Lionel Messi",
+   "Ismael Saibari"
+  ],
+  "advies_txt": "Geverifieerd tegen Scorito's eigen posities (verdediger 4× / middenvelder 2× / aanvaller 1×). Deze ronde zijn er maar 3 duidelijke favorieten — Frankrijk (1.18), Argentinië (1.4) en Marokko (1.79); de andere 5 duels zijn toss-ups waar de bookie zelfs een gelijkspel favoriet maakt. Kies je scorers dus uit die 3 lopende duels. Hakimi (VERDEDIGER 4×, pen + corners) is de topwaarde; Mbappé en Messi zijn bijna-zekerheidjes (1×) op de grootste favorieten; Saibari (MID 2×) is in vorm met korte odds. Let op: Hakimi + Saibari zitten allebei op Marokko–Canada = concentratie. Liever spreiden? Ruil Saibari voor een 4×-Fransman (Upamecano/Saliba) of de VI-tip Muñoz (Colombia, scorende rechtsback). Kies bij voorkeur uit DOELPUNTRIJKE duels (zie het blok hieronder) — daar valt meer te scoren, en in tight duels die naar de verlenging gaan krijgt je speler 30 min extra kans. Vinícius stond eerder te hoog door een naam-verwarring: hij is AANVALLER (1×) op een toss-up — geen veilige pick.",
+  "ranking": [
+   [
+    "Achraf Hakimi",
+    "VER",
+    "Canada - Marokko",
+    4.6,
+    87.0,
+    "Aanvallende RB + pen/cornernemer op favoriet Marokko — 4×, hoogste value van de ronde."
+   ],
+   [
+    "Ismael Saibari",
+    "MID",
+    "Canada - Marokko",
+    2.6,
+    76.9,
+    "In vorm, korte odds — middenvelder 2× op favoriet Marokko. (zelfde match als Hakimi)"
+   ],
+   [
+    "Sergiño Dest",
+    "VER",
+    "VS - België",
+    5.3,
+    75.5,
+    "Aanvallende RB (4×), maar VS–België is een coinflip → hogere variantie."
+   ],
+   [
+    "Kylian Mbappé",
+    "AAN",
+    "Paraguay - Frankrijk",
+    1.48,
+    67.6,
+    "Bijna-lock op de grootste favoriet (FRA 1.18), penaltynemer — hoogste floor."
+   ],
+   [
+    "Daniel Muñoz",
+    "VER",
+    "Zwitserland - Colombia",
+    6.5,
+    61.5,
+    "VI-tip: scorende rechtsback (4×), maar Colombia-match is low-scoring toss-up."
+   ],
+   [
+    "Lionel Messi",
+    "AAN",
+    "Argentinië - Egypte",
+    1.68,
+    59.5,
+    "Bijna-lock op favoriet Argentinië (1.4), pen/set-pieces — hoge zekerheid (1×)."
+   ],
+   [
+    "Brahim Díaz",
+    "MID",
+    "Canada - Marokko",
+    3.4,
+    58.8,
+    "Derde Marokko-optie, creatief + penaltyoptie — 2×."
+   ],
+   [
+    "Kevin De Bruyne",
+    "MID",
+    "VS - België",
+    3.7,
+    54.1,
+    "Set-piecemonopolie (2×), maar coinflip-match én wordt gewisseld (fitheid)."
+   ],
+   [
+    "Pedro Porro",
+    "VER",
+    "Portugal - Spanje",
+    7.5,
+    53.3,
+    "Kopte al vs Oostenrijk (4×), maar POR–ESP is een 1-1-toss-up."
+   ],
+   [
+    "Maxim De Cuyper",
+    "VER",
+    "VS - België",
+    7.5,
+    53.3,
+    "Belgische set-piece-verdediger (4×) — coinflip-match."
+   ],
+   [
+    "Dani Olmo",
+    "MID",
+    "Portugal - Spanje",
+    3.8,
+    52.6,
+    "Centrale dreiging Spanje (2×), maar tight duel."
+   ],
+   [
+    "Charles De Ketelaere",
+    "MID",
+    "VS - België",
+    3.8,
+    52.6,
+    "Opkomende middenvelder (2×) — coinflip."
+   ],
+   [
+    "William Saliba",
+    "VER",
+    "Paraguay - Frankrijk",
+    8.0,
+    50.0,
+    "4×-verdediger op zware favoriet Frankrijk, kopdreiging bij corners — spread-optie."
+   ],
+   [
+    "Dayot Upamecano",
+    "VER",
+    "Paraguay - Frankrijk",
+    8.0,
+    50.0,
+    "Idem: 4×-kopdreiging op Frankrijk tegen een diep Paraguay."
+   ],
+   [
+    "Jude Bellingham",
+    "MID",
+    "Mexico - Engeland",
+    4.5,
+    44.4,
+    "2×-middenvelder, maar MEX–ENG is een 1-1-toss-up (Azteca/hoogte)."
+   ],
+   [
+    "Vinícius Júnior",
+    "AAN",
+    "Brazilië - Noorwegen",
+    2.28,
+    43.9,
+    "Aanvaller (1×, gecorrigeerd) op een 1-1-toss-up — geen veilige pick."
+   ]
+  ],
+  "goals": [
+   {
+    "match": "Paraguay - Frankrijk",
+    "line": 2.5,
+    "p3": 58,
+    "tier": "hoog"
+   },
+   {
+    "match": "Brazilië - Noorwegen",
+    "line": 2.5,
+    "p3": 56,
+    "tier": "hoog"
+   },
+   {
+    "match": "VS - België",
+    "line": 2.5,
+    "p3": 54,
+    "tier": "gem"
+   },
+   {
+    "match": "Portugal - Spanje",
+    "line": 2.5,
+    "p3": 51,
+    "tier": "gem"
+   },
+   {
+    "match": "Argentinië - Egypte",
+    "line": 2.5,
+    "p3": 45,
+    "tier": "gem"
+   },
+   {
+    "match": "Canada - Marokko",
+    "line": 2.5,
+    "p3": 43,
+    "tier": "laag"
+   },
+   {
+    "match": "Zwitserland - Colombia",
+    "line": 2.5,
+    "p3": 41,
+    "tier": "laag"
+   },
+   {
+    "match": "Mexico - Engeland",
+    "line": 2.5,
+    "p3": 39,
+    "tier": "laag"
+   }
+  ]
+ },
+ "draws": {
+  "geaggregeerd_pct": 40,
+  "per_toernooi": [
+   [
+    "WK 2014 · 8e finales",
+    5,
+    8,
+    63
+   ],
+   [
+    "WK 2018 · 8e finales",
+    3,
+    8,
+    38
+   ],
+   [
+    "WK 2022 · 8e finales",
+    2,
+    8,
+    25
+   ]
+  ],
+  "kern": "~40% van de eerste knock-outduels staat gelijk na 90 min. Omdat 120 MIN telt, wordt daarvan ongeveer de helft alsnog in de verlenging beslist — maar de andere helft blijft gelijk en gaat op penalty's (die 120-min-stand telt als gelijkspel). Écht gelijk ná 120 min gebeurt zo bij grofweg 1 op de 5 duels. Dus: meestal wint de betere ploeg alsnog, maar een gelijkspel is een reële uitkomst — het gebeurde vorige ronde ook.",
+  "strategie": "Voorspel bij de toss-ups (BRA–NOR, MEX–ENG, POR–ESP, VS–BEL, ZWI–COL) meestal de LICHT-FAVORIET die na de verlenging doorgaat. Maar let op: een gelijkspel ná 120 min (dan penalty's) gebeurt écht — grofweg 1 op de 5 duels, en vorige ronde ook. Bij de krapste 50/50's (Mexico–Engeland, VS–België) is een 1-1 dus een legitieme keuze als je bewust op een strafschoppenserie mikt. Bij de 3 mismatches (Frankrijk, Argentinië, Marokko): gewoon de favoriet, binnen 90 min beslist.",
+  "bronnen": [
+   "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_knockout_stage",
+   "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_knockout_stage",
+   "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_knockout_stage"
+  ]
+ },
+ "vi": {
+  "1": {
+   "pick": "Marokko",
+   "score": "1-2",
+   "split": false,
+   "tekst": "Marokko duidelijk favoriet — zag er veel beter uit dan Nederland. Canada (Jessie Marsch) moet het hebben van pressen, snel omschakelen en set-pieces (veel lengte), en hopen op een vroege 1-0 uit een verre inworp; er zijn weinig scenario's waarin ze winnen. Saibari staat vast in de spits (niet Elkabi) tegen de statische Canadese verdedigers. VI-tip: Saibari telt in Scorito als MIDDENVELDER (2×), en Hakimi is dé verdediger-pick van deze ronde (2+ xG, 13 doelpogingen)."
+  },
+  "2": {
+   "pick": "Frankrijk",
+   "score": "3-0 (Pieter) / 2-0 (Bas)",
+   "split": false,
+   "tekst": "Geen uithaler: Frankrijk geeft even gas, komt op 2-0 en freewielt daarna naar de finish — precies zoals tegen Zweden en Noorwegen. Ze spelen met overschot en bepalen zelf de marge. Paraguay is stug (Duitsland weet ervan) maar niet stug genoeg. Alle Franse wapens (Dembélé, Mbappé's diepgang, Olise's steekpasses), met Barcola en vanavond Koné naast Rabiot verwacht. Topscorer-tip: Mbappé."
+  },
+  "3": {
+   "pick": "Brazilië",
+   "score": "2-1",
+   "split": false,
+   "tekst": "Populairste uitslag (wisdom of the crowd). Brazilië mist nu ook definitief Paquetá naast de geblesseerde Raphinha en moet schuiven op het middenveld. Beide ploegen gunnen fases; het gevaar zit vooral in de Braziliaanse omschakeling (Vinícius tegen de trage Noorse verdedigers) en in Noorse spelhervattingen. Brazilië is kwetsbaar in de omschakeling (zie het tegendoelpunt vs Japan; Casemiro niet meer de oude). Haaland–Gabriël wordt hét duel — Haaland maakte nog niet superveel indruk maar heeft de hoogste xG. Gokje: Noorwegen/Haaland opent de score."
+  },
+  "4": {
+   "pick": "Engeland (na strafschoppen)",
+   "score": "1-1 (pen.)",
+   "split": false,
+   "tekst": "VI voorspelt 1-1 en Engeland dat op strafschoppen doorgaat (trauma-1986 weggespoeld door Pickford). Mexico verrast positief: 0 tegendoelpunten, thuisvoordeel + hoogte (2200m) waar veel over te doen is. Engeland gaat met vrees en kampt met fitheid (Rice uitgeput) en een rechtsback-probleem — Tuchel kiest wellicht Spence tegen linksbuiten Quiñones (de openbaring, eigenlijk een spits). Engelands selectie is gebouwd voor open wedstrijden vanaf de kwartfinale; dat scenario zie je hier niet. Moeizame pot. Eerste goal: Mexico (Quiñones)."
+  },
+  "5": {
+   "pick": "Spanje",
+   "score": "0-1 (Spanje wint 1-0)",
+   "split": false,
+   "tekst": "Spanje gaf met afstand de minste kansen weg (0 tegen; Simón kreeg 3 schoten op doel in 4 duels) en heeft het beste middenveld-automatisme — precies het type dat toernooien wint met 1-0's. Portugal doet zichzelf al het hele toernooi tekort; het middenveld hapert (Vitinha/João Neves' korte getik vs de directe Bruno Fernandes), al was Kroatië hun sterkste wedstrijd (Nuno Mendes waanzinnig, Rafael Leão dreigend). Pieter: kansloze expeditie aan deze zware kant van het schema. Eerste scorer: Lamine Yamal (tegenover Nuno Mendes; 13 goals in 12 duels)."
+  },
+  "6": {
+   "pick": "VS (na strafschoppen)",
+   "score": "1-1 (pen.)",
+   "split": false,
+   "tekst": "VI voorspelt 1-1 en leunt naar de VS (Pieter is 'voor België naar huis'). België is de Fenix van het toernooi (bizarre ontsnapping vs Senegal) maar overtuigde geen enkele wedstrijd en marcheert als team niet, ondanks meer individuele klasse. De VS mist geschorste topscorer Balogun (Pepi vervangt hem in de spits). Beide aan elkaar gewaagd, kleine kansen. Eerste goal: Pepi (VS). NB: VI vond zowel de rode kaart voor Balogun als de Belgische penalty vs Senegal onterecht."
+  },
+  "7": {
+   "pick": "Argentinië",
+   "score": "2-0",
+   "split": false,
+   "tekst": "Blind invullen. Egypte is misschien het zwakste team in de achtste finale (mazzel met de loting), iets beter georganiseerd dan verwacht maar niet bijzonder — en kan de ruimtes niet dichthouden zoals Kaapverdië deed (die verdedigden met alle elf). Marmoush en Salah worden ontlast, te weinig om de paslijn naar Messi te stoppen. Argentinië komt normaal snel op 2-0 en roteert dan (energie managen na de 120 min vs Kaapverdië). Messi start (knock-out) en kan zijn score opvijzelen. Eerste scorer: Messi."
+  },
+  "8": {
+   "pick": "Colombia",
+   "score": "0-1",
+   "split": false,
+   "tekst": "Colombia is duidelijk favoriet en aanvallend dreigender, met Muñoz die vanaf rechtsback continu diep opduikt (op het scherp van de buitenspellijn) — wie stopt hem? Zwitserland moest op die positie zelfs wisselen (Zakaria is geen rechtsback). Colombia zit achterin potdicht (1 tegen, een wereldgoal van afstand). Zwitserland is kleurloos; Manzambi de tropische verrassing, Ndoye goed tot de eindfase, Vargas een pingelaar zonder productie. VI: 0-1."
+  }
+ },
+ "vi_topscorers": "VI's topscorer-tips deze ronde (Bas' 'briefje' — aanvallend ingestelde spelers die Scorito als MIDDENVELDER telt): Saibari (Marokko, 2×) en Manzambi (Zwitserland, 2×). Verder Bellingham (Engeland, 2× — komt naast Kane vaak in scoringspositie) en, als je een verdediger kiest, dé pick van de ronde: Hakimi (Marokko, 4× — 2+ xG, 13 doelpogingen; penalty is wel onzeker, hij deed de laatste 2 jaar vaak een stap opzij). Aanvallers: Mbappé, Messi, Haaland; plus Muñoz (Colombia, scorende rechtsback).",
+ "vi_tournament": "VI's staande eindvoorspelling (vorige aflevering): wereldkampioen Frankrijk, in een finale tegen Argentinië. Deze aflevering vulden Pieter & Bas alleen de achtste finales in."
+}

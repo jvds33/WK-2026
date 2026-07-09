@@ -1,0 +1,106 @@
+[
+ {
+  "nr": 1,
+  "match": "Canada - Marokko",
+  "main_line": 2.5,
+  "main": {
+   "over": 2.2,
+   "under": 1.65
+  },
+  "ou25": {
+   "over": 2.2,
+   "under": 1.65
+  }
+ },
+ {
+  "nr": 2,
+  "match": "Paraguay - Frankrijk",
+  "main_line": 2.5,
+  "main": {
+   "over": 1.62,
+   "under": 2.23
+  },
+  "ou25": {
+   "over": 1.62,
+   "under": 2.23
+  }
+ },
+ {
+  "nr": 3,
+  "match": "Brazilië - Noorwegen",
+  "main_line": 2.5,
+  "main": {
+   "over": 1.68,
+   "under": 2.12
+  },
+  "ou25": {
+   "over": 1.68,
+   "under": 2.12
+  }
+ },
+ {
+  "nr": 4,
+  "match": "Mexico - Engeland",
+  "main_line": 2.5,
+  "main": {
+   "over": 2.4,
+   "under": 1.55
+  },
+  "ou25": {
+   "over": 2.4,
+   "under": 1.55
+  }
+ },
+ {
+  "nr": 5,
+  "match": "Portugal - Spanje",
+  "main_line": 2.5,
+  "main": {
+   "over": 1.86,
+   "under": 1.9
+  },
+  "ou25": {
+   "over": 1.86,
+   "under": 1.9
+  }
+ },
+ {
+  "nr": 6,
+  "match": "VS - België",
+  "main_line": 2.5,
+  "main": {
+   "over": 1.74,
+   "under": 2.05
+  },
+  "ou25": {
+   "over": 1.74,
+   "under": 2.05
+  }
+ },
+ {
+  "nr": 7,
+  "match": "Argentinië - Egypte",
+  "main_line": 2.5,
+  "main": {
+   "over": 2.08,
+   "under": 1.71
+  },
+  "ou25": {
+   "over": 2.08,
+   "under": 1.71
+  }
+ },
+ {
+  "nr": 8,
+  "match": "Zwitserland - Colombia",
+  "main_line": 2.5,
+  "main": {
+   "over": 2.32,
+   "under": 1.58
+  },
+  "ou25": {
+   "over": 2.32,
+   "under": 1.58
+  }
+ }
+]
